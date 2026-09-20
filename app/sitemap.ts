@@ -1,10 +1,18 @@
 import { MetadataRoute } from 'next'
 import { LOCATIONS } from '@/lib/locations'
 import { blogPosts } from '@/lib/blog'
+import { LANDING_PAGES } from '@/lib/landing-pages'
 
 const BASE = 'https://www.cctvdubai.me'
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const landingEntries: MetadataRoute.Sitemap = LANDING_PAGES.map((p) => ({
+    url: `${BASE}/${p.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.86,
+  }))
+
   const locationEntries: MetadataRoute.Sitemap = LOCATIONS.map((l) => ({
     url: `${BASE}/cctv-installation-${l.slug}`,
     lastModified: new Date(),
@@ -108,6 +116,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/home-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.85 },
     { url: `${BASE}/hikvision-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.88 },
     { url: `${BASE}/dahua-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.88 },
+    ...landingEntries,
     ...locationEntries,
     ...blogEntries,
   ]
