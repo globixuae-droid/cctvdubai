@@ -94,7 +94,7 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 text-blue-700 text-sm font-medium px-4 py-2 rounded-full mb-5">
-                <Shield size={14} /> SIRA Approved · TRA Licensed · ISO Certified
+                <Shield size={14} /> SIRA Approved · TRA Licensed · DCD Certified
               </div>
               <h1 className="text-4xl md:text-5xl font-black font-heading leading-tight mb-5" style={{ color: '#0F172A' }}>
                 Dubai's Most Trusted CCTV & ELV Systems Integrator

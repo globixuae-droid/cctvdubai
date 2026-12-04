@@ -38,6 +38,8 @@ export interface LandingPage {
   covered: { title: string; desc: string }[]
   faqs: Faq[]
   relatedBlog?: { href: string; label: string }
+  /** Optional price-range table. Only ranges already published on this site — never invented package prices. */
+  priceTable?: { heading: string; intro: string; columns: string[]; rows: string[][]; note: string }
   related: RelatedLink[]
   ctaTitle: string
   ctaSubtitle: string
@@ -48,9 +50,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 1
   {
     slug: 'nanny-monitoring-camera-dubai',
-    title: 'Nanny Monitoring Camera Dubai | Nanny Cam Installation | SIRA Approved',
+    title: 'Nanny Camera Installation Dubai',
     description:
-      'Nanny monitoring camera installation in Dubai. Watch your nanny and children live on your phone, with clear audio and night vision. Legally compliant, openly installed. Free survey — +971 54 556 6456.',
+      'Nanny monitoring camera installation in Dubai. Watch your nanny and children live on your phone, with clear audio and night vision. Free survey.',
     keywords: [
       'nanny camera Dubai', 'nanny monitoring Dubai', 'nanny cam Dubai',
       'maid camera Dubai', 'camera to monitor nanny Dubai', 'household staff camera Dubai',
@@ -95,9 +97,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 2
   {
     slug: 'baby-monitoring-camera-dubai',
-    title: 'Baby Monitoring Camera Dubai | Nursery Cameras with Night Vision',
+    title: 'Baby Monitoring Camera Dubai – Night Vision',
     description:
-      'Baby monitoring camera installation in Dubai. Watch the nursery live on your phone with night vision and two-way audio. Professional install, no Wi-Fi drop-outs. Free survey — +971 54 556 6456.',
+      'Baby monitoring camera installation in Dubai. Watch the nursery live on your phone with night vision and two-way audio. No Wi-Fi drop-outs. Free survey.',
     keywords: [
       'baby monitoring camera Dubai', 'baby monitor Dubai', 'nursery camera Dubai',
       'baby camera installation Dubai', 'monitor your child Dubai', 'cot camera Dubai',
@@ -142,9 +144,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 3
   {
     slug: 'kids-monitoring-camera-dubai',
-    title: 'Kids Monitoring Camera Dubai | Child Safety Cameras for Homes',
+    title: 'Kids Monitoring Camera Dubai – Home Safety',
     description:
-      'Kids monitoring camera installation in Dubai. Watch your children live on your phone — playroom, garden, pool area and front door. SIRA-approved installers. Free survey — +971 54 556 6456.',
+      'Kids monitoring camera installation in Dubai. Watch your children live on your phone — playroom, garden, pool area and front door. Free survey.',
     keywords: [
       'kids monitoring camera Dubai', 'child monitoring camera Dubai', 'children CCTV Dubai',
       'monitor your child Dubai', 'playroom camera Dubai', 'pool camera Dubai villa',
@@ -189,9 +191,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 4
   {
     slug: 'remote-cctv-monitoring-dubai',
-    title: 'Remote CCTV Monitoring Dubai | View Your Cameras on Your Phone',
+    title: 'Remote CCTV Monitoring Dubai – View on Phone',
     description:
-      'Remote CCTV monitoring and mobile viewing setup in Dubai. Watch your home or business live from anywhere, on any phone. App setup, remote access repair, multi-site view. +971 54 556 6456.',
+      'Remote CCTV monitoring and mobile viewing setup in Dubai. Watch your home or business live from anywhere, on any phone. App setup and remote access repair.',
     keywords: [
       'remote CCTV monitoring Dubai', 'CCTV remote viewing Dubai', 'mobile monitoring CCTV Dubai',
       'view CCTV on phone Dubai', 'CCTV mobile app setup Dubai', 'Hik-Connect setup Dubai',
@@ -236,18 +238,18 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 5
   {
     slug: 'cctv-maintenance-dubai',
-    title: 'CCTV Maintenance & Repair Dubai | AMC Contracts | Same-Day Callout',
+    title: 'CCTV Maintenance Dubai – AMC Contracts',
     description:
-      'CCTV maintenance and repair in Dubai. Camera not recording, app not working, hard drive full? Same-day callout, annual maintenance contracts, all brands serviced. +971 54 556 6456.',
+      'CCTV maintenance and AMC contracts in Dubai. Scheduled service visits, storage and SIRA retention checks, firmware updates and priority callout. All brands.',
     keywords: [
-      'CCTV maintenance Dubai', 'CCTV repair Dubai', 'CCTV AMC Dubai',
-      'CCTV service Dubai', 'CCTV not recording Dubai', 'CCTV technician Dubai',
-      'camera repair Dubai', 'annual maintenance contract CCTV Dubai',
+      'CCTV maintenance Dubai', 'CCTV AMC Dubai', 'CCTV maintenance contract Dubai',
+      'CCTV service Dubai', 'CCTV maintenance company Dubai', 'CCTV maintenance cost Dubai',
+      'CCTV AMC charges', 'annual maintenance contract CCTV Dubai',
     ],
-    h1: 'CCTV Maintenance & Repair in Dubai',
+    h1: 'CCTV Maintenance & AMC Contracts in Dubai',
     intro:
       'Most CCTV systems fail quietly. The hard drive fills, a camera fogs over, the app stops connecting — and nobody notices until footage is needed and it is not there. We service and repair CCTV systems across Dubai, whoever installed them, on same-day callout or an annual maintenance contract that catches these faults before they matter.',
-    serviceName: 'CCTV Maintenance and Repair Dubai',
+    serviceName: 'CCTV Maintenance and AMC Dubai',
     features: [
       { icon: 'wrench', title: 'Same-day fault repair', desc: 'Camera offline, no recording, black image, app not connecting — diagnosed and fixed, usually in a single visit.' },
       { icon: 'disk', title: 'Recording & storage health', desc: 'We check the drive is actually writing, verify retention days, and replace drives before they fail rather than after.' },
@@ -270,23 +272,36 @@ export const LANDING_PAGES: LandingPage[] = [
       { q: 'How long does footage need to be kept in Dubai?', a: 'SIRA-regulated premises are generally required to retain at least 31 days. We check your recorder is genuinely achieving that rather than silently overwriting sooner.' },
     ],
     relatedBlog: { href: '/blog/cctv-maintenance-dubai-amc-contract-guide-2025', label: 'Read the full guide to CCTV AMC contracts in Dubai' },
+    priceTable: {
+      heading: 'CCTV AMC cost in Dubai',
+      intro: 'Typical annual maintenance contract ranges by system size. Your fixed AMC price is confirmed after we see the system.',
+      columns: ['System size', 'Visits per year', 'AMC cost (AED / year)'],
+      rows: [
+        ['4–8 cameras (home / small office)', '2', '500 – 1,500'],
+        ['8–16 cameras (villa / medium office)', '2–4', '1,500 – 3,500'],
+        ['16–32 cameras (commercial)', '4', '3,500 – 8,000'],
+        ['32+ cameras (enterprise / hotel)', 'Monthly', '8,000 – 25,000+'],
+      ],
+      note: 'Ranges exclude replacement hardware such as hard drives or cameras, which are quoted separately.',
+    },
     related: [
+      { href: '/cctv-repair-dubai', label: 'One-off CCTV repair (no contract)' },
       { href: '/remote-cctv-monitoring-dubai', label: 'Remote viewing setup & repair' },
       { href: '/services/cctv-installation-dubai', label: 'CCTV installation Dubai' },
       { href: '/commercial-cctv-dubai', label: 'Commercial CCTV Dubai' },
       { href: '/contact', label: 'Book a technician' },
     ],
-    ctaTitle: 'CCTV not working properly?',
-    ctaSubtitle: 'Same-day callout across Dubai. All brands serviced, whoever installed them.',
-    formTitle: 'Book a CCTV repair',
+    ctaTitle: 'Keep your CCTV recording when it matters',
+    ctaSubtitle: 'Annual maintenance contracts for every brand, whoever installed the system.',
+    formTitle: 'Get a CCTV AMC quote',
   },
 
   // ─────────────────────────────────────────────────────────────── 6
   {
     slug: 'office-cctv-installation-dubai',
-    title: 'Office CCTV Installation Dubai | SIRA Approved Office Security Cameras',
+    title: 'Office CCTV Installation Dubai – SIRA Approved',
     description:
-      'Office CCTV installation in Dubai. SIRA-approved cameras for reception, server rooms, corridors and open-plan floors. Access control integration. Free site survey — +971 54 556 6456.',
+      'Office CCTV installation in Dubai. SIRA-approved cameras for reception, server rooms, corridors and open-plan floors. Free site survey.',
     keywords: [
       'office CCTV Dubai', 'office CCTV installation Dubai', 'office security camera Dubai',
       'CCTV for office Dubai', 'business CCTV Dubai', 'office surveillance Dubai',
@@ -332,9 +347,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 7
   {
     slug: 'shop-cctv-installation-dubai',
-    title: 'Shop & Retail CCTV Dubai | Retail Security Cameras | SIRA Approved',
+    title: 'Shop & Retail CCTV Installation Dubai',
     description:
-      'Shop and retail CCTV installation in Dubai. Till-area cameras, shrinkage reduction, POS overlay, SIRA-compliant. Protect stock and staff. Free survey — +971 54 556 6456.',
+      'Shop and retail CCTV installation in Dubai. Till-area cameras, shrinkage reduction, POS overlay, SIRA-compliant. Protect stock and staff. Free survey.',
     keywords: [
       'shop CCTV Dubai', 'retail CCTV Dubai', 'shop CCTV installation Dubai',
       'retail security camera Dubai', 'store CCTV Dubai', 'supermarket CCTV Dubai',
@@ -379,9 +394,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 8
   {
     slug: 'warehouse-cctv-installation-dubai',
-    title: 'Warehouse CCTV Installation Dubai | Logistics & Storage Security',
+    title: 'Warehouse CCTV Installation Dubai',
     description:
-      'Warehouse CCTV installation in Dubai. Long-range cameras for loading bays, racking aisles and yards. ANPR, thermal and forklift safety options. Free survey — +971 54 556 6456.',
+      'Warehouse CCTV installation in Dubai. Long-range cameras for loading bays, racking aisles and yards. ANPR, thermal and forklift safety options. Free survey.',
     keywords: [
       'warehouse CCTV Dubai', 'warehouse CCTV installation Dubai', 'logistics CCTV Dubai',
       'storage facility CCTV Dubai', 'industrial CCTV Dubai', 'loading bay camera Dubai',
@@ -427,9 +442,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 9
   {
     slug: 'restaurant-cctv-installation-dubai',
-    title: 'Restaurant CCTV Installation Dubai | Cafe & Kitchen Security Cameras',
+    title: 'Restaurant & Cafe CCTV Installation Dubai',
     description:
-      'Restaurant and cafe CCTV installation in Dubai. Kitchen hygiene monitoring, till coverage, delivery handover and SIRA compliance. Fitted outside service hours — +971 54 556 6456.',
+      'Restaurant and cafe CCTV installation in Dubai. Kitchen hygiene monitoring, till coverage, delivery handover and SIRA compliance. Fitted after hours.',
     keywords: [
       'restaurant CCTV Dubai', 'restaurant CCTV installation Dubai', 'cafe CCTV Dubai',
       'kitchen camera Dubai', 'F&B CCTV Dubai', 'hotel restaurant CCTV Dubai',
@@ -475,9 +490,9 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 10
   {
     slug: 'school-nursery-cctv-dubai',
-    title: 'School & Nursery CCTV Dubai | KHDA & SIRA Compliant Safeguarding Cameras',
+    title: 'School & Nursery CCTV Dubai – SIRA & KHDA',
     description:
-      'School and nursery CCTV installation in Dubai. SIRA and KHDA compliant safeguarding cameras for classrooms, corridors, gates and play areas. Free site survey — +971 54 556 6456.',
+      'School and nursery CCTV installation in Dubai. SIRA and KHDA compliant safeguarding cameras for classrooms, corridors, gates and play areas. Free site survey.',
     keywords: [
       'school CCTV Dubai', 'nursery CCTV Dubai', 'school CCTV installation Dubai',
       'nursery camera Dubai', 'KHDA CCTV requirements', 'SIRA school CCTV',
@@ -518,6 +533,168 @@ export const LANDING_PAGES: LandingPage[] = [
     ctaTitle: 'Safeguarding-grade CCTV for your school',
     ctaSubtitle: 'Free site survey with a compliance review against SIRA and KHDA expectations.',
     formTitle: 'Get a school CCTV quote',
+  },
+
+  // ─────────────────────────────────────────────────────────────── 11
+  // Keyword gap (Dec 2026): "cctv repair dubai", "cctv camera repair dubai".
+  // Kept separate from /cctv-maintenance-dubai, which now targets AMC intent.
+  {
+    slug: 'cctv-repair-dubai',
+    title: 'CCTV Repair Dubai – Camera & NVR Repair',
+    description:
+      'CCTV repair in Dubai for every brand. Camera offline, no recording, night vision failed, app not connecting? Fast callout, honest repair-or-replace advice.',
+    keywords: [
+      'CCTV repair Dubai', 'CCTV camera repair Dubai', 'CCTV technician Dubai',
+      'NVR repair Dubai', 'DVR repair Dubai', 'CCTV not recording Dubai',
+      'CCTV service Dubai', 'Hikvision repair Dubai', 'Dahua repair Dubai',
+    ],
+    h1: 'CCTV Repair in Dubai — All Brands',
+    intro:
+      'A camera has gone black, the recorder says "HDD error", or the app on your phone stopped connecting. We repair CCTV systems across Dubai whoever installed them: find the actual fault, fix it in one visit where we can, and tell you plainly when a part is not worth repairing.',
+    serviceName: 'CCTV Repair Dubai',
+    features: [
+      { icon: 'video', title: 'Camera offline or black screen', desc: 'Power, PoE port, cable or camera fault traced with a tester rather than guessed, then fixed or replaced.' },
+      { icon: 'disk', title: 'NVR / DVR not recording', desc: '"No HDD", "HDD full" or gaps in footage: drive tested, replaced if failing, and overwrite and schedule settings corrected.' },
+      { icon: 'moon', title: 'Night vision failed', desc: 'IR LEDs commonly fail after three to five years in Dubai heat. Repaired, or the camera swapped for a like-for-like model.' },
+      { icon: 'camera', title: 'Blurry or foggy image', desc: 'Condensation inside housings, dirty domes and IR glare from the dome bubble. Cleaned, resealed and refocused.' },
+      { icon: 'phone', title: 'App & remote view not working', desc: 'Hik-Connect, DMSS and other apps reconnected after router changes, expired DDNS or forgotten passwords.' },
+      { icon: 'lock', title: 'Locked out / password reset', desc: 'Lost recorder password reset through the manufacturer process, with the system secured again afterwards.' },
+    ],
+    covered: [
+      { title: 'Diagnosis before parts', desc: 'We find the fault first. Many "dead camera" calls turn out to be a cable joint, a PoE switch port or a power adapter.' },
+      { title: 'Every brand', desc: 'Hikvision, Dahua, Uniview, Axis, Bosch, Hanwha and unbranded kits, whether or not we installed them.' },
+      { title: 'Repair-or-replace in writing', desc: 'If a part costs more to fix than to replace, you get both options priced before any work starts.' },
+      { title: 'Footage kept safe', desc: 'Before a recorder is opened or a drive swapped we try to preserve existing footage, and export incident clips if you need them.' },
+    ],
+    faqs: [
+      { q: 'Can a CCTV camera be repaired, or does it need replacing?', a: 'Often it can. Cable, connector, power and PoE faults are cheap fixes, and condensation or a dirty dome can be cleaned. A failed image sensor or main board usually makes replacement the better value, and we will tell you which applies.' },
+      { q: 'Why does my recorder say "No HDD" or "HDD error"?', a: 'The hard drive has failed, come loose, or is not a surveillance-rated drive. We test it and fit a surveillance drive sized for the retention you need.' },
+      { q: 'Why did my night vision stop working?', a: 'Usually the infrared LEDs have failed, which is common after three to five years in Dubai heat, or the IR light is reflecting off a dirty dome. Both are diagnosed on site.' },
+      { q: 'My CCTV app stopped working. Can you fix it remotely?', a: 'Sometimes. App issues after a new router or internet provider change can often be resolved with a short visit or a remote session once we have access to the recorder.' },
+      { q: 'Do you repair systems another company installed?', a: 'Yes. Much of our repair work is on systems installed by others, and we do not insist on replacing a working system to take it on.' },
+    ],
+    relatedBlog: { href: '/blog/cctv-maintenance-dubai-amc-contract-guide-2025', label: 'Signs your CCTV needs maintenance — full guide' },
+    related: [
+      { href: '/cctv-maintenance-dubai', label: 'CCTV maintenance & AMC contracts' },
+      { href: '/remote-cctv-monitoring-dubai', label: 'Remote viewing setup on your phone' },
+      { href: '/cctv-installation-price-dubai', label: 'CCTV installation prices in Dubai' },
+      { href: '/contact', label: 'Book a technician' },
+    ],
+    ctaTitle: 'CCTV not working?',
+    ctaSubtitle: 'Call with the fault and the brand, and we will tell you the likely cause before we visit.',
+    formTitle: 'Book a CCTV repair',
+  },
+
+  // ─────────────────────────────────────────────────────────────── 12
+  // Keyword gap (Dec 2026): "cctv camera price dubai", "cctv installation dubai price",
+  // "cost to install 4 cctv cameras". Ranges match the published cost guide in lib/blog.ts.
+  {
+    slug: 'cctv-installation-price-dubai',
+    title: 'CCTV Camera Installation Price in Dubai',
+    description:
+      'CCTV installation prices in Dubai by property type, camera and recorder. Typical ranges from AED 1,500, then a fixed, itemised quote after a free site survey.',
+    keywords: [
+      'CCTV camera price Dubai', 'CCTV installation price Dubai', 'CCTV installation cost Dubai',
+      'CCTV price in UAE', 'cost to install 4 CCTV cameras Dubai', 'CCTV package Dubai',
+      'CCTV camera installation Dubai price',
+    ],
+    h1: 'CCTV Camera Installation Price in Dubai',
+    intro:
+      'Most people want one number. The honest answer is a range, because cable runs, camera type and SIRA requirements change the price. Below are the typical ranges we work to, and after a free survey you get a fixed, itemised quote with no surprises on the day.',
+    serviceName: 'CCTV Installation Dubai',
+    features: [
+      { icon: 'camera', title: 'Camera type', desc: '2MP for general coverage, 4–5MP for faces and plates, 4K for large areas, PTZ and ANPR for car parks and gates.' },
+      { icon: 'disk', title: 'Recorder & storage', desc: 'NVR size and hard drive capacity are set by camera count and the retention you need: 31 days for SIRA premises.' },
+      { icon: 'settings', title: 'Cabling', desc: 'Concealed cabling in a finished building costs more than exposed or new-build runs, and is often 30–40% of the job.' },
+      { icon: 'shield', title: 'SIRA approval', desc: 'Commercial and regulated premises need SIRA-compliant design and approval, which adds a fee scaled to system size.' },
+      { icon: 'phone', title: 'Remote viewing', desc: 'App setup on your phones is included, so you can view live and recorded footage from anywhere.' },
+      { icon: 'check', title: 'Fixed, itemised quote', desc: 'Every camera, cable run and recorder is listed with its price, so you can compare quotes like for like.' },
+    ],
+    priceTable: {
+      heading: 'Typical CCTV installation prices by property',
+      intro: 'Supply and installation ranges for a complete system: cameras, recorder, hard drive, cabling, setup and app configuration.',
+      columns: ['Property', 'Cameras', 'Typical price (AED)'],
+      rows: [
+        ['Studio / 1BR apartment', '2–3', '1,500 – 3,000'],
+        ['2–3BR villa / townhouse', '4–8', '3,500 – 8,000'],
+        ['Large villa (5+ BR)', '8–16', '8,000 – 20,000'],
+        ['Small office / retail shop', '4–8', '4,000 – 10,000'],
+        ['Commercial building / warehouse', '16–32+', '20,000 – 50,000+'],
+      ],
+      note: 'Ranges are a guide. Your price is fixed in writing after the free site survey, and SIRA fees where applicable are shown as a separate line.',
+    },
+    covered: [
+      { title: 'What a 4-camera system costs', desc: 'For a typical villa, four cameras with a 4-channel NVR, drive, cabling and app setup usually falls in the AED 3,500 – 8,000 range, depending on camera type and how far the cables run.' },
+      { title: 'Per-camera rule of thumb', desc: 'Budget roughly AED 600 – 1,500 per camera all-in. Camera hardware alone runs about AED 200 – 400 for 2MP, 350 – 600 for 4–5MP and 600 – 1,200 for 4K.' },
+      { title: 'Recorder sizes', desc: 'A 4-channel NVR with drive is about AED 800 – 1,500, 8-channel AED 1,200 – 2,500, and 16-channel AED 2,000 – 4,000.' },
+      { title: 'Where cheap quotes cut corners', desc: 'Non-surveillance hard drives, unbranded cable, no SIRA paperwork, or a camera count that leaves blind spots. Itemised quotes make this visible.' },
+    ],
+    faqs: [
+      { q: 'How much does it cost to install 4 CCTV cameras in Dubai?', a: 'A complete 4-camera system with recorder, drive, cabling and app setup typically costs AED 3,500 – 8,000 for a villa, and less in a small apartment. Camera resolution and concealed cabling are the biggest variables.' },
+      { q: 'Why do CCTV quotes in Dubai vary so much?', a: 'Different camera grades, recorder sizes, cable quality and whether SIRA requirements are included. Ask for an itemised quote and compare line by line, not just the total.' },
+      { q: 'Is the site survey free?', a: 'Yes. We survey the property, agree camera positions with you, then send a fixed, itemised quote.' },
+      { q: 'Do I pay SIRA fees for a home system?', a: 'Private homes are usually not subject to the same SIRA approval process as commercial and regulated premises. Where SIRA applies, the fee is shown as a separate line in your quote.' },
+      { q: 'Is installation included in these prices?', a: 'Yes. The ranges above cover supply, installation, configuration and app setup for a complete working system.' },
+    ],
+    relatedBlog: { href: '/blog/cctv-installation-cost-dubai-2025', label: 'Read the full CCTV installation cost breakdown' },
+    related: [
+      { href: '/services/cctv-installation-dubai', label: 'CCTV installation Dubai' },
+      { href: '/home-cctv-dubai', label: 'Home & villa CCTV' },
+      { href: '/commercial-cctv-dubai', label: 'Commercial CCTV' },
+      { href: '/wifi-camera-installation-dubai', label: 'WiFi camera installation' },
+    ],
+    ctaTitle: 'Get a fixed price for your property',
+    ctaSubtitle: 'Free site survey, then an itemised quote you can compare line by line.',
+    formTitle: 'Get my CCTV price',
+  },
+
+  // ─────────────────────────────────────────────────────────────── 13
+  // Keyword gap (Dec 2026): "wifi camera dubai", "wireless cctv camera price in dubai",
+  // "wifi camera installation dubai", 4G / solar cameras.
+  {
+    slug: 'wifi-camera-installation-dubai',
+    title: 'WiFi Camera Installation Dubai – Wireless CCTV',
+    description:
+      'WiFi and wireless CCTV camera installation in Dubai for apartments, villas and sites with no cabling. EZVIZ, Imou and Tapo, plus 4G and solar cameras.',
+    keywords: [
+      'WiFi camera installation Dubai', 'wireless CCTV Dubai', 'WiFi CCTV camera Dubai',
+      'wireless CCTV camera price Dubai', 'EZVIZ camera Dubai', '4G camera Dubai',
+      'solar CCTV camera Dubai', 'home WiFi camera Dubai',
+    ],
+    h1: 'WiFi Camera Installation in Dubai',
+    intro:
+      'WiFi cameras suit rented apartments, quick villa add-ons and places where running cable is not practical. Most problems with them (dropped connections, missed clips, blurry night images) come from poor placement and a weak network, not the camera. We install them so they actually stay online.',
+    serviceName: 'WiFi Camera Installation Dubai',
+    features: [
+      { icon: 'wifi', title: 'Signal checked first', desc: 'We test WiFi strength at each camera position and add an access point or mesh node where the signal is too weak.' },
+      { icon: 'phone', title: 'Set up on your phone', desc: 'The brand app installed on every family phone, with live view, playback and sharing set up before we leave.' },
+      { icon: 'disk', title: 'SD card, NVR or cloud', desc: 'Local SD recording, a small NVR for several cameras, or the brand cloud plan, chosen for how much footage you want to keep.' },
+      { icon: 'cloud', title: '4G cameras', desc: 'For sites, farms and construction areas without internet: a SIM-based camera with alerts to your phone.' },
+      { icon: 'bell', title: 'Smart alerts', desc: 'Person detection and activity zones set so you get alerts for people at the door, not every passing car.' },
+      { icon: 'lock', title: 'Secured accounts', desc: 'Strong passwords, two-factor login and firmware updates so the camera does not become a way into your network.' },
+    ],
+    covered: [
+      { title: 'Brands we fit', desc: 'EZVIZ (by Hikvision), Imou (by Dahua) and TP-Link Tapo, or wired Hikvision and Dahua systems where WiFi is not reliable enough.' },
+      { title: 'Rented apartments', desc: 'Minimal-drilling mounts and plug-in power, so the setup comes down cleanly when you move out.' },
+      { title: 'Solar for no-power spots', desc: 'Solar-powered cameras for gates, boundaries and sites where there is no power socket nearby.' },
+      { title: 'Honest about limits', desc: 'For large villas and businesses, wired IP cameras are more reliable and SIRA-friendly. We will say so if WiFi is the wrong choice.' },
+    ],
+    faqs: [
+      { q: 'Do wireless CCTV cameras need WiFi?', a: 'Most do. "Wireless" usually means the video travels over WiFi while the camera still needs power. Battery and solar cameras remove the power cable, and 4G cameras use a SIM instead of WiFi.' },
+      { q: 'Is it legal to install a home camera in Dubai?', a: 'Yes, for your own property. Point cameras only at areas you control: recording neighbours, shared corridors or public areas without consent can breach UAE privacy law. We position cameras with that in mind.' },
+      { q: 'WiFi camera or wired CCTV: which is better?', a: 'WiFi suits one to four cameras in an apartment or small villa. Wired IP cameras are more reliable for larger homes and businesses, and are what SIRA-regulated premises normally require.' },
+      { q: 'Why does my WiFi camera keep going offline?', a: 'Usually weak signal at the camera position, the router changing channel, or a 5 GHz network the camera cannot join. We check signal at each position and fix the network side.' },
+      { q: 'How much does a WiFi camera installation cost?', a: 'It depends on the number of cameras, the brand and whether your network needs an extra access point. We confirm a fixed price after a quick survey, or a call with photos of the property.' },
+    ],
+    related: [
+      { href: '/home-cctv-dubai', label: 'Home & villa CCTV' },
+      { href: '/remote-cctv-monitoring-dubai', label: 'View your cameras on your phone' },
+      { href: '/nanny-monitoring-camera-dubai', label: 'Nanny monitoring cameras' },
+      { href: '/cctv-installation-price-dubai', label: 'CCTV installation prices' },
+    ],
+    ctaTitle: 'Want cameras without the cabling?',
+    ctaSubtitle: 'Tell us the property and how many cameras, and we will say if WiFi is the right choice.',
+    formTitle: 'Get a WiFi camera quote',
   },
 ]
 

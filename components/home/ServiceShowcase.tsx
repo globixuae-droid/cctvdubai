@@ -78,7 +78,7 @@ export default function ServiceShowcase() {
               ))}
             </div>
             <p className="text-gray-400 text-xs leading-relaxed">
-              All our installations comply fully with Dubai Civil Defence, SIRA, TRA, and ISO quality standards. Every project is documented and certified.
+              All our installations comply fully with Dubai Civil Defence, SIRA and TRA requirements. Every project is documented and certified.
             </p>
           </div>
 

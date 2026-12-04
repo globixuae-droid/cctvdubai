@@ -129,6 +129,40 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
+      {/* ── Price ranges (optional) ───────────────────────────── */}
+      {page.priceTable && (
+        <section className="section-pad bg-white">
+          <div className="container-custom">
+            <div className="text-center max-w-2xl mx-auto mb-10">
+              <div className="section-tag">PRICES</div>
+              <h2 className="section-title mb-3">{page.priceTable.heading}</h2>
+              <p className="section-subtitle">{page.priceTable.intro}</p>
+            </div>
+            <div className="max-w-3xl mx-auto overflow-x-auto rounded-xl border border-gray-200">
+              <table className="w-full text-sm">
+                <thead className="bg-gray-50">
+                  <tr>
+                    {page.priceTable.columns.map((c) => (
+                      <th key={c} scope="col" className="text-left font-bold px-4 py-3" style={{ color: '#0F172A' }}>{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {page.priceTable.rows.map((r) => (
+                    <tr key={r[0]} className="border-t border-gray-100">
+                      {r.map((cell, i) => (
+                        <td key={i} className={i === r.length - 1 ? 'px-4 py-3 font-semibold text-blue-700' : 'px-4 py-3 text-gray-600'}>{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="max-w-3xl mx-auto text-xs text-gray-400 mt-3">{page.priceTable.note}</p>
+          </div>
+        </section>
+      )}
+
       {/* ── How we do it ─────────────────────────────────────── */}
       <section className="section-pad bg-white">
         <div className="container-custom">

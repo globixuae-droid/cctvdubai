@@ -7,6 +7,10 @@ const PHONE   = '+971 54 556 6456'
 
 const services = [
   { name: 'CCTV Installation Dubai',  href: '/services/cctv-installation-dubai' },
+  { name: 'CCTV Repair Dubai',        href: '/cctv-repair-dubai' },
+  { name: 'CCTV Maintenance & AMC',   href: '/cctv-maintenance-dubai' },
+  { name: 'CCTV Installation Prices', href: '/cctv-installation-price-dubai' },
+  { name: 'WiFi Camera Installation', href: '/wifi-camera-installation-dubai' },
   { name: 'Gate Barrier Systems',     href: '/services/parking-gate-barrier' },
   { name: 'Structured Cabling UAE',   href: '/services/structured-cabling-uae' },
   { name: 'Access Control Systems',   href: '/services/access-control-systems' },
@@ -159,7 +163,6 @@ export default function Footer() {
             {[
               { code: 'SIRA', color: '#DC2626' },
               { code: 'TRA',  color: '#2563EB' },
-              { code: 'ISO',  color: '#059669' },
               { code: 'DCD',  color: '#7C3AED' },
             ].map((c) => (
               <div key={c.code} className="flex items-center gap-2 text-xs text-slate-500">
