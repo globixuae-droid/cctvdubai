@@ -45,7 +45,7 @@ export default function Footer() {
             </Link>
             <p className="text-blue-400 text-xs font-semibold uppercase tracking-widest mb-4">By Mideatek · SIRA Approved</p>
             <p className="text-slate-500 text-sm leading-relaxed mb-6">
-              Dubai's trusted CCTV, access control, gate barrier, and structured cabling specialist. SIRA-approved, TRA-licensed, ISO certified. 10+ years, 500+ projects.
+              Dubai's trusted CCTV, access control, gate barrier, and structured cabling specialist. SIRA-approved and TRA-licensed. Serving Dubai since 2014.
             </p>
             <div className="flex items-center gap-2.5">
               {[

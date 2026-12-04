@@ -142,7 +142,7 @@ export default function ServicesPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <div className="badge-red mb-5">
-                <Shield size={13} /> SIRA · TRA · ISO 9001:2015 Approved
+                <Shield size={13} /> SIRA Approved · TRA Licensed
               </div>
               <h1 className="text-4xl md:text-5xl font-black font-heading leading-tight mb-5" style={{ color: '#0F172A' }}>
                 Security & ELV Services in Dubai & UAE
@@ -151,7 +151,7 @@ export default function ServicesPage() {
                 Mideatek is Dubai's SIRA-approved ELV systems integrator — one company, one point of contact for every security and technology system in your building.
               </p>
               <div className="grid grid-cols-2 gap-3 mb-8">
-                {['SIRA Approved CCTV', 'TRA Licensed Cabling', 'ISO 9001:2015 Certified', '500+ Projects Delivered', '50+ Certified Engineers', '10+ Years in Dubai'].map((item) => (
+                {['SIRA Approved CCTV', 'TRA Licensed Cabling', '50+ Certified Engineers', '10+ Years in Dubai'].map((item) => (
                   <div key={item} className="flex items-center gap-2 text-sm text-gray-700">
                     <CheckCircle size={15} className="text-green-500 flex-shrink-0" /> {item}
                   </div>
@@ -237,7 +237,7 @@ export default function ServicesPage() {
             <div className="section-tag">INDUSTRIES SERVED</div>
             <h2 className="section-title mb-4">Security Solutions for Every Property Type in Dubai</h2>
             <p className="section-subtitle max-w-2xl mx-auto">
-              From single-bedroom apartments to 50-storey commercial towers — Mideatek has completed 500+ projects across every property type in Dubai and the UAE.
+              From single-bedroom apartments to 50-storey commercial towers — Mideatek has installed systems across every property type in Dubai and the UAE since 2014.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

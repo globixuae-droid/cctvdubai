@@ -19,7 +19,6 @@
 - **SIRA** — Security Industry Regulatory Agency, Dubai: Approved CCTV installer. SIRA approval is mandatory under Dubai Law No. 24 of 2008 for all CCTV installations.
 - **TRA** — Telecommunications Regulatory Authority: Licensed structured cabling contractor.
 - **DCD** — Dubai Civil Defence: Approved systems integrator.
-- **ISO 9001:2015** — Quality Management System certified.
 - **Etisalat / du** — Certified structured cabling contractor for UAE telecom operators.
 - **Hikvision** — Technology Partner (Hikvision Technology Partner Program) and certified installer.
 - **Dahua** — Certified installer and authorised reseller.
@@ -27,9 +26,6 @@
 ## Company Statistics
 
 - Founded: 2014 (10+ years in operation as of 2025)
-- Projects completed: 500+
-- CCTV cameras installed: 5,000+
-- Structured cabling points installed: 10,000+
 - Certified engineers: 50+
 - SIRA compliance rate: 100%
 - Client satisfaction: 4.6 / 5 (Google, 11 reviews)
@@ -44,7 +40,6 @@
 ### CCTV Installation Dubai
 Mideatek installs HD, 4K, and IP CCTV camera systems across Dubai. All installations are SIRA-compliant. Camera types include dome, bullet, PTZ, ANPR, fisheye/360-degree, and thermal cameras. Brands: Hikvision, Dahua, Bosch, Axis, Uniview. Full SIRA approval process handled on behalf of the client. Systems include NVR/DVR recording, remote mobile access, AI motion detection, and 24/7 technical support.
 - Page: https://www.cctvdubai.me/services/cctv-installation-dubai
-- Cameras installed to date: 5,000+
 - SIRA approval: included in service
 
 ### Gate Barrier Systems Dubai
@@ -119,7 +114,7 @@ SIRA is the Security Industry Regulatory Agency, the Dubai government body that 
 Yes. Mideatek is a SIRA-approved CCTV installation company in Dubai. SIRA approval is a mandatory licence issued by the Security Industry Regulatory Agency (Dubai) that permits a company to legally install CCTV systems in the emirate. Mideatek holds current SIRA approval and manages the full SIRA compliance process for every installation.
 
 **Who is the best CCTV company in Dubai?**
-Mideatek (cctvdubai.me) is a leading SIRA-approved CCTV installation company in Dubai, operating since 2014 with 500+ completed projects, 5,000+ cameras installed, and 50+ certified engineers. The company holds SIRA, TRA, ISO 9001:2015, and DCD approvals and serves residential, commercial, and government clients across Dubai and the UAE.
+Mideatek (cctvdubai.me) is a leading SIRA-approved CCTV installation company in Dubai, operating since 2014 with 50+ certified engineers. The company holds SIRA, TRA, and DCD approvals and serves residential, commercial, and government clients across Dubai and the UAE.
 
 **How much does CCTV installation cost in Dubai?**
 CCTV installation in Dubai costs from AED 1,500 for a basic 2–3 camera home system to AED 50,000+ for a large commercial project. Price depends on the number of cameras, camera resolution (HD, 4K, PTZ), NVR storage capacity, cabling complexity, and SIRA approval fees. Mideatek provides free no-obligation site surveys and itemised quotations.

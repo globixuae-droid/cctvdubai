@@ -716,7 +716,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>Why Dubai Businesses Choose Mideatek</h2>
-<p>Mideatek is a fully SIRA and TRA approved CCTV installation company with 10+ years of experience and 500+ projects completed across Dubai and the UAE. We offer:</p>
+<p>Mideatek is a fully SIRA and TRA approved CCTV installation company with 10+ years of experience across Dubai and the UAE. We offer:</p>
 <ul>
   <li>Free site surveys with detailed BOQ and coverage maps</li>
   <li>Genuine Hikvision, Dahua, Bosch, and Axis products from authorised UAE distributors</li>

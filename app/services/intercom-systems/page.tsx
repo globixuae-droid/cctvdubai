@@ -165,7 +165,7 @@ export default function IntercomPage() {
                 ))}
               </div>
               <div className="grid grid-cols-3 gap-3">
-                {[{ value: '500+', label: 'Systems Installed' }, { value: '100%', label: 'Tested & Certified' }, { value: '24/7', label: 'Support' }].map((s) => (
+                {[{ value: 'Free', label: 'Site Survey' }, { value: '100%', label: 'Tested & Certified' }, { value: '24/7', label: 'Support' }].map((s) => (
                   <div key={s.label} className="bg-white rounded-xl p-4 text-center border border-gray-200">
                     <div className="text-2xl font-black font-heading" style={{ color: '#1B3F7C' }}>{s.value}</div>
                     <div className="text-xs text-gray-500 mt-1">{s.label}</div>

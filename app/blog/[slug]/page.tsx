@@ -237,7 +237,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <div className="mt-5 pt-4 border-t border-gray-100 space-y-1.5 text-xs text-gray-400">
                   <div>✓ SIRA Approved Installer</div>
                   <div>✓ TRA Licensed Contractor</div>
-                  <div>✓ ISO 9001:2015 Certified</div>
                   <div>✓ Response within 1 hour</div>
                 </div>
               </div>

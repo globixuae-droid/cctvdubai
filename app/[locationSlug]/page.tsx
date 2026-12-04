@@ -64,7 +64,7 @@ const trustBadges = [
   { icon: Shield,  title: 'SIRA Approved',            desc: 'Fully compliant with Dubai Police SIRA security regulations.' },
   { icon: Award,   title: '10+ Years in Dubai',       desc: 'Local engineers who know the buildings and neighbourhoods.' },
   { icon: Gauge,   title: 'Same-Day Site Survey',     desc: 'Free survey within 24 hours of your enquiry.' },
-  { icon: CheckCircle, title: '500+ Projects Delivered', desc: 'From single apartments to multi-tower commercial fit-outs.' },
+  { icon: CheckCircle, title: 'Fixed, Itemised Quotes', desc: 'Camera-by-camera pricing agreed before any work starts.' },
   { icon: Phone,   title: '24/7 Support',             desc: 'WhatsApp and phone support every day of the year.' },
   { icon: Lock,    title: 'Lifetime Configuration Help', desc: 'Free remote support on app setup, even years after install.' },
 ]

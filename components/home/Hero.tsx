@@ -10,7 +10,7 @@ const WA_PATH = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 const services = ['CCTV Installation', 'Gate Barriers', 'Structured Cabling', 'Access Control', 'Smart Home']
 
 const stats = [
-  { val: '500+', lbl: 'Projects Done' },
+  { val: '2014', lbl: 'Established' },
   { val: '10+',  lbl: 'Years Experience' },
   { val: 'SIRA', lbl: 'Approved' },
   { val: '24/7', lbl: 'Support' },
@@ -186,7 +186,7 @@ export default function Hero() {
 
             {/* Trust badges below form */}
             <div className="flex flex-wrap justify-center gap-4 mt-4">
-              {['SIRA Approved', 'TRA Licensed', 'ISO 9001:2015', 'DCD Certified'].map((cert) => (
+              {['SIRA Approved', 'TRA Licensed', 'DCD Certified'].map((cert) => (
                 <span key={cert} className="flex items-center gap-1.5 text-xs text-gray-500 font-medium">
                   <CheckCircle size={11} className="text-blue-600" /> {cert}
                 </span>

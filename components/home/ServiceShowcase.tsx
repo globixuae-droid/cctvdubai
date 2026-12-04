@@ -2,9 +2,9 @@
 import { CheckCircle } from 'lucide-react'
 
 const stats = [
-  { val: '500+', lbl: 'Projects Completed' },
+  { val: '2014', lbl: 'Established in Dubai' },
   { val: '10+',  lbl: 'Years Experience' },
-  { val: '200+', lbl: 'Happy Clients' },
+  { val: '41',   lbl: 'Dubai Areas Covered' },
   { val: '24/7', lbl: 'Support Available' },
   { val: '100%', lbl: 'SIRA Compliant' },
   { val: '50+',  lbl: 'Certified Engineers' },
@@ -13,7 +13,6 @@ const stats = [
 const certs = [
   { code: 'SIRA', label: 'SIRA Approved',     color: '#DC2626' },
   { code: 'TRA',  label: 'TRA Licensed',       color: '#1D4ED8' },
-  { code: 'ISO',  label: 'ISO 9001:2015',      color: '#059669' },
   { code: 'DCD',  label: 'DCD Approved',       color: '#7C3AED' },
   { code: 'ETIC', label: 'Etisalat Certified', color: '#D97706' },
 ]
@@ -45,7 +44,7 @@ export default function ServiceShowcase() {
 
           {/* Stats */}
           <div>
-            <div className="section-tag">TRUSTED BY 500+ CLIENTS</div>
+            <div className="section-tag">WHY CCTV DUBAI</div>
             <h2 className="text-2xl md:text-3xl font-black font-heading mb-6 leading-snug" style={{ color: '#0F172A' }}>
               SIRA-Approved Since 2014:{' '}<br />
               <span className="text-gradient">Security Systems Installer</span>

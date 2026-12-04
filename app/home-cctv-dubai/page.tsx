@@ -63,7 +63,7 @@ const process = [
 ]
 
 const stats = [
-  { val: '5,000+',  label: 'Cameras Installed in Homes' },
+  { val: 'Free',    label: 'Home Survey' },
   { val: '40m',     label: 'Night Vision Range' },
   { val: '30 days', label: 'Standard Storage' },
   { val: '2-yr',    label: 'Camera Warranty' },

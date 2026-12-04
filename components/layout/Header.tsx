@@ -52,7 +52,6 @@ export default function Header() {
             </span>
             <span className="text-gray-400">✓ SIRA Approved</span>
             <span className="text-gray-400">✓ TRA Licensed</span>
-            <span className="text-gray-400">✓ ISO 9001:2015</span>
           </div>
         </div>
       </div>

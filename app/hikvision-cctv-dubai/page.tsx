@@ -105,7 +105,7 @@ const whyMideatek = [
   { title: 'Certified Hikvision Installer', desc: 'Our engineers hold Hikvision certifications and receive regular product training. We install to manufacturer specification for full warranty compliance.' },
   { title: 'Authorised Reseller', desc: 'We supply genuine Hikvision products through authorised distribution channels. Counterfeit Hikvision products are common in Dubai — we guarantee authentic hardware.' },
   { title: 'SIRA Compliance Included', desc: 'Every Hikvision installation includes SIRA documentation, technical drawings, and submission on your behalf. Certificate issued within 48–72 hours for most projects.' },
-  { title: '500+ Hikvision Projects', desc: 'From single apartments to 500+ camera enterprise systems, we have deployed Hikvision across hotels, residential towers, warehouses, and government facilities in Dubai.' },
+  { title: 'Every Property Type', desc: 'From single apartments to 500+ camera enterprise systems, we have deployed Hikvision across hotels, residential towers, warehouses, and government facilities in Dubai.' },
   { title: 'Full Warranty Support', desc: 'Mideatek provides 2-year warranty on all Hikvision hardware plus lifetime free remote configuration help. Optional AMC extends coverage to 5 years.' },
   { title: 'Integration Expertise', desc: 'We integrate Hikvision CCTV with Hikvision access control, gate barriers, intercoms, and third-party VMS platforms including Milestone, Genetec, and Avigilon.' },
 ]
@@ -208,7 +208,7 @@ export default function HikvisionPage() {
                 Mideatek is a certified Hikvision installer and authorised reseller in Dubai. We supply genuine Hikvision cameras, NVRs, and integrated systems — fully installed, SIRA-compliant, and warranted.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
-                {['Genuine Hikvision products', 'Certified installation engineers', 'SIRA compliance included', '2-year installation warranty', 'App setup & training', '500+ Hikvision projects'].map((item) => (
+                {['Genuine Hikvision products', 'Certified installation engineers', 'SIRA compliance included', '2-year installation warranty', 'App setup & training', 'Hikvision Technology Partner'].map((item) => (
                   <div key={item} className="flex items-center gap-1.5 text-sm text-gray-700 bg-gray-50 border border-gray-200 rounded-full px-3 py-1.5">
                     <CheckCircle size={13} className="text-green-500 flex-shrink-0" /> {item}
                   </div>
@@ -357,7 +357,7 @@ export default function HikvisionPage() {
             <div className="section-tag">WHY MIDEATEK</div>
             <h2 className="section-title mb-4">Why Choose Mideatek as Your Hikvision Installer in Dubai</h2>
             <p className="section-subtitle max-w-2xl mx-auto">
-              Many companies in Dubai sell Hikvision cameras. We are a certified installer with a track record of 500+ completed Hikvision projects across every property type.
+              Many companies in Dubai sell Hikvision cameras. We are a Hikvision Technology Partner and certified installer with completed Hikvision projects across every property type.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

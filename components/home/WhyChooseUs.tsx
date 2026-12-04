@@ -2,7 +2,7 @@ import { Shield, Award, Users, Clock, Wrench, Star } from 'lucide-react'
 
 const reasons = [
   { icon: Shield, title: 'SIRA & TRA Approved',     desc: 'All installations fully comply with Dubai Civil Defence, SIRA, and TRA regulations — certified and documented.' },
-  { icon: Award,  title: 'ISO 9001:2015 Certified', desc: 'Our quality management system ensures consistent, world-class installation standards on every project.' },
+  { icon: Award,  title: 'Free Survey, Fixed Quote', desc: 'An engineer visits, plans every camera position and gives you a fixed, itemised quote — with no obligation.' },
   { icon: Users,  title: '50+ Expert Engineers',    desc: 'Certified engineers with over a decade of ELV, CCTV, and AV field experience across the UAE.' },
   { icon: Clock,  title: 'On-Time Every Time',      desc: 'We commit to project timelines and deliver on schedule. No delays, no surprises.' },
   { icon: Wrench, title: 'End-to-End Service',      desc: 'Design, supply, installation, commissioning, training, and 24/7 after-sales support — all in-house.' },
@@ -23,7 +23,7 @@ export default function WhyChooseUs() {
           <div>
             <div className="section-tag">WHY CHOOSE US</div>
             <h2 className="section-title mb-4">
-              Why 500+ Clients Trust{' '}<br />
+              Why Dubai Chooses{' '}<br />
               <span className="text-gradient">CCTV Dubai</span>
             </h2>
             <p className="text-gray-500 text-lg mb-10 leading-relaxed">
@@ -70,8 +70,8 @@ export default function WhyChooseUs() {
               {/* Stats grid */}
               <div className="grid grid-cols-2 gap-px bg-gray-100">
                 {[
-                  { val: '500+', lbl: 'Projects Completed', sub: 'Since 2014' },
-                  { val: '200+', lbl: 'Happy Clients',      sub: 'Across UAE' },
+                  { val: '2014', lbl: 'Established',        sub: 'In Dubai' },
+                  { val: '41',   lbl: 'Areas Covered',      sub: 'Across Dubai' },
                   { val: '50+',  lbl: 'Certified Engineers', sub: 'On our team' },
                   { val: '10+',  lbl: 'Years Experience',   sub: 'In ELV & AV' },
                 ].map((s) => (

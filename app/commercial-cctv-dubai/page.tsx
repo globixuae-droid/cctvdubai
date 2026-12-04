@@ -143,7 +143,6 @@ export default function CommercialCCTVPage() {
                 We install CCTV systems that meet Dubai Police, SIRA, DMCC, and DED requirements.
                 Certificate issued within{' '}
                 <strong className="text-yellow-400">48–72 hours</strong>.
-                Trusted by 500+ businesses across Dubai.
               </p>
               <ul className="space-y-3 mb-8">
                 {[
@@ -274,7 +273,7 @@ export default function CommercialCCTVPage() {
       <section className="bg-[#1B3F7C] py-10 px-4">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           {[
-            { val: '500+',   label: 'Commercial Clients' },
+            { val: 'Free',   label: 'Site Survey' },
             { val: '48–72h', label: 'Certificate Issuance' },
             { val: '100%',   label: 'SIRA Compliance Rate' },
             { val: '10+',    label: 'Years in Dubai' },

@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
     title: 'About Us – SIRA-Approved CCTV Company Dubai',
-    description: '10+ years, 500+ projects, 50+ engineers. Dubai\'s trusted SIRA-approved CCTV and ELV systems integrator.',
+    description: 'SIRA-approved CCTV and ELV systems integrator based in Karama, Dubai since 2014.',
     url: `${BASE}/about`,
   },
 }
 
 const stats = [
-  { value: '500+',  label: 'Projects Completed',  icon: Building },
+  { value: '2014',  label: 'Established',         icon: Building },
   { value: '10+',   label: 'Years Experience',     icon: Star },
   { value: '100%',  label: 'SIRA Compliant',       icon: Shield },
   { value: '50+',   label: 'Expert Engineers',     icon: Users },
@@ -40,7 +40,6 @@ const values = [
 const certifications = [
   { code: 'SIRA', name: 'Security Industry Regulatory Agency — Approved CCTV Installer', color: '#DC2626' },
   { code: 'TRA',  name: 'Telecommunications Regulatory Authority — Licensed Contractor',  color: '#1D4ED8' },
-  { code: 'ISO',  name: 'ISO 9001:2015 Quality Management Certified',                     color: '#059669' },
   { code: 'ETI',  name: 'Etisalat & du Approved Structured Cabling Contractor',           color: '#2563EB' },
   { code: 'HIK',  name: 'Hikvision Technology Partner',                                   color: '#334155' },
 ]
@@ -68,7 +67,7 @@ const aboutSchema = {
   '@id': `${BASE}/about#webpage`,
   name: 'About Mideatek — SIRA Approved CCTV & ELV Company Dubai',
   url: `${BASE}/about`,
-  description: 'Mideatek is a SIRA-approved CCTV installation and ELV systems integration company based in Dubai, UAE. Founded in 2014, with 10+ years experience, 500+ completed projects, and 50+ certified engineers.',
+  description: 'Mideatek is a SIRA-approved CCTV installation and ELV systems integration company based in Dubai, UAE. Founded in 2014, with 10+ years of experience and 50+ certified engineers.',
   about: { '@id': `${BASE}/#business` },
   breadcrumb: {
     '@type': 'BreadcrumbList',
