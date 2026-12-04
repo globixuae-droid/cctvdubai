@@ -131,9 +131,8 @@ export default function ContactPage() {
                   <span className="font-bold">Office Hours & Support</span>
                 </div>
                 <div className="space-y-2 text-sm text-white/80">
-                  <div className="flex justify-between"><span>Monday – Friday</span><span className="font-semibold text-white">8:00 AM – 6:00 PM</span></div>
-                  <div className="flex justify-between"><span>Saturday</span><span className="font-semibold text-white">9:00 AM – 4:00 PM</span></div>
-                  <div className="flex justify-between"><span>Sunday</span><span className="font-semibold text-white">By appointment</span></div>
+                  <div className="flex justify-between"><span>Monday – Saturday</span><span className="font-semibold text-white">8:00 AM – 6:00 PM</span></div>
+                  <div className="flex justify-between"><span>Sunday</span><span className="font-semibold text-white">Closed</span></div>
                   <div className="flex justify-between border-t border-white/20 pt-2 mt-2">
                     <span>Emergency Support</span><span className="font-semibold text-red-300">24/7</span>
                   </div>
