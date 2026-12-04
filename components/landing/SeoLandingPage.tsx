@@ -76,7 +76,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
 
           <div className="grid lg:grid-cols-2 gap-14 items-start">
             <div>
-              <div className="section-tag">{area === 'Dubai' ? 'SIRA APPROVED · DUBAI' : `SERVING ${area.toUpperCase()}`}</div>
+              <div className="section-tag">{page.heroTag ?? (area === 'Dubai' ? 'SIRA APPROVED · DUBAI' : `SERVING ${area.toUpperCase()}`)}</div>
               <h1 className="section-title mb-5">{page.h1}</h1>
               <p className="section-subtitle mb-8">{page.intro}</p>
 
@@ -88,7 +88,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
               </div>
 
               <div className="flex flex-wrap gap-x-5 gap-y-2 mt-6 text-sm text-gray-500">
-                {['SIRA approved', 'Free site survey', '10+ years in Dubai', '2-year warranty'].map((t) => (
+                {(page.badges ?? ['SIRA approved', 'Free site survey', '10+ years in Dubai', '2-year warranty']).map((t) => (
                   <span key={t} className="flex items-center gap-1.5">
                     <CheckCircle size={14} className="text-green-600 flex-shrink-0" /> {t}
                   </span>

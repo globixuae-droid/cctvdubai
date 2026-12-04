@@ -43,6 +43,10 @@ export interface LandingPage {
   related: RelatedLink[]
   /** City for Service schema areaServed and hero tag. Defaults to Dubai. */
   area?: string
+  /** Hero tag override, e.g. a local approval. */
+  heroTag?: string
+  /** Hero trust strip override. */
+  badges?: string[]
   ctaTitle: string
   ctaSubtitle: string
   formTitle: string
@@ -765,22 +769,24 @@ export const LANDING_PAGES: LandingPage[] = [
   // ─────────────────────────────────────────────────────────────── 15
   // Keyword gap (Dec 2026): "cctv installation sharjah", "cctv camera installation
   // company in sharjah", "security camera installation sharjah".
-  // Sharjah is NOT under Dubai's SIRA — copy must not claim SIRA covers it, and must
-  // not claim a Sharjah Police approval the company has not confirmed.
+  // Sharjah is NOT under Dubai's SIRA. Mideatek holds a Sharjah Police certificate
+  // (confirmed by the owner 2026-12-04), which is the relevant local approval.
   {
     slug: 'cctv-installation-sharjah',
     area: 'Sharjah',
-    title: 'CCTV Installation Sharjah – Homes & Business',
+    heroTag: 'SHARJAH POLICE CERTIFIED',
+    badges: ['Sharjah Police certified', 'Free site survey', '10+ years in the UAE', '2-year warranty'],
+    title: 'CCTV Installation Sharjah – Police Certified',
     description:
-      'CCTV camera installation in Sharjah for villas, apartments, shops, offices and warehouses. HD and 4K cameras, phone viewing, maintenance. Free site survey.',
+      'Sharjah Police certified CCTV installation for villas, apartments, shops, offices and warehouses in Sharjah. HD and 4K cameras, phone viewing. Free survey.',
     keywords: [
       'CCTV installation Sharjah', 'CCTV camera installation Sharjah', 'CCTV company Sharjah',
       'security camera installation Sharjah', 'CCTV camera Sharjah', 'CCTV installation companies in Sharjah',
-      'CCTV maintenance Sharjah',
+      'CCTV maintenance Sharjah', 'Sharjah Police approved CCTV company',
     ],
-    h1: 'CCTV Installation in Sharjah',
+    h1: 'Sharjah Police Certified CCTV Installation in Sharjah',
     intro:
-      'We install and maintain CCTV across Sharjah as well as Dubai: villas in Al Rahmaniya and Al Tay, apartments in Al Nahda and Al Majaz, shops and offices in Al Taawun and Muwaileh, and warehouses in the industrial areas. Same engineers, same equipment, and a fixed quote after a free survey.',
+      'We install and maintain CCTV across Sharjah as well as Dubai: villas in Al Rahmaniya and Al Tay, apartments in Al Nahda and Al Majaz, shops and offices in Al Taawun and Muwaileh, and warehouses in the industrial areas. We hold a Sharjah Police certificate, so commercial systems are designed to Sharjah requirements from the start, with a fixed quote after a free survey.',
     serviceName: 'CCTV Installation Sharjah',
     features: [
       { icon: 'camera', title: 'HD & 4K cameras', desc: 'Hikvision, Dahua and Uniview cameras chosen for each position: faces at the door, wide views of yards, plates at the gate.' },
@@ -791,14 +797,14 @@ export const LANDING_PAGES: LandingPage[] = [
       { icon: 'wrench', title: 'Maintenance & repair', desc: 'Service visits and fault repair for systems in Sharjah, including ones another company installed.' },
     ],
     covered: [
-      { title: 'Sharjah requirements checked', desc: 'Commercial premises in Sharjah follow Sharjah Police security requirements rather than Dubai SIRA rules. We confirm what applies to your premises during the survey.' },
+      { title: 'Sharjah Police certified', desc: 'Commercial CCTV in Sharjah follows Sharjah Police requirements, not Dubai SIRA rules. We are Sharjah Police certified and design camera positions, recording and retention to meet them.' },
       { title: 'Homes and villas', desc: 'Gate, driveway, entrances and garden coverage, positioned to cover your property only, not neighbours or the street.' },
       { title: 'One contractor for both emirates', desc: 'Businesses with branches in Dubai and Sharjah can use one installer, one equipment standard and one maintenance contract.' },
       { title: 'Fixed, itemised quote', desc: 'Every camera, cable run and recorder listed with its price after a free site survey.' },
     ],
     faqs: [
       { q: 'Do you install CCTV in Sharjah or only in Dubai?', a: 'Both. We install and maintain CCTV in Sharjah for homes, shops, offices and warehouses, with the same engineers and equipment we use in Dubai.' },
-      { q: 'Does SIRA approval apply in Sharjah?', a: 'No. SIRA regulates security systems in Dubai. In Sharjah, commercial CCTV follows Sharjah Police requirements. We check which rules apply to your premises during the survey.' },
+      { q: 'Are you approved to install CCTV in Sharjah?', a: 'Yes. We hold a Sharjah Police certificate. SIRA regulates security systems in Dubai, while commercial CCTV in Sharjah follows Sharjah Police requirements, and we are certified for both.' },
       { q: 'How much does CCTV installation cost in Sharjah?', a: 'Pricing is in line with Dubai: a small apartment system typically starts around AED 1,500, and a 4–8 camera villa system is usually AED 3,500 – 8,000. You get a fixed quote after the survey.' },
       { q: 'Can I view my Sharjah cameras from Dubai or abroad?', a: 'Yes. We set up the mobile app so you can watch live and recorded footage from anywhere with an internet connection.' },
       { q: 'Do you repair CCTV systems in Sharjah that someone else installed?', a: 'Yes. We service and repair all common brands in Sharjah, whoever installed them.' },
