@@ -7,9 +7,8 @@ import {
 } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Commercial CCTV Installation Dubai | SIRA Approved Company | DMCC & DED Ready',
-  description:
-    'SIRA-approved commercial CCTV installation in Dubai. DMCC and DED compliance certificates issued in 48–72 hrs. Offices, retail, warehouses, restaurants. Free survey — +971 54 556 6456.',
+  title: 'Commercial CCTV Installation in Dubai',
+  description: 'SIRA-approved commercial CCTV for offices, shops, restaurants and warehouses in Dubai. DMCC and DED-ready systems with certificate support. Free survey.',
   keywords: [
     'commercial CCTV installation Dubai',
     'SIRA approved CCTV company Dubai',
@@ -25,7 +24,8 @@ export const metadata: Metadata = {
     'commercial surveillance system Dubai',
   ],
   openGraph: {
-    title: 'Commercial CCTV Installation Dubai | SIRA Approved | DMCC & DED Ready',
+    images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
+    title: 'Commercial CCTV Installation in Dubai',
     description:
       'SIRA-approved commercial CCTV for offices, retail, warehouses & restaurants in Dubai. Fast compliance certificates in 48–72 hrs.',
     url: 'https://www.cctvdubai.me/commercial-cctv-dubai',

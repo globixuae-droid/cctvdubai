@@ -67,7 +67,7 @@ export default function Testimonials() {
                 <Star key={i} size={18} className="text-yellow-400 fill-yellow-400" />
               ))}
             </div>
-            <span className="text-gray-500 text-sm">4.9/5 average rating from verified clients</span>
+            <span className="text-gray-500 text-sm">Rated 4.6/5 on Google (11 reviews)</span>
           </div>
         </div>
 
@@ -116,17 +116,8 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Client logos strip */}
-        <div className="mt-14 text-center">
-          <p className="text-gray-400 text-sm mb-5 uppercase tracking-widest font-medium">Trusted by leading companies</p>
-          <div className="flex flex-wrap items-center justify-center gap-8">
-            {['Emaar', 'DAMAC', 'Meraas', 'Al Futtaim', 'Azizi', 'Nakheel', 'Meydan'].map((client) => (
-              <div key={client} className="text-gray-400 font-bold font-heading text-base hover:text-blue-700 transition-colors cursor-default">
-                {client}
-              </div>
-            ))}
-          </div>
-        </div>
+        {/* "Trusted by Emaar / DAMAC / Nakheel…" strip removed: only list named
+            clients you can show a signed project or permission for. */}
       </div>
     </section>
   )

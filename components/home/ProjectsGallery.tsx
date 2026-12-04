@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { ChevronRight, MapPin } from 'lucide-react'
 
 const categories = ['All', 'CCTV', 'Access Control', 'Gate Barrier', 'AV Systems', 'Smart Home', 'Cabling']
@@ -122,9 +123,9 @@ export default function ProjectsGallery() {
               onMouseLeave={e => (e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,0.06)')}>
 
               <div className="relative overflow-hidden h-52 bg-gray-100">
-                <img src={project.image} alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  onError={(e) => { const img = e.target as HTMLImageElement; img.src = project.fallback }} />
+                <Image src={project.image} alt={project.title} fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
                 <div className="absolute bottom-3 left-3 flex gap-1.5 flex-wrap">
                   {project.tags.slice(0, 2).map((tag) => (

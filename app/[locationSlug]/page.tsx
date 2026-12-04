@@ -4,10 +4,15 @@ import Link from 'next/link'
 import { Shield, CheckCircle, Phone, ChevronRight, Camera, Lock, Wifi, Video, Home as HomeIcon, Gauge, MapPin, Award } from 'lucide-react'
 import LeadForm from '@/components/shared/LeadForm'
 import CTASection from '@/components/shared/CTASection'
+import Image from 'next/image'
 import { LOCATIONS, getLocation, getNearbyLocations } from '@/lib/locations'
+import { blogPosts } from '@/lib/blog'
 
 const BASE = 'https://www.cctvdubai.me'
 const URL_PREFIX = 'cctv-installation-'
+
+// Real Mideatek install photos (public/images/projects/cctv)
+const INSTALL_PHOTOS = Array.from({ length: 12 }, (_, i) => `/images/projects/cctv/cctv-${i + 1}.jpg`)
 
 export const dynamicParams = false
 
@@ -25,8 +30,22 @@ export async function generateMetadata({ params }: { params: { locationSlug: str
   if (!areaSlug) return {}
   const loc = getLocation(areaSlug)
   if (!loc) return {}
-  const title = `CCTV Installation ${loc.name} | SIRA Approved CCTV Company | Free Survey`
-  const description = `Professional CCTV installation in ${loc.name}, Dubai. SIRA-approved technicians, ${loc.propertyMix}, same-day survey. Call +971 54 556 6456 for a free quote.`
+  // Keep the full title (incl. " | CCTV Dubai" from the layout template) ≤ ~62 chars
+  // and the description ≤ ~158 chars so Google doesn't truncate them.
+  const base = `CCTV Installation ${loc.name}`
+  const inDubai = /dubai/i.test(loc.name)
+  const title =
+    base.length + 16 + 13 <= 62 ? `${base} – SIRA Approved`
+    : !inDubai && base.length + 7 + 13 <= 62 ? `${base}, Dubai`
+    : base
+  // Use as many of the area's property types as fit, so each description is unique.
+  const place = inDubai ? loc.name : `${loc.name}, Dubai`
+  const head = `SIRA-approved CCTV installation in ${place} for `
+  const tail = '. Free same-day site survey. Call 054 556 6456.'
+  const mix = loc.propertyMix.split(',').map((s) => s.trim()).filter(Boolean)
+  let n = mix.length
+  while (n > 1 && (head + mix.slice(0, n).join(', ') + tail).length > 158) n--
+  const description = head + mix.slice(0, n).join(', ') + tail
   return {
     title,
     description,
@@ -36,7 +55,7 @@ export async function generateMetadata({ params }: { params: { locationSlug: str
       title: `CCTV Installation ${loc.name} | SIRA Approved`,
       description,
       url: `${BASE}/${URL_PREFIX}${loc.slug}`,
-      images: [{ url: '/images/projects/cctv/cctv-10.jpg', width: 1200, height: 630, alt: `CCTV Installation ${loc.name}` }],
+      images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: `CCTV Installation ${loc.name}` }],
     },
   }
 }
@@ -137,6 +156,18 @@ export default function LocationPage({ params }: { params: { locationSlug: strin
   ].slice(0, 8)
 
   const allFaqs = [...universalFaqs, ...loc.uniqueFaqs]
+
+  // Rotate photos and guides by the area's position so each page gets a different mix.
+  const locIdx = Math.max(0, LOCATIONS.findIndex((l) => l.slug === loc.slug))
+  const installPhotos = [0, 1, 2].map((k) => INSTALL_PHOTOS[(locIdx * 3 + k) % INSTALL_PHOTOS.length])
+  const areaPost = loc.blogPostSlug ? blogPosts.find((p) => p.slug === loc.blogPostSlug) : undefined
+  const otherPosts = blogPosts.filter((p) => p.slug !== areaPost?.slug && !p.slug.match(/dubai-marina|jumeirah-village-circle|business-bay/))
+  const guides = [
+    ...(areaPost ? [areaPost] : []),
+    ...[0, 1, 2, 3].map((k) => otherPosts[(locIdx * 2 + k * 5) % otherPosts.length]),
+  ]
+    .filter((p, i, arr) => arr.findIndex((q) => q.slug === p.slug) === i)
+    .slice(0, 4)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -394,6 +425,53 @@ export default function LocationPage({ params }: { params: { locationSlug: strin
                 <h3 className="font-semibold mb-2" style={{ color: '#0F172A' }}>{faq.q}</h3>
                 <p className="text-gray-500 text-sm leading-relaxed">{faq.a}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Real install photos — rotated per area so pages aren't identical */}
+      <section className="section-pad bg-white">
+        <div className="container-custom">
+          <div className="text-center mb-10">
+            <div className="section-tag">OUR WORK</div>
+            <h2 className="section-title mb-4">Recent Mideatek CCTV Installations in Dubai</h2>
+            <p className="section-subtitle max-w-2xl mx-auto">Real photos from our own installations — the same team and standard of work you get in {loc.name}.</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {installPhotos.map((src, i) => (
+              <div key={src} className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-gray-200 bg-gray-100">
+                <Image
+                  src={src}
+                  alt={`CCTV camera installation by Mideatek in Dubai – photo ${i + 1}`}
+                  fill
+                  sizes="(max-width: 640px) 100vw, 33vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-6">
+            <Link href="/projects" className="text-sm font-semibold inline-flex items-center gap-1.5 hover:gap-2 transition-all" style={{ color: '#1B3F7C' }}>
+              See more of our projects <ChevronRight size={15} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Helpful guides — spreads internal links to the blog */}
+      <section className="section-pad" style={{ background: '#F8FAFC' }}>
+        <div className="container-custom">
+          <div className="text-center mb-10">
+            <div className="section-tag">GUIDES</div>
+            <h2 className="section-title mb-4">Before You Install CCTV in {loc.name}</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {guides.map((g) => (
+              <Link key={g.slug} href={`/blog/${g.slug}`} className="bg-white rounded-2xl p-5 border border-gray-200 hover:shadow-md hover:border-blue-200 transition-all group">
+                <div className="text-xs text-gray-400 mb-2">{g.category} guide</div>
+                <h3 className="font-bold font-heading text-base leading-snug group-hover:text-blue-700 transition-colors" style={{ color: '#0F172A' }}>{g.title}</h3>
+              </Link>
             ))}
           </div>
         </div>

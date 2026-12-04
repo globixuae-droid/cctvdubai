@@ -7,8 +7,8 @@ import { LOCATIONS } from '@/lib/locations'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Areas We Serve | CCTV Installation Across Dubai | SIRA Approved',
-  description: 'SIRA-approved CCTV installation across 41 Dubai communities — from Dubai Marina and Palm Jumeirah to DIP, Mirdif, and Karama. Free same-day site survey, fixed quotes.',
+  title: 'CCTV Installation Areas Across Dubai',
+  description: 'SIRA-approved CCTV installation in 41 Dubai communities, from Dubai Marina and Palm Jumeirah to DIP, Mirdif and Karama. Free same-day site survey.',
   keywords: [
     'CCTV installation Dubai areas',
     'SIRA approved CCTV all Dubai',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/areas` },
   openGraph: {
-    title: 'Areas We Serve | CCTV Installation Across Dubai',
+    title: 'CCTV Installation Areas Across Dubai',
     description: 'SIRA-approved CCTV installation in 41 Dubai communities. Free site survey.',
     url: `${BASE}/areas`,
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', width: 1200, height: 630, alt: 'CCTV Installation Across Dubai' }],

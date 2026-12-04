@@ -4,10 +4,14 @@ import { blogPosts } from '@/lib/blog'
 
 const BASE = 'https://www.cctvdubai.me'
 
+// Date of the last real content change to the static/area pages. Bump this when
+// you edit them — a lastmod that changes on every build is ignored by Google.
+const SITE_UPDATED = new Date('2026-12-04')
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const locationEntries: MetadataRoute.Sitemap = LOCATIONS.map((l) => ({
     url: `${BASE}/cctv-installation-${l.slug}`,
-    lastModified: new Date(),
+    lastModified: SITE_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.88,
   }))
@@ -22,92 +26,92 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: BASE,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
       url: `${BASE}/services`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.92,
     },
     {
       url: `${BASE}/services/cctv-installation-dubai`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.95,
     },
     {
       url: `${BASE}/services/parking-gate-barrier`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE}/services/structured-cabling-uae`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE}/services/access-control-systems`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${BASE}/services/intercom-systems`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${BASE}/services/smart-home-automation`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${BASE}/services/audio-visual-systems`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${BASE}/projects`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${BASE}/about`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${BASE}/contact`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${BASE}/blog`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${BASE}/areas`,
-      lastModified: new Date(),
+      lastModified: SITE_UPDATED,
       changeFrequency: 'weekly',
       priority: 0.85,
     },
-    { url: `${BASE}/commercial-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.85 },
-    { url: `${BASE}/home-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.85 },
-    { url: `${BASE}/hikvision-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.88 },
-    { url: `${BASE}/dahua-cctv-dubai`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.88 },
+    { url: `${BASE}/commercial-cctv-dubai`, lastModified: SITE_UPDATED, changeFrequency: 'monthly' as const, priority: 0.85 },
+    { url: `${BASE}/home-cctv-dubai`, lastModified: SITE_UPDATED, changeFrequency: 'monthly' as const, priority: 0.85 },
+    { url: `${BASE}/hikvision-cctv-dubai`, lastModified: SITE_UPDATED, changeFrequency: 'monthly' as const, priority: 0.88 },
+    { url: `${BASE}/dahua-cctv-dubai`, lastModified: SITE_UPDATED, changeFrequency: 'monthly' as const, priority: 0.88 },
     ...locationEntries,
     ...blogEntries,
   ]

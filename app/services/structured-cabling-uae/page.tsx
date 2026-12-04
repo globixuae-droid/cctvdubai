@@ -9,8 +9,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Structured Cabling Dubai | Cat6, Cat6A & Fiber Optic Network Cabling UAE',
-  description: 'Expert structured cabling installation in Dubai & UAE. Cat6, Cat6A, fiber optic, server room & data centre infrastructure. TRA, Etisalat & du certified. TIA/EIA-568 compliant. Serving offices, warehouses & hotels across Dubai. Free site survey — call +971 54 556 6456.',
+  title: 'Structured Cabling Dubai – Cat6 & Fiber Optic',
+  description: 'Cat6, Cat6A and fibre optic structured cabling in Dubai for offices, warehouses and hotels. Tested, labelled and documented to TIA-568. Free survey.',
   keywords: [
     'structured cabling Dubai',
     'network cabling UAE',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/structured-cabling-uae` },
   openGraph: {
-    title: 'Structured Cabling Dubai | Cat6 & Fiber Optic Network Cabling UAE',
+    title: 'Structured Cabling Dubai – Cat6 & Fiber Optic',
     description: 'Cat6, Cat6A, fiber optic & server room cabling. Etisalat certified. TIA/EIA compliant. Free site survey.',
     url: `${BASE}/services/structured-cabling-uae`,
     images: [{ url: '/images/projects/structured-cabling/cabling-7.jpg', width: 1200, height: 630, alt: 'Structured Cabling Dubai' }],

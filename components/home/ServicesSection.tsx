@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import Image from 'next/image'
 import { ChevronRight } from 'lucide-react'
 
 const WA_LINK = 'https://wa.me/971545566456?text=Hi%2C%20I%20need%20a%20quote%20for%20'
@@ -76,7 +77,7 @@ export default function ServicesSection() {
         <div className="text-center mb-14">
           <div className="section-tag">OUR CORE SERVICES</div>
           <h2 className="section-title mb-4">
-            Complete Security &amp; Technology<br />Solutions in Dubai
+            Complete Security &amp; Technology{' '}<br />Solutions in Dubai
           </h2>
           <p className="section-subtitle max-w-2xl mx-auto">
             From CCTV surveillance to smart home automation — SIRA-approved, TRA-licensed, and fully certified installations across the UAE.
@@ -94,9 +95,9 @@ export default function ServicesSection() {
 
               {/* Image */}
               <div className="relative h-60 md:h-72 overflow-hidden">
-                <img src={svc.image} alt={svc.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                  onError={(e) => { (e.target as HTMLImageElement).src = svc.fallback }} />
+                <Image src={svc.image} alt={svc.title} fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                 <span className={`absolute top-4 left-4 ${svc.tagColor} text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg`}>
                   {svc.tag}

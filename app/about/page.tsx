@@ -7,8 +7,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'About Mideatek | SIRA Approved CCTV & ELV Company Dubai',
-  description: 'Mideatek is Dubai\'s SIRA-approved CCTV installation and ELV systems integrator. 10+ years, 500+ projects, 50+ engineers. TRA licensed, ISO certified. Based in Karama, Dubai.',
+  title: 'About Us – SIRA-Approved CCTV Company Dubai',
+  description: 'Mideatek (CCTV Dubai) is a SIRA-approved CCTV and ELV installer based in Karama, Dubai since 2014. Meet the team behind your security system.',
   keywords: [
     'about Mideatek', 'SIRA approved CCTV company Dubai', 'ELV company Dubai',
     'AV systems integrator UAE', 'Mideatek Dubai', 'CCTV company Dubai',
@@ -16,7 +16,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/about` },
   openGraph: {
-    title: 'About Mideatek | SIRA Approved CCTV & ELV Company Dubai',
+    images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
+    title: 'About Us – SIRA-Approved CCTV Company Dubai',
     description: '10+ years, 500+ projects, 50+ engineers. Dubai\'s trusted SIRA-approved CCTV and ELV systems integrator.',
     url: `${BASE}/about`,
   },

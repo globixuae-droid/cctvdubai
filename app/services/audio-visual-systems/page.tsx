@@ -8,8 +8,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Audio Visual Systems Dubai | Video Wall, BGM & AV Company UAE | Free Consultation',
-  description: 'Premium audio visual & video wall solutions in Dubai — LED & LCD video walls, background music (BGM), conference AV, digital signage & home theatre. Sony, Samsung, Bose, QSC. Serving hotels, malls, offices & luxury villas. Free consultation — call +971 54 556 6456.',
+  title: 'Audio Visual Systems Dubai – Video Walls & AV',
+  description: 'Video walls, background music, conference room AV, digital signage and home theatre installed in Dubai for hotels, offices and villas. Free consultation.',
   keywords: [
     'audio visual Dubai', 'AV company UAE', 'video wall Dubai',
     'LED video wall Dubai', 'background music Dubai', 'BGM system UAE',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/audio-visual-systems` },
   openGraph: {
-    title: 'Audio Visual Systems Dubai | Video Wall, BGM & AV Company UAE',
+    title: 'Audio Visual Systems Dubai – Video Walls & AV',
     description: 'LED & LCD video walls, background music, conference AV & digital signage in Dubai. Sony, Samsung, Bose, QSC. Free consultation.',
     url: `${BASE}/services/audio-visual-systems`,
     images: [{ url: '/images/projects/cctv/cctv-12.jpg', width: 1200, height: 630, alt: 'Audio Visual Systems Dubai by Mideatek' }],

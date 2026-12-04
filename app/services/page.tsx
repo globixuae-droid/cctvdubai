@@ -7,8 +7,8 @@ import LeadForm from '@/components/shared/LeadForm'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Security & ELV Services Dubai | CCTV, Access Control, Gate Barrier, Smart Home',
-  description: 'Complete security and ELV services in Dubai by Mideatek — SIRA-approved CCTV installation, access control, gate barriers, structured cabling, intercom, smart home automation, and AV systems. Free site survey — call +971 54 556 6456.',
+  title: 'CCTV & Security System Services in Dubai',
+  description: 'CCTV installation, access control, gate barriers, intercoms, structured cabling, smart home and AV systems across Dubai. SIRA approved. Free survey.',
   keywords: [
     'CCTV installation Dubai', 'access control Dubai', 'gate barrier Dubai',
     'structured cabling Dubai', 'intercom system Dubai', 'smart home Dubai',
@@ -17,7 +17,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services` },
   openGraph: {
-    title: 'Security & ELV Services Dubai | Mideatek',
+    images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
+    title: 'CCTV & Security System Services in Dubai',
     description: 'SIRA-approved CCTV, access control, gate barriers, structured cabling, intercom & smart home. Free survey across Dubai.',
     url: `${BASE}/services`,
   },

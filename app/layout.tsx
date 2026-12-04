@@ -9,11 +9,11 @@ const BASE = 'https://www.cctvdubai.me'
 export const metadata: Metadata = {
   metadataBase: new URL(BASE),
   title: {
-    default: 'CCTV Dubai | #1 SIRA Approved CCTV Installation Company UAE',
-    template: '%s | CCTV Dubai — cctvdubai.me',
+    default: 'CCTV Installation Dubai – SIRA Approved | CCTV Dubai',
+    template: '%s | CCTV Dubai',
   },
   description:
-    'Dubai\'s #1 SIRA-approved CCTV installation company. Expert CCTV cameras, gate barrier systems, structured cabling (Cat6/fiber), access control, intercom & smart home automation across Dubai & UAE. Free site survey — call +971 54 556 6456.',
+    'SIRA-approved CCTV installation in Dubai since 2014. HD and 4K cameras, gate barriers, access control and cabling for homes and businesses. Free site survey.',
   keywords: [
     'CCTV installation Dubai',
     'CCTV company Dubai',
@@ -62,19 +62,18 @@ export const metadata: Metadata = {
   openGraph: {
     type:      'website',
     locale:    'en_AE',
-    url:       BASE,
-    siteName:  'CCTV Dubai — cctvdubai.me',
-    title:     'CCTV Dubai | #1 SIRA Approved CCTV Installation Company UAE',
+    siteName:  'CCTV Dubai',
+    title:     'CCTV Installation Dubai – SIRA Approved | CCTV Dubai',
     description: 'SIRA-approved CCTV installation, gate barriers, structured cabling, access control and intercom systems. Free site survey. WhatsApp: 054 556 6456.',
   },
   twitter: {
     card:        'summary_large_image',
-    title:       'CCTV Dubai | #1 SIRA Approved CCTV & Security Systems UAE',
+    title:       'CCTV Installation Dubai – SIRA Approved | CCTV Dubai',
     description: 'SIRA-approved CCTV, gate barriers, access control, structured cabling & intercom. Free survey. cctvdubai.me',
   },
-  alternates: {
-    canonical: BASE,
-  },
+  // No site-wide canonical here: every page sets its own self-referencing
+  // canonical. A layout-level canonical leaks to pages that forget to set one
+  // and tells Google they are duplicates of the homepage.
   verification: {
     google: '1nqlCfC-Yyto5e_WxlWBiXKTCs2Yvj8NyrT9avO2b1Y',
   },

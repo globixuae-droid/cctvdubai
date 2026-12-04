@@ -11,21 +11,69 @@ export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }))
 }
 
+// Short <title> tags (≤ ~49 chars + " | CCTV Dubai") so Google shows them in full.
+// The on-page H1 keeps the longer post.title. Year-less where the content is evergreen.
+const SEO_TITLES: Record<string, string> = {
+  'cctv-installation-cost-dubai-2025':               'CCTV Installation Cost in Dubai – Price Guide',
+  'sira-approval-cctv-dubai-guide-2025':             'SIRA Approval for CCTV in Dubai – Full Guide',
+  'best-cctv-cameras-dubai-villas-homes-2025':       'Best CCTV Cameras for Dubai Villas & Homes',
+  'structured-cabling-cat6-fiber-optic-dubai-guide': 'Cat6 vs Cat6A vs Fiber Cabling in Dubai',
+  'gate-barrier-systems-dubai-guide-2025':           'BFT vs FAAC vs CAME Gate Barriers in Dubai',
+  'cctv-camera-types-dubai-guide-2025':              'CCTV Camera Types Explained: Dome, Bullet, PTZ',
+  'how-to-choose-cctv-company-dubai-2025':           'How to Choose a CCTV Company in Dubai',
+  'cctv-maintenance-dubai-amc-contract-guide-2025':  'CCTV Maintenance & AMC Contracts in Dubai',
+  'ip-camera-vs-analog-cctv-dubai-guide-2025':       'IP Camera vs Analog CCTV: Which for Dubai?',
+  'cctv-installation-dubai-marina-2026':             'Dubai Marina CCTV Guide for Apartments & Towers',
+  'cctv-installation-jumeirah-village-circle-2026':  'JVC CCTV Guide for Villas, Flats & Retail',
+  'cctv-installation-business-bay-dubai-2026':       'Business Bay CCTV Guide for Offices & Towers',
+  'villa-cctv-installation-dubai-guide-2026':        'Villa CCTV Installation in Dubai – Full Guide',
+  'warehouse-cctv-installation-dubai-guide-2026':    'Warehouse CCTV Installation in Dubai – Guide',
+  'restaurant-cctv-installation-dubai-guide-2026':   'Restaurant CCTV in Dubai – Rules, Costs, Cameras',
+  'office-cctv-installation-dubai-guide-2026':       'Office CCTV Installation in Dubai – Guide',
+  'access-control-system-cost-dubai-2026':           'Access Control System Cost in Dubai (2026)',
+  'gate-barrier-system-dubai-cost-guide-2026':       'Gate Barrier Cost in Dubai – Installation Guide',
+  'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
+}
+
+const OG_IMAGE_BY_CATEGORY: Record<string, string> = {
+  'Structured Cabling': '/images/projects/structured-cabling/cabling-7.jpg',
+  'Gate Barriers':      '/images/projects/gate-barrier/barrier-2.jpg',
+  'Access Control':     '/images/projects/access-control/access-control-1.jpg',
+}
+
+function ogImageFor(category: string) {
+  return OG_IMAGE_BY_CATEGORY[category] ?? '/images/projects/cctv/cctv-10.jpg'
+}
+
+/** Trim to ≤158 chars, preferring a full sentence, so the snippet isn't cut mid-word. */
+function metaDescription(text: string, max = 158) {
+  if (text.length <= max) return text
+  const cut = text.slice(0, max)
+  const lastStop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '))
+  if (lastStop >= 120) return cut.slice(0, lastStop + 1)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:—–-]\s*$/, '') + '…'
+}
+
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const post = getBlogPost(params.slug)
   if (!post) return {}
+  const title = SEO_TITLES[post.slug] ?? post.title
+  const description = metaDescription(post.excerpt)
+  const image = ogImageFor(post.category)
   return {
-    title: post.title,
-    description: post.excerpt,
+    title,
+    description,
     keywords: post.keywords,
     alternates: { canonical: `${BASE}/blog/${post.slug}` },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title,
+      description,
       url: `${BASE}/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.date,
+      images: [{ url: image, alt: post.title }],
     },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   }
 }
 
@@ -45,7 +93,14 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const post = getBlogPost(params.slug)
   if (!post) notFound()
 
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3)
+  // Related: same-category posts first, then the next posts in sequence (wrapping),
+  // so internal links are spread across every post instead of always the first 3.
+  const idx = blogPosts.findIndex((p) => p.slug === post.slug)
+  const rotated = [...blogPosts.slice(idx + 1), ...blogPosts.slice(0, idx)]
+  const related = [
+    ...rotated.filter((p) => p.category === post.category),
+    ...rotated.filter((p) => p.category !== post.category),
+  ].slice(0, 4)
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -56,15 +111,12 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     dateModified: post.date,
     image: {
       '@type': 'ImageObject',
-      url: `${BASE}/images/projects/cctv/cctv-10.jpg`,
-      width: 1200,
-      height: 630,
+      url: `${BASE}${ogImageFor(post.category)}`,
     },
-    author: {
-      '@type': 'Person',
-      name: post.author?.name ?? 'Mideatek Engineering Team',
-      url: `${BASE}/about`,
-    },
+    // A team is not a Person: use Organization unless a named author is set.
+    author: post.author?.name
+      ? { '@type': 'Person', name: post.author.name, jobTitle: post.author.role, url: `${BASE}/about` }
+      : { '@type': 'Organization', name: 'Mideatek Engineering Team', url: `${BASE}/about` },
     publisher: {
       '@type': 'Organization',
       name: 'Mideatek',

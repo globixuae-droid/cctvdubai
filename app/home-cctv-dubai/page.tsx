@@ -7,9 +7,8 @@ import {
 } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Villa CCTV Installation Dubai | Home Security Cameras | Remote Mobile Viewing',
-  description:
-    'Professional CCTV installation for villas, townhouses & apartments in Dubai. Remote mobile viewing, night vision, concealed wiring. Free home survey — +971 54 556 6456.',
+  title: 'Villa & Home CCTV Installation Dubai',
+  description: 'Home and villa CCTV installation in Dubai with concealed wiring, colour night vision and live viewing on your phone. SIRA approved. Free home survey.',
   keywords: [
     'villa CCTV installation Dubai',
     'home security cameras Dubai',
@@ -24,7 +23,8 @@ export const metadata: Metadata = {
     'family security system Dubai',
   ],
   openGraph: {
-    title: 'Villa CCTV Installation Dubai | Home Security Cameras | Mobile Remote Viewing',
+    images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
+    title: 'Villa & Home CCTV Installation Dubai',
     description:
       'Professional home CCTV for villas & apartments in Dubai. Family safety, remote mobile access, clean concealed wiring. Free home survey today.',
     url: 'https://www.cctvdubai.me/home-cctv-dubai',

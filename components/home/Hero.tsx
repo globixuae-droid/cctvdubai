@@ -64,9 +64,9 @@ export default function Hero() {
 
             <h1 className="text-4xl md:text-5xl xl:text-6xl font-black font-heading leading-[1.08] mb-5 animate-fade-up"
               style={{ animationDelay: '0.1s', opacity: 0, color: '#0F172A' }}>
-              Dubai's #1{' '}
-              <span className="text-gradient">CCTV & Security</span>{' '}
-              Systems Company
+              SIRA-Approved{' '}
+              <span className="text-gradient">CCTV Installation</span>{' '}
+              in Dubai
             </h1>
 
             <p className="text-gray-500 text-lg md:text-xl mb-7 leading-relaxed max-w-xl animate-fade-up"

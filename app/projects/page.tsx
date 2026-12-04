@@ -4,9 +4,10 @@ import ProjectsClient from './ProjectsClient'
 import CTASection from '@/components/shared/CTASection'
 
 export const metadata: Metadata = {
-  title: 'Projects Portfolio | ELV & AV Projects Dubai – Mideatek',
-  description: 'Browse Mideatek\'s completed ELV and AV projects across Dubai and UAE — CCTV, structured cabling, smart home, access control, audio visual installations.',
+  title: 'CCTV & ELV Projects in Dubai – Real Installs',
+  description: 'Photos of real CCTV, gate barrier, access control and structured cabling installations completed by Mideatek across Dubai and the UAE.',
   keywords: ['ELV projects Dubai', 'CCTV installation portfolio', 'smart home projects UAE', 'AV projects Dubai'],
+  alternates: { canonical: 'https://www.cctvdubai.me/projects' },
 }
 
 async function getProjects() {

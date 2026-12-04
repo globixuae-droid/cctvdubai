@@ -47,7 +47,7 @@ export default function ServiceShowcase() {
           <div>
             <div className="section-tag">TRUSTED BY 500+ CLIENTS</div>
             <h2 className="text-2xl md:text-3xl font-black font-heading mb-6 leading-snug" style={{ color: '#0F172A' }}>
-              Dubai's Most Reliable<br />
+              SIRA-Approved Since 2014:{' '}<br />
               <span className="text-gradient">Security Systems Installer</span>
             </h2>
             <div className="grid grid-cols-3 gap-3">

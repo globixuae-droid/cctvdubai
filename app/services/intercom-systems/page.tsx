@@ -8,8 +8,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Intercom Systems Dubai | Video Door Phone & IP Intercom UAE | Free Survey',
-  description: 'Professional intercom & video door phone installation in Dubai. IP intercoms, 2-wire colour video entry, apartment building intercoms, villa intercoms & remote mobile access via app. SIRA approved. Free site survey — call +971 54 556 6456.',
+  title: 'Intercom & Video Door Phone Systems Dubai',
+  description: 'Video door phones and IP intercoms for villas, apartment buildings and offices in Dubai, with answer-from-your-phone app access. Free site survey.',
   keywords: [
     'intercom Dubai',
     'video door phone Dubai',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/intercom-systems` },
   openGraph: {
-    title: 'Intercom Systems Dubai | Video Door Phone & IP Intercom UAE',
+    title: 'Intercom & Video Door Phone Systems Dubai',
     description: 'IP & analogue video intercoms for villas, apartments & offices in Dubai. Remote mobile app access. Free site survey.',
     url: `${BASE}/services/intercom-systems`,
     images: [{ url: '/images/projects/cctv/cctv-7.jpg', width: 1200, height: 630, alt: 'Intercom System Installation Dubai' }],

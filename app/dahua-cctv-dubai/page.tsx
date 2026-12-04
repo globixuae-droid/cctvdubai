@@ -8,8 +8,8 @@ import RelatedServices from '@/components/shared/RelatedServices'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Dahua CCTV Installation Dubai | Certified Dahua Installer UAE | Free Survey',
-  description: 'Certified Dahua CCTV installer in Dubai. Dahua WizSense, WizMind, Full-Color, HDCVI and PTZ cameras supplied, installed and SIRA-approved by Mideatek. Ideal for villas, offices and warehouses. Free site survey — call +971 54 556 6456.',
+  title: 'Dahua CCTV Installation Dubai – Dahua Installer',
+  description: 'Dahua CCTV supplied and installed in Dubai: WizSense, Full-Color, HDCVI and PTZ cameras with SIRA compliance. Ideal for villas and offices. Free survey.',
   keywords: [
     'Dahua CCTV Dubai', 'Dahua installer Dubai', 'Dahua camera Dubai',
     'Dahua CCTV installation UAE', 'Dahua WizSense Dubai', 'Dahua WizMind Dubai',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/dahua-cctv-dubai` },
   openGraph: {
-    title: 'Dahua CCTV Installation Dubai | Certified Installer UAE',
+    title: 'Dahua CCTV Installation Dubai – Dahua Installer',
     description: 'Certified Dahua installer in Dubai. WizSense, WizMind, Full-Color & PTZ cameras with SIRA compliance. Free survey.',
     url: `${BASE}/dahua-cctv-dubai`,
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', width: 1200, height: 630, alt: 'Dahua CCTV Installation Dubai' }],

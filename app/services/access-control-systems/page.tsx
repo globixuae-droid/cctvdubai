@@ -9,8 +9,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Access Control Systems Dubai | Biometric & RFID Door Access UAE | Free Survey',
-  description: 'Advanced access control in Dubai — biometric fingerprint, facial recognition, RFID card & smart door access for offices, hotels, warehouses & villas. SIRA approved. Time attendance integration. Free site survey — call +971 54 556 6456.',
+  title: 'Access Control Systems Dubai – Biometric & RFID',
+  description: 'Biometric, face recognition and RFID access control for offices, hotels, warehouses and villas in Dubai, with time attendance. Free site survey.',
   keywords: [
     'access control Dubai',
     'access control system UAE',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/access-control-systems` },
   openGraph: {
-    title: 'Access Control Systems Dubai | Biometric & RFID Door Access UAE',
+    title: 'Access Control Systems Dubai – Biometric & RFID',
     description: 'Biometric, RFID & smart access control for offices, hotels & residential in Dubai. Time attendance integration. Free survey.',
     url: `${BASE}/services/access-control-systems`,
     images: [{ url: '/images/access-control/access-control-1.jpg', width: 1200, height: 630, alt: 'Access Control System Installation Dubai' }],

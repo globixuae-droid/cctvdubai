@@ -8,8 +8,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Smart Home Automation Dubai | Crestron, Lutron & Control4 UAE | Free Consultation',
-  description: 'Complete smart home automation in Dubai — Crestron, Lutron, Control4 & KNX systems. Automated lighting, climate control, security integration, home theatre & voice control. Serving Palm Jumeirah, Emirates Hills & all Dubai. Free consultation — call +971 54 556 6456.',
+  title: 'Smart Home Automation Dubai – KNX & Control4',
+  description: 'Smart home automation in Dubai: KNX, Control4 and Lutron lighting, climate, security and AV control for villas and apartments. Free consultation.',
   keywords: [
     'smart home Dubai', 'home automation UAE', 'smart home automation Dubai',
     'Crestron Dubai', 'Lutron Dubai', 'Control4 Dubai', 'Savant Dubai',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/smart-home-automation` },
   openGraph: {
-    title: 'Smart Home Automation Dubai | Crestron, Lutron & Control4 UAE',
+    title: 'Smart Home Automation Dubai – KNX & Control4',
     description: 'Luxury smart home automation for Dubai villas & apartments. Lighting, climate, security & AV control. Free consultation.',
     url: `${BASE}/services/smart-home-automation`,
     images: [{ url: '/images/projects/cctv/cctv-8.jpg', width: 1200, height: 630, alt: 'Smart Home Automation Dubai by Mideatek' }],

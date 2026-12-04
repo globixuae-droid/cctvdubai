@@ -8,8 +8,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Gate Barrier Systems Dubai | Boom Barrier, ANPR & Parking Management UAE',
-  description: 'Automated gate barrier & parking management systems in Dubai. BFT, FAAC & CAME boom barriers, ANPR cameras, long-range RFID card readers & vehicle access control. SIRA approved. Serving residential compounds, malls & warehouses. Free site survey — call +971 54 556 6456.',
+  title: 'Gate Barrier & Boom Barrier Systems Dubai',
+  description: 'BFT, FAAC and CAME boom barriers with ANPR cameras and RFID tag readers for compounds, car parks and warehouses in Dubai. Free site survey.',
   keywords: [
     'gate barrier Dubai', 'boom barrier Dubai', 'gate barrier UAE',
     'parking barrier Dubai', 'ANPR camera Dubai', 'BFT barrier Dubai',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/parking-gate-barrier` },
   openGraph: {
-    title: 'Gate Barrier Systems Dubai | Boom Barrier & ANPR Camera UAE',
+    title: 'Gate Barrier & Boom Barrier Systems Dubai',
     description: 'BFT boom barriers, ANPR cameras & long range card readers for Dubai residential, commercial & industrial properties.',
     url: `${BASE}/services/parking-gate-barrier`,
     images: [{ url: '/images/projects/gate-barrier/barrier-2.jpg', width: 1200, height: 630, alt: 'Gate Barrier Installation Dubai' }],

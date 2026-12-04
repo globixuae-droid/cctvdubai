@@ -46,7 +46,7 @@ export default function Image() {
 
         {/* Subheadline */}
         <div style={{ display: 'flex', color: '#93C5FD', fontSize: '30px', fontWeight: 600, marginBottom: '48px' }}>
-          #1 CCTV Installation, Security &amp; ELV Systems UAE
+          SIRA-Approved CCTV Installation &amp; ELV Systems Dubai
         </div>
 
         {/* Footer row */}

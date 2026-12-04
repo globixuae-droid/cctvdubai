@@ -8,8 +8,8 @@ import Link from 'next/link'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'CCTV Installation Dubai | SIRA Approved CCTV Company UAE | Free Survey',
-  description: 'Professional CCTV installation in Dubai by SIRA-approved engineers. HD, 4K & IP cameras, DVR/NVR systems, Hikvision & Dahua, remote monitoring & AI detection. Serving Downtown, Marina, Business Bay & all Dubai. Free site survey — call +971 54 556 6456.',
+  title: 'CCTV Installation in Dubai – SIRA Approved',
+  description: 'SIRA-approved CCTV installation in Dubai: HD, 4K and IP cameras, NVR recording and mobile viewing for homes and businesses. Free site survey and quote.',
   keywords: [
     'CCTV installation Dubai',
     'SIRA approved CCTV Dubai',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/services/cctv-installation-dubai` },
   openGraph: {
-    title: 'CCTV Installation Dubai | SIRA Approved CCTV Company UAE',
+    title: 'CCTV Installation in Dubai – SIRA Approved',
     description: 'SIRA-approved CCTV installation in Dubai. HD, 4K & IP cameras, NVR systems, remote monitoring. Free site survey.',
     url: `${BASE}/services/cctv-installation-dubai`,
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', width: 1200, height: 630, alt: 'CCTV Installation Dubai' }],

@@ -7,15 +7,16 @@ import CTASection from '@/components/shared/CTASection'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Blog | CCTV, ELV & Security Systems Dubai — Expert Guides',
-  description: 'Expert guides on CCTV installation, SIRA compliance, structured cabling, gate barriers, access control, and smart home automation in Dubai and the UAE. By Mideatek.',
+  title: 'CCTV & Security Guides for Dubai',
+  description: 'Practical guides on CCTV costs, SIRA approval, camera types, access control and gate barriers in Dubai, written by SIRA-approved installers.',
   keywords: [
     'CCTV blog Dubai', 'SIRA CCTV guide', 'ELV systems UAE', 'security systems Dubai guide',
     'structured cabling guide UAE', 'gate barrier Dubai guide', 'CCTV cost Dubai',
   ],
   alternates: { canonical: `${BASE}/blog` },
   openGraph: {
-    title: 'Blog | CCTV & ELV Systems Dubai Expert Guides',
+    images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
+    title: 'CCTV & Security Guides for Dubai',
     description: 'Expert guides on CCTV, structured cabling, gate barriers, access control, and smart home systems in Dubai.',
     url: `${BASE}/blog`,
   },

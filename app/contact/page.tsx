@@ -4,9 +4,10 @@ import LeadForm from '@/components/shared/LeadForm'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Contact Mideatek | ELV & AV Systems Dubai',
-  description: 'Contact Mideatek for CCTV, structured cabling, access control, smart home, and AV system inquiries. Get a free quote or book a site survey. Dubai, UAE.',
+  title: 'Contact Us – Free CCTV Site Survey Dubai',
+  description: 'Book a free CCTV site survey in Dubai. Call or WhatsApp 054 556 6456, or send your details and a SIRA-approved engineer will get back to you.',
   keywords: ['contact Mideatek', 'ELV company Dubai contact', 'CCTV quote Dubai', 'AV systems quote UAE'],
+  alternates: { canonical: 'https://www.cctvdubai.me/contact' },
 }
 
 const contactMethods = [

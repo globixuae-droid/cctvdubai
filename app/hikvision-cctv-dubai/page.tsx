@@ -8,8 +8,8 @@ import RelatedServices from '@/components/shared/RelatedServices'
 const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
-  title: 'Hikvision CCTV Installation Dubai | Certified Hikvision Installer UAE | Free Survey',
-  description: 'Certified Hikvision installer in Dubai. Hikvision ColorVu, AcuSense, DeepInMind, PTZ and ANPR cameras supplied, installed and SIRA-approved by Mideatek. 500+ Hikvision projects. Free site survey — call +971 54 556 6456.',
+  title: 'Hikvision CCTV Installer Dubai – SIRA Approved',
+  description: 'Hikvision CCTV supplied and installed in Dubai: ColorVu, AcuSense, PTZ and ANPR cameras with full SIRA documentation. Free site survey and fixed quote.',
   keywords: [
     'Hikvision CCTV Dubai', 'Hikvision installer Dubai', 'Hikvision camera Dubai',
     'Hikvision CCTV installation UAE', 'Hikvision ColorVu Dubai', 'Hikvision AcuSense Dubai',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${BASE}/hikvision-cctv-dubai` },
   openGraph: {
-    title: 'Hikvision CCTV Installation Dubai | Certified Installer UAE',
+    title: 'Hikvision CCTV Installer Dubai – SIRA Approved',
     description: 'Certified Hikvision installer in Dubai. ColorVu, AcuSense, DeepInMind & PTZ cameras with SIRA compliance. Free survey.',
     url: `${BASE}/hikvision-cctv-dubai`,
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', width: 1200, height: 630, alt: 'Hikvision CCTV Installation Dubai' }],

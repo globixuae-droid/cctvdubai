@@ -23,7 +23,7 @@ export default function WhyChooseUs() {
           <div>
             <div className="section-tag">WHY CHOOSE US</div>
             <h2 className="section-title mb-4">
-              Why 500+ Clients Trust<br />
+              Why 500+ Clients Trust{' '}<br />
               <span className="text-gradient">CCTV Dubai</span>
             </h2>
             <p className="text-gray-500 text-lg mb-10 leading-relaxed">
