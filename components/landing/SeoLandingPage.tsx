@@ -24,6 +24,7 @@ const ICONS: Record<IconKey, LucideIcon> = {
 
 export default function SeoLandingPage({ page }: { page: LandingPage }) {
   const url = `${BASE}/${page.slug}`
+  const area = page.area ?? 'Dubai'
 
   // Schema built only from facts on the page — no invented ratings or reviews.
   const serviceSchema = {
@@ -34,7 +35,9 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
     url,
     serviceType: page.serviceName,
     provider: { '@type': 'LocalBusiness', name: 'CCTV Dubai — by Mideatek', '@id': `${BASE}/#business`, telephone: '+971545566456', url: BASE },
-    areaServed: { '@type': 'City', name: 'Dubai', sameAs: 'https://www.wikidata.org/wiki/Q612' },
+    areaServed: area === 'Dubai'
+      ? { '@type': 'City', name: 'Dubai', sameAs: 'https://www.wikidata.org/wiki/Q612' }
+      : { '@type': 'City', name: area },
   }
 
   const faqSchema = {
@@ -73,7 +76,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
 
           <div className="grid lg:grid-cols-2 gap-14 items-start">
             <div>
-              <div className="section-tag">SIRA APPROVED · DUBAI</div>
+              <div className="section-tag">{area === 'Dubai' ? 'SIRA APPROVED · DUBAI' : `SERVING ${area.toUpperCase()}`}</div>
               <h1 className="section-title mb-5">{page.h1}</h1>
               <p className="section-subtitle mb-8">{page.intro}</p>
 

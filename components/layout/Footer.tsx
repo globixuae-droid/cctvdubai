@@ -14,6 +14,7 @@ const services = [
   { name: 'Gate Barrier Systems',     href: '/services/parking-gate-barrier' },
   { name: 'Structured Cabling UAE',   href: '/services/structured-cabling-uae' },
   { name: 'Access Control Systems',   href: '/services/access-control-systems' },
+  { name: 'Biometric Attendance',     href: '/biometric-attendance-system-dubai' },
   { name: 'Intercom Systems Dubai',   href: '/services/intercom-systems' },
   { name: 'Smart Home Automation',    href: '/services/smart-home-automation' },
   { name: 'Audio Visual Systems',     href: '/services/audio-visual-systems' },
@@ -27,6 +28,7 @@ const popularAreas = [
   { name: 'CCTV Dubai Hills',        href: '/cctv-installation-dubai-hills' },
   { name: 'CCTV JVC',                href: '/cctv-installation-jvc' },
   { name: 'CCTV Al Barsha',          href: '/cctv-installation-al-barsha' },
+  { name: 'CCTV Sharjah',            href: '/cctv-installation-sharjah' },
   { name: 'View all 41 areas',       href: '/areas' },
 ]
 

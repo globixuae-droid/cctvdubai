@@ -41,6 +41,8 @@ export interface LandingPage {
   /** Optional price-range table. Only ranges already published on this site — never invented package prices. */
   priceTable?: { heading: string; intro: string; columns: string[]; rows: string[][]; note: string }
   related: RelatedLink[]
+  /** City for Service schema areaServed and hero tag. Defaults to Dubai. */
+  area?: string
   ctaTitle: string
   ctaSubtitle: string
   formTitle: string
@@ -695,6 +697,121 @@ export const LANDING_PAGES: LandingPage[] = [
     ctaTitle: 'Want cameras without the cabling?',
     ctaSubtitle: 'Tell us the property and how many cameras, and we will say if WiFi is the right choice.',
     formTitle: 'Get a WiFi camera quote',
+  },
+
+  // ─────────────────────────────────────────────────────────────── 14
+  // Keyword gap (Dec 2026): "biometric attendance system dubai", "time attendance dubai",
+  // "fingerprint attendance dubai", "face recognition attendance system dubai",
+  // "biometric access control dubai". /services/access-control-systems keeps the
+  // broad "access control Dubai" term; this page owns the biometric/attendance intent.
+  {
+    slug: 'biometric-attendance-system-dubai',
+    title: 'Biometric Attendance System Dubai',
+    description:
+      'Biometric time attendance and access control in Dubai. Face recognition and fingerprint terminals from ZKTeco, Suprema and Hikvision. Payroll-ready reports.',
+    keywords: [
+      'biometric attendance system Dubai', 'time attendance system Dubai', 'fingerprint attendance Dubai',
+      'face recognition attendance system Dubai', 'biometric access control Dubai',
+      'biometric attendance machine Dubai', 'cloud attendance system Dubai', 'ZKTeco Dubai',
+    ],
+    h1: 'Biometric Attendance & Access Control in Dubai',
+    intro:
+      'Paper timesheets and shared cards let staff clock in for each other. A biometric terminal records who actually arrived, when, and through which door, and hands HR a clean report at month end. We supply, install and set up face and fingerprint systems for offices, shops, warehouses and sites across Dubai.',
+    serviceName: 'Biometric Attendance and Access Control Dubai',
+    features: [
+      { icon: 'eye', title: 'Face recognition terminals', desc: 'Touch-free clock-in that works with masks and in bright entrance light. No cards to lose, no fingers to scan.' },
+      { icon: 'check', title: 'Fingerprint & card options', desc: 'Fingerprint readers with card or PIN fallback for staff whose fingerprints read poorly, common in manual and site work.' },
+      { icon: 'clock', title: 'Time attendance reports', desc: 'Shifts, late arrivals, overtime and absences, exported to Excel or your payroll system.' },
+      { icon: 'lock', title: 'Door access control', desc: 'The same terminal can unlock the door it sits on, with zones so staff only enter the areas they need.' },
+      { icon: 'cloud', title: 'Multi-site & cloud', desc: 'Branches, shops or sites reporting into one dashboard, so HR sees every location without visiting it.' },
+      { icon: 'video', title: 'Linked to CCTV', desc: 'Door events matched to camera footage, so a disputed clock-in or entry can be checked against video.' },
+    ],
+    priceTable: {
+      heading: 'Biometric access control cost in Dubai',
+      intro: 'Indicative supply-and-install ranges for door access, as published in our access control cost guide.',
+      columns: ['Setup', 'Indicative cost (AED)'],
+      rows: [
+        ['Single door, card / PIN (all-in)', '1,500 – 3,500'],
+        ['Single door, biometric / fingerprint', '2,500 – 5,000'],
+        ['Biometric or face upgrade per door (hardware)', '+1,000 – 3,500'],
+      ],
+      note: 'Attendance-only terminals, software licences and multi-door systems are quoted after a short survey. AMC from AED 800 / year for a single-door system.',
+    },
+    covered: [
+      { title: 'Brands we install', desc: 'ZKTeco, Suprema, Hikvision and HID Global, chosen by headcount, the number of doors and whether you need attendance, access or both.' },
+      { title: 'Set up for your shifts', desc: 'We configure departments, shift patterns, weekends and holidays so the report matches how your business actually runs.' },
+      { title: 'Staff enrolled on day one', desc: 'Faces or fingerprints enrolled for every employee during handover, and your HR admin trained to add and remove staff.' },
+      { title: 'Data kept on your side', desc: 'Biometric templates stored on the device or your own server, with admin access limited to the people who need it.' },
+    ],
+    faqs: [
+      { q: 'Face recognition or fingerprint: which is better for attendance?', a: 'Face recognition is faster, touch-free and works well for most offices. Fingerprint is cheaper per terminal but can struggle with staff in manual work. Many sites use face terminals with a card or PIN fallback.' },
+      { q: 'Can the attendance system connect to our payroll?', a: 'Yes. Reports export to Excel or CSV, and most systems we install can feed common HR and payroll software. We confirm compatibility with your payroll before installation.' },
+      { q: 'Can one terminal do attendance and open the door?', a: 'Yes. A terminal mounted at the entrance can record attendance and release the door lock at the same time, with access rules per employee.' },
+      { q: 'We have several branches. Can we see all of them in one place?', a: 'Yes. Cloud or centralised software collects data from every branch, so attendance for all locations appears in one dashboard.' },
+      { q: 'Do you maintain the system after installation?', a: 'Yes. Annual maintenance covers firmware updates, enrolment support and fault response. AMC starts from AED 800 a year for a single-door system.' },
+    ],
+    relatedBlog: { href: '/blog/access-control-system-cost-dubai-2026', label: 'Read the full access control cost guide for Dubai' },
+    related: [
+      { href: '/services/access-control-systems', label: 'Access control systems Dubai' },
+      { href: '/office-cctv-installation-dubai', label: 'Office CCTV installation' },
+      { href: '/services/intercom-systems', label: 'Video intercom systems' },
+      { href: '/contact', label: 'Book a free survey' },
+    ],
+    ctaTitle: 'Stop buddy-punching and paper timesheets',
+    ctaSubtitle: 'Free survey, then a fixed quote for terminals, doors and software.',
+    formTitle: 'Get a biometric system quote',
+  },
+
+  // ─────────────────────────────────────────────────────────────── 15
+  // Keyword gap (Dec 2026): "cctv installation sharjah", "cctv camera installation
+  // company in sharjah", "security camera installation sharjah".
+  // Sharjah is NOT under Dubai's SIRA — copy must not claim SIRA covers it, and must
+  // not claim a Sharjah Police approval the company has not confirmed.
+  {
+    slug: 'cctv-installation-sharjah',
+    area: 'Sharjah',
+    title: 'CCTV Installation Sharjah – Homes & Business',
+    description:
+      'CCTV camera installation in Sharjah for villas, apartments, shops, offices and warehouses. HD and 4K cameras, phone viewing, maintenance. Free site survey.',
+    keywords: [
+      'CCTV installation Sharjah', 'CCTV camera installation Sharjah', 'CCTV company Sharjah',
+      'security camera installation Sharjah', 'CCTV camera Sharjah', 'CCTV installation companies in Sharjah',
+      'CCTV maintenance Sharjah',
+    ],
+    h1: 'CCTV Installation in Sharjah',
+    intro:
+      'We install and maintain CCTV across Sharjah as well as Dubai: villas in Al Rahmaniya and Al Tay, apartments in Al Nahda and Al Majaz, shops and offices in Al Taawun and Muwaileh, and warehouses in the industrial areas. Same engineers, same equipment, and a fixed quote after a free survey.',
+    serviceName: 'CCTV Installation Sharjah',
+    features: [
+      { icon: 'camera', title: 'HD & 4K cameras', desc: 'Hikvision, Dahua and Uniview cameras chosen for each position: faces at the door, wide views of yards, plates at the gate.' },
+      { icon: 'disk', title: 'Recording sized to your needs', desc: 'NVR and surveillance-grade drives sized for the number of days you need to keep, verified at handover.' },
+      { icon: 'phone', title: 'View on your phone', desc: 'Live and recorded footage on every family or manager phone, set up before we leave.' },
+      { icon: 'store', title: 'Shops & offices', desc: 'Till, entrance and stock-room coverage, installed outside trading hours.' },
+      { icon: 'warehouse', title: 'Warehouses & industrial', desc: 'Long-range and low-light cameras for yards, loading bays and racking aisles.' },
+      { icon: 'wrench', title: 'Maintenance & repair', desc: 'Service visits and fault repair for systems in Sharjah, including ones another company installed.' },
+    ],
+    covered: [
+      { title: 'Sharjah requirements checked', desc: 'Commercial premises in Sharjah follow Sharjah Police security requirements rather than Dubai SIRA rules. We confirm what applies to your premises during the survey.' },
+      { title: 'Homes and villas', desc: 'Gate, driveway, entrances and garden coverage, positioned to cover your property only, not neighbours or the street.' },
+      { title: 'One contractor for both emirates', desc: 'Businesses with branches in Dubai and Sharjah can use one installer, one equipment standard and one maintenance contract.' },
+      { title: 'Fixed, itemised quote', desc: 'Every camera, cable run and recorder listed with its price after a free site survey.' },
+    ],
+    faqs: [
+      { q: 'Do you install CCTV in Sharjah or only in Dubai?', a: 'Both. We install and maintain CCTV in Sharjah for homes, shops, offices and warehouses, with the same engineers and equipment we use in Dubai.' },
+      { q: 'Does SIRA approval apply in Sharjah?', a: 'No. SIRA regulates security systems in Dubai. In Sharjah, commercial CCTV follows Sharjah Police requirements. We check which rules apply to your premises during the survey.' },
+      { q: 'How much does CCTV installation cost in Sharjah?', a: 'Pricing is in line with Dubai: a small apartment system typically starts around AED 1,500, and a 4–8 camera villa system is usually AED 3,500 – 8,000. You get a fixed quote after the survey.' },
+      { q: 'Can I view my Sharjah cameras from Dubai or abroad?', a: 'Yes. We set up the mobile app so you can watch live and recorded footage from anywhere with an internet connection.' },
+      { q: 'Do you repair CCTV systems in Sharjah that someone else installed?', a: 'Yes. We service and repair all common brands in Sharjah, whoever installed them.' },
+    ],
+    related: [
+      { href: '/cctv-installation-price-dubai', label: 'CCTV installation prices' },
+      { href: '/cctv-repair-dubai', label: 'CCTV repair' },
+      { href: '/cctv-maintenance-dubai', label: 'CCTV maintenance & AMC' },
+      { href: '/wifi-camera-installation-dubai', label: 'WiFi camera installation' },
+    ],
+    ctaTitle: 'CCTV for your Sharjah property',
+    ctaSubtitle: 'Free site survey in Sharjah, then a fixed, itemised quote.',
+    formTitle: 'Get a Sharjah CCTV quote',
   },
 ]
 
