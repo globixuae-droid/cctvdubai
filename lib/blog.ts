@@ -1796,6 +1796,112 @@ export const blogPosts: BlogPost[] = [
 <p>Yes. We are a SIRA-approved installer and provide position-by-position gap surveys against the current specification, with full documentation including camera schedules and view-class calculations. Free site survey — call <a href="tel:+971545566456">+971 54 556 6456</a>.</p>
     `,
   },
+  {
+    // Keyword research Dec 2026: "sharjah police cctv guidelines" was the 3rd most-suggested
+    // UAE autocomplete term; also "sharjah cctv regulations", "sharjah cctv approval".
+    // Retention figures are deliberately not stated as a single fixed number: public sources
+    // disagree and the current Sharjah Police technical document is not public.
+    slug: 'sharjah-police-cctv-guidelines',
+    title: 'Sharjah Police CCTV Guidelines (2026): Approval, Requirements & Process',
+    excerpt: 'Who regulates CCTV in Sharjah, which premises need it, how Sharjah Police approval works, and what an inspection checks. A practical guide from a Sharjah Police certified installer.',
+    category: 'CCTV',
+    date: '2026-12-04',
+    readTime: '7 min read',
+    keywords: ['Sharjah Police CCTV guidelines', 'Sharjah CCTV regulations', 'Sharjah CCTV approval', 'Sharjah Police CCTV requirements', 'CCTV installation Sharjah', 'Sharjah Police approved CCTV company'],
+    faqs: [
+      {
+        q: 'Does SIRA approval apply in Sharjah?',
+        a: 'No. SIRA regulates security systems in Dubai only. In Sharjah, CCTV for commercial and regulated premises falls under Sharjah Police requirements, and the system should be installed by a Sharjah Police certified contractor.',
+      },
+      {
+        q: 'Which businesses in Sharjah must install CCTV?',
+        a: 'Requirements depend on the activity. Higher-risk activities such as jewellery, exchange and banking, and premises like hotels, malls and large buildings face the strictest rules. Sharjah Municipality has also required food establishments, including restaurants, cafeterias and bakeries, to install CCTV, especially where food is prepared.',
+      },
+      {
+        q: 'How long must CCTV footage be kept in Sharjah?',
+        a: 'It depends on the activity type. Typical commercial premises are expected to keep recordings for at least around 30 days, and higher-risk activities for considerably longer. Because the figure varies by activity and is updated in Sharjah Police technical requirements, confirm the current period for your licence before buying storage.',
+      },
+      {
+        q: 'Do I need Sharjah Police approval for CCTV at my villa?',
+        a: 'A private home system for your own use is generally not subject to the commercial approval process. You must still respect privacy: point cameras at your own property only, not at neighbours, shared areas or the public street.',
+      },
+      {
+        q: 'Can a company without Sharjah Police certification install my system?',
+        a: 'For premises that need approval, the installation is expected to be done by a Sharjah Police certified contractor, and the system is inspected against the requirements. Using an uncertified installer risks failing inspection and paying to redo the work.',
+      },
+    ],
+    content: `
+<p><strong>Short answer:</strong> CCTV in Sharjah is regulated by <strong>Sharjah Police</strong>, not by Dubai's SIRA. Commercial and higher-risk premises need a system designed to Sharjah Police technical requirements, installed by a certified contractor, and inspected before approval. Mideatek is <a href="/cctv-installation-sharjah">Sharjah Police certified</a> and SIRA approved, so we install to both standards.</p>
+
+<h2>Who regulates CCTV in Sharjah?</h2>
+<p>Each emirate sets its own security-system rules. In Dubai that is the Security Industry Regulatory Agency (<a href="/blog/sira-approval-cctv-dubai-guide-2025">SIRA</a>). In Sharjah, security systems for commercial and regulated premises fall under <strong>Sharjah Police</strong>, which publishes technical requirements for equipment, installation and maintenance and certifies the contractors allowed to install them.</p>
+<p>This matters if you operate in more than one emirate: a system that passes in Dubai is not automatically approved in Sharjah, and the paperwork is separate.</p>
+
+<h2>Which premises need CCTV in Sharjah?</h2>
+<p>Requirements are tied to your trade licence activity. As a guide:</p>
+<ul>
+  <li><strong>Higher-risk activities</strong> such as jewellery and gold, money exchange, banks and pharmacies face the strictest coverage and retention requirements.</li>
+  <li><strong>Hospitality and public buildings</strong> such as hotels, malls, residential towers and large commercial buildings need coverage of entrances, lobbies, car parks and common areas.</li>
+  <li><strong>Food establishments</strong>: Sharjah Municipality has required restaurants, cafeterias, cafes, public kitchens, bakeries and food manufacturers to install CCTV, particularly in food preparation areas.</li>
+  <li><strong>Shops, offices and warehouses</strong> may be asked for CCTV as part of licensing or by the landlord, depending on activity and location.</li>
+</ul>
+<p>If you are unsure whether your activity is covered, ask during your licence renewal or ask us to check during a free survey.</p>
+
+<h2>What Sharjah Police requirements usually cover</h2>
+<p>The detailed technical document is issued by Sharjah Police and updated over time, so always work to the current edition. In practice, an approved system is checked on:</p>
+<ul>
+  <li><strong>Coverage:</strong> every entrance and exit, cash and high-value areas, corridors, car parks and perimeter, with no blind spots at critical points.</li>
+  <li><strong>Image quality:</strong> cameras able to identify faces at entrances and see clear detail at cash points, by day and night.</li>
+  <li><strong>Recording and retention:</strong> continuous recording, with footage kept for the period set for your activity. For typical commercial premises this is at least around 30 days, and higher-risk activities must keep footage longer.</li>
+  <li><strong>Equipment:</strong> professional-grade cameras and recorders with correct time stamping, protected against tampering.</li>
+  <li><strong>Documentation:</strong> a camera layout drawing showing positions and coverage, submitted for review.</li>
+  <li><strong>Maintenance:</strong> the system kept working through a maintenance arrangement, with faults fixed promptly.</li>
+</ul>
+
+<h2>The approval process, step by step</h2>
+<ol>
+  <li><strong>Site survey.</strong> A certified contractor surveys the premises against the requirements for your activity.</li>
+  <li><strong>Design and drawings.</strong> Camera positions, recorder, storage and cabling are planned and drawn up.</li>
+  <li><strong>Installation.</strong> The system is installed and configured by the certified contractor.</li>
+  <li><strong>Inspection.</strong> The installed system is checked against the approved design and technical requirements.</li>
+  <li><strong>Approval and upkeep.</strong> Once approved, the system must stay compliant, which means maintenance and keeping it recording as designed.</li>
+</ol>
+
+<h2>Common reasons for failing inspection</h2>
+<ul>
+  <li>Storage too small, so the recorder overwrites before the required retention period.</li>
+  <li>Cameras that cannot identify a face at the entrance, especially against bright sunlight through glass doors.</li>
+  <li>Blind spots at cash points or rear exits.</li>
+  <li>Incorrect date and time on recordings.</li>
+  <li>Cameras installed in prohibited places such as toilets or changing rooms.</li>
+  <li>Installation by a contractor that is not certified for Sharjah.</li>
+</ul>
+
+<h2>Privacy rules still apply</h2>
+<p>CCTV must not be used to record places where people expect privacy, such as toilets, changing rooms and prayer areas, and covert cameras need specific authorisation. At homes, cameras should cover your own property only. Recording neighbours or the public without good reason can breach UAE privacy law.</p>
+
+<h2>How Mideatek helps in Sharjah</h2>
+<p>We are <strong>Sharjah Police certified</strong> and SIRA approved, so businesses with sites in Dubai and Sharjah can use one contractor and one equipment standard. We survey your premises, confirm the current requirements for your activity, size the storage to the retention you need, and handle the installation to inspection standard. See <a href="/cctv-installation-sharjah">CCTV installation in Sharjah</a> or our <a href="/cctv-installation-price-dubai">CCTV installation prices</a>.</p>
+<p>Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free Sharjah site survey</a>.</p>
+
+<h2>Frequently Asked Questions: Sharjah Police CCTV</h2>
+
+<h3>Does SIRA approval apply in Sharjah?</h3>
+<p>No. SIRA regulates security systems in Dubai only. In Sharjah, CCTV for commercial and regulated premises falls under Sharjah Police requirements, and the system should be installed by a Sharjah Police certified contractor.</p>
+
+<h3>Which businesses in Sharjah must install CCTV?</h3>
+<p>Requirements depend on the activity. Higher-risk activities such as jewellery, exchange and banking, and premises like hotels, malls and large buildings face the strictest rules. Sharjah Municipality has also required food establishments to install CCTV, especially where food is prepared.</p>
+
+<h3>How long must CCTV footage be kept in Sharjah?</h3>
+<p>It depends on the activity type. Typical commercial premises are expected to keep recordings for at least around 30 days, and higher-risk activities considerably longer. Confirm the current period for your licence before buying storage.</p>
+
+<h3>Do I need Sharjah Police approval for CCTV at my villa?</h3>
+<p>A private home system for your own use is generally not subject to the commercial approval process. Point cameras at your own property only, not at neighbours, shared areas or the street.</p>
+
+<h3>Can a company without Sharjah Police certification install my system?</h3>
+<p>For premises that need approval, the installation is expected to be done by a Sharjah Police certified contractor and is inspected against the requirements. An uncertified installer risks a failed inspection and paying to redo the work.</p>
+    `,
+  },
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {

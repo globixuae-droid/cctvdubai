@@ -598,11 +598,12 @@ export const LANDING_PAGES: LandingPage[] = [
     slug: 'cctv-installation-price-dubai',
     title: 'CCTV Camera Installation Price in Dubai',
     description:
-      'CCTV installation prices in Dubai by property type, camera and recorder. Typical ranges from AED 1,500, then a fixed, itemised quote after a free site survey.',
+      'CCTV and security camera installation prices in Dubai and the UAE by property, camera and recorder. From AED 1,500, with a fixed quote after a free survey.',
     keywords: [
       'CCTV camera price Dubai', 'CCTV installation price Dubai', 'CCTV installation cost Dubai',
       'CCTV price in UAE', 'cost to install 4 CCTV cameras Dubai', 'CCTV package Dubai',
-      'CCTV camera installation Dubai price',
+      'CCTV camera installation Dubai price', 'security camera price in UAE', 'CCTV camera price in UAE',
+      'IP camera price Dubai', 'IP camera price UAE',
     ],
     h1: 'CCTV Camera Installation Price in Dubai',
     intro:
@@ -617,7 +618,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { icon: 'check', title: 'Fixed, itemised quote', desc: 'Every camera, cable run and recorder is listed with its price, so you can compare quotes like for like.' },
     ],
     priceTable: {
-      heading: 'Typical CCTV installation prices by property',
+      heading: 'Typical CCTV & security camera prices by property',
       intro: 'Supply and installation ranges for a complete system: cameras, recorder, hard drive, cabling, setup and app configuration.',
       columns: ['Property', 'Cameras', 'Typical price (AED)'],
       rows: [
@@ -641,6 +642,8 @@ export const LANDING_PAGES: LandingPage[] = [
       { q: 'Is the site survey free?', a: 'Yes. We survey the property, agree camera positions with you, then send a fixed, itemised quote.' },
       { q: 'Do I pay SIRA fees for a home system?', a: 'Private homes are usually not subject to the same SIRA approval process as commercial and regulated premises. Where SIRA applies, the fee is shown as a separate line in your quote.' },
       { q: 'Is installation included in these prices?', a: 'Yes. The ranges above cover supply, installation, configuration and app setup for a complete working system.' },
+      { q: 'What is the price of a CCTV or security camera in the UAE?', a: 'For the camera alone, expect about AED 200 – 400 for a 2MP camera, AED 350 – 600 for 4–5MP and AED 600 – 1,200 for 4K. Installed, with cabling, recorder share and setup, budget roughly AED 600 – 1,500 per camera.' },
+      { q: 'How much does an IP camera cost in Dubai?', a: 'Most cameras we install are IP cameras, so the ranges above apply: about AED 200 – 400 for 2MP up to AED 600 – 1,200 for 4K, before installation. PTZ IP cameras for car parks run AED 1,500 – 4,000.' },
     ],
     relatedBlog: { href: '/blog/cctv-installation-cost-dubai-2025', label: 'Read the full CCTV installation cost breakdown' },
     related: [
@@ -809,6 +812,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { q: 'Can I view my Sharjah cameras from Dubai or abroad?', a: 'Yes. We set up the mobile app so you can watch live and recorded footage from anywhere with an internet connection.' },
       { q: 'Do you repair CCTV systems in Sharjah that someone else installed?', a: 'Yes. We service and repair all common brands in Sharjah, whoever installed them.' },
     ],
+    relatedBlog: { href: '/blog/sharjah-police-cctv-guidelines', label: 'Read the Sharjah Police CCTV guidelines' },
     related: [
       { href: '/cctv-installation-price-dubai', label: 'CCTV installation prices' },
       { href: '/cctv-repair-dubai', label: 'CCTV repair' },

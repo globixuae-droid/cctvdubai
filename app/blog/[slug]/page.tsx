@@ -33,6 +33,7 @@ const SEO_TITLES: Record<string, string> = {
   'access-control-system-cost-dubai-2026':           'Access Control System Cost in Dubai (2026)',
   'gate-barrier-system-dubai-cost-guide-2026':       'Gate Barrier Cost in Dubai – Installation Guide',
   'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
+  'sharjah-police-cctv-guidelines':                  'Sharjah Police CCTV Guidelines (2026)',
 }
 
 const OG_IMAGE_BY_CATEGORY: Record<string, string> = {

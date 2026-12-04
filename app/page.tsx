@@ -9,10 +9,13 @@ import FinalCTA      from '@/components/home/FinalCTA'
 
 export const metadata: Metadata = {
   title: { absolute: 'CCTV Installation Dubai – SIRA Approved | CCTV Dubai' },
-  description: 'SIRA-approved CCTV installation in Dubai since 2014. HD and 4K cameras, gate barriers, access control and cabling for homes and businesses. Free site survey.',
+  description: 'SIRA-approved CCTV and security camera installation in Dubai and Sharjah since 2014. HD & 4K cameras, access control, gate barriers and cabling. Free survey.',
   keywords: [
     'CCTV installation Dubai',
     'CCTV company Dubai',
+    'CCTV installation companies in UAE',
+    'security camera installation Dubai',
+    'CCTV installation Sharjah',
     'gate barrier Dubai',
     'access control Dubai',
     'structured cabling Dubai Cat6 fiber',

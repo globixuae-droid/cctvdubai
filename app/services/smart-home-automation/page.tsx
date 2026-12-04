@@ -9,7 +9,7 @@ const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
   title: 'Smart Home Automation Dubai – KNX & Control4',
-  description: 'Smart home automation in Dubai: KNX, Control4 and Lutron lighting, climate, security and AV control for villas and apartments. Free consultation.',
+  description: 'Smart home automation in Dubai and the UAE: KNX, Control4 and Lutron systems, typical costs, and lighting, climate and security control. Free consultation.',
   keywords: [
     'smart home Dubai', 'home automation UAE', 'smart home automation Dubai',
     'Crestron Dubai', 'Lutron Dubai', 'Control4 Dubai', 'Savant Dubai',
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     'smart apartment Dubai', 'home automation installation UAE',
     'smart home Palm Jumeirah', 'smart villa Emirates Hills',
     'home automation Downtown Dubai', 'smart curtains Dubai',
+    'smart home automation companies in UAE', 'smart home Dubai cost', 'KNX smart home Dubai',
     'smart HVAC Dubai', 'home automation contractor UAE',
   ],
   alternates: { canonical: `${BASE}/services/smart-home-automation` },
@@ -45,6 +46,8 @@ const faqs = [
   { q: 'What smart home brands do you install in Dubai?', a: 'We install and program Crestron, Lutron, Control4, Savant, KNX, HDL, Loxone, and other leading smart home platforms. We also integrate Google Home, Amazon Alexa, and Apple HomeKit into existing systems.' },
   { q: 'How much does smart home automation cost in Dubai?', a: 'Smart home automation in Dubai ranges from AED 15,000 for a basic lighting and climate system to AED 500,000+ for a fully integrated luxury villa with Crestron or Savant. We provide free consultations and detailed proposals based on your specific requirements.' },
   { q: 'Can smart home automation be installed in an existing villa in Dubai?', a: 'Yes. We can retrofit smart home systems into existing villas and apartments in Dubai with minimal structural work, using wireless protocols and smart switches that fit into existing wiring.' },
+  { q: 'Is KNX a good choice for a Dubai villa?', a: 'For a new build or a major renovation, yes. KNX is an open standard supported by hundreds of manufacturers, so you are not locked into one brand, and the wired bus is very reliable. For an existing villa where new cabling is difficult, a wireless system is usually the more practical choice.' },
+  { q: 'How do I choose a smart home company in the UAE?', a: 'Ask to see completed projects, check which platforms they are trained on, get an itemised proposal that separates hardware, programming and support, and confirm who maintains the system after handover. A good integrator also designs the network the system depends on.' },
   { q: 'Does smart home automation work with Dubai DEWA systems?', a: 'Yes. Our smart home systems are fully compatible with DEWA\'s smart metering and energy management infrastructure, and can help reduce energy consumption through intelligent scheduling and occupancy sensing.' },
 ]
 
@@ -150,6 +153,69 @@ export default function SmartHomePage() {
                 </span>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Cost */}
+      <section className="section-pad bg-white">
+        <div className="container-custom max-w-4xl">
+          <div className="text-center mb-10">
+            <div className="section-tag">COST</div>
+            <h2 className="section-title mb-4">Smart Home Automation Cost in Dubai</h2>
+            <p className="section-subtitle mx-auto max-w-2xl">
+              Projects range from about AED 15,000 for a basic lighting and climate system to AED 500,000+ for a fully integrated luxury villa. Where yours lands depends on four things:
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {[
+              { t: 'Number of rooms and zones', d: 'Each controlled room adds keypads, dimmers, sensors and programming. An apartment with a few scenes costs far less than a villa with every room automated.' },
+              { t: 'Platform', d: 'Wireless and KNX systems sit at the accessible end. Crestron and Savant, with custom interfaces and deep AV integration, sit at the top.' },
+              { t: 'New build or retrofit', d: 'Wiring during construction is the cheapest time to automate. Retrofits use wireless devices to avoid opening walls, which changes the equipment choice.' },
+              { t: 'What you integrate', d: 'Lighting and climate are the core. Blinds, multi-room audio, home cinema, CCTV and access control each add hardware and programming time.' },
+            ].map((c) => (
+              <div key={c.t} className="rounded-xl p-5 border border-gray-200 bg-gray-50">
+                <h3 className="font-bold mb-1.5" style={{ color: '#0F172A' }}>{c.t}</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">{c.d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-sm text-gray-500 mt-5 text-center">You receive an itemised proposal after a free consultation, separating hardware, programming and support.</p>
+        </div>
+      </section>
+
+      {/* KNX + choosing a company */}
+      <section className="section-pad" style={{ background: '#F8FAFC' }}>
+        <div className="container-custom grid lg:grid-cols-2 gap-10">
+          <div>
+            <div className="section-tag">KNX</div>
+            <h2 className="section-title mb-4">KNX Smart Home in Dubai</h2>
+            <p className="text-gray-500 leading-relaxed mb-4">
+              KNX is the open, wired standard behind many high-end Dubai villas. Lighting, climate, blinds and sensors share one bus cable, and devices from hundreds of manufacturers work together, so you are never tied to a single brand or installer.
+            </p>
+            <ul className="space-y-2 text-sm text-gray-600">
+              {['Best fitted at construction or major renovation stage', 'Very reliable: no dependence on WiFi for core functions', 'Keypads and sensors from many brands, including ABB and Schneider Electric', 'Can be paired with Control4, Crestron or app control on top'].map((t) => (
+                <li key={t} className="flex gap-2"><CheckCircle size={16} className="text-cyan-600 flex-shrink-0 mt-0.5" />{t}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <div className="section-tag">CHOOSING A COMPANY</div>
+            <h2 className="section-title mb-4">Choosing a Smart Home Company in the UAE</h2>
+            <ul className="space-y-3 text-sm text-gray-600">
+              {[
+                'Ask to visit or see completed projects similar to yours.',
+                'Check which platforms the team is trained to program, not just to supply.',
+                'Insist on an itemised proposal: hardware, programming and support listed separately.',
+                'Confirm who maintains and updates the system after handover.',
+                'Make sure they design the network too. A smart home is only as reliable as its WiFi and cabling.',
+              ].map((t) => (
+                <li key={t} className="flex gap-2"><CheckCircle size={16} className="text-cyan-600 flex-shrink-0 mt-0.5" />{t}</li>
+              ))}
+            </ul>
+            <p className="text-sm text-gray-500 mt-4">
+              We also handle the <Link href="/services/structured-cabling-uae" className="text-blue-700 font-semibold hover:underline">structured cabling</Link> and <Link href="/home-cctv-dubai" className="text-blue-700 font-semibold hover:underline">home CCTV</Link> that a smart home depends on.
+            </p>
           </div>
         </div>
       </section>

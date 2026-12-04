@@ -9,8 +9,9 @@ const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
   title: 'Gate Barrier & Boom Barrier Systems Dubai',
-  description: 'BFT, FAAC and CAME boom barriers with ANPR cameras and RFID tag readers for compounds, car parks and warehouses in Dubai. Free site survey.',
+  description: 'BFT, FAAC and CAME boom barriers in Dubai and the UAE, with ANPR and RFID readers. Prices from AED 3,500 supplied and installed. Free site survey.',
   keywords: [
+    'gate barrier price in UAE', 'gate barrier supplier in Dubai', 'CAME gate barrier UAE', 'gate barrier brands in UAE', 'car parking system Dubai',
     'gate barrier Dubai', 'boom barrier Dubai', 'gate barrier UAE',
     'parking barrier Dubai', 'ANPR camera Dubai', 'BFT barrier Dubai',
     'long range card reader Dubai', 'vehicle access control UAE',
@@ -59,7 +60,17 @@ const installVideos = [
   { src: '/videos/gate-barrier/barrier-install-3.mp4', label: 'Commissioning & Testing' },
 ]
 
+const priceRows = [
+  ['Boom barrier with remote control', 'AED 3,500 – 7,000'],
+  ['Automatic barrier with RFID / UHF reader', 'AED 7,000 – 15,000'],
+  ['ANPR-integrated barrier (per lane)', 'AED 15,000 – 35,000+'],
+  ['2-lane compound entry system', 'AED 20,000 – 50,000'],
+  ['Annual maintenance (per lane)', 'From AED 1,500 / year'],
+]
+
 const faqs = [
+  { q: 'What is the gate barrier price in the UAE?', a: 'A basic boom barrier with remote control costs AED 3,500 – 7,000 supplied and installed. An automatic barrier with an RFID or UHF reader costs AED 7,000 – 15,000, and an ANPR-integrated system AED 15,000 – 35,000+ per lane. Prices are confirmed at a free site survey.' },
+  { q: 'Are you a gate barrier supplier or an installer?', a: 'Both. We supply BFT, FAAC, CAME and Roger Technology barriers and install, commission and maintain them, so one company is responsible from quote to after-sales service.' },
   { q: 'What gate barrier systems do you install in Dubai?', a: 'We install BFT, FAAC, CAME, and Roger Technology boom barriers for residential compounds, commercial car parks, and industrial facilities across Dubai and the UAE.' },
   { q: 'What is a long range card reader for gate barriers?', a: 'A long range RFID card reader allows vehicles to open boom barriers from up to 10 metres away without stopping or lowering a window. It uses passive UHF windshield tags and is ideal for high-traffic compounds and corporate car parks.' },
   { q: 'Do you integrate ANPR cameras with gate barriers?', a: 'Yes. We integrate ANPR (Automatic Number Plate Recognition) cameras with gate barriers to allow permit-based free-flow entry for registered vehicles, eliminating the need for cards or remotes.' },
@@ -265,6 +276,38 @@ export default function ParkingBarrierPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Prices */}
+      <section className="section-pad bg-white">
+        <div className="container-custom max-w-3xl">
+          <div className="text-center mb-8">
+            <div className="section-tag">PRICES</div>
+            <h2 className="section-title mb-4">Gate Barrier Price in Dubai &amp; UAE</h2>
+            <p className="section-subtitle">Indicative supply-and-install prices. Your fixed price is confirmed after a free site survey.</p>
+          </div>
+          <div className="overflow-x-auto rounded-xl border border-gray-200">
+            <table className="w-full text-sm">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th scope="col" className="text-left font-bold px-4 py-3" style={{ color: '#0F172A' }}>System</th>
+                  <th scope="col" className="text-left font-bold px-4 py-3" style={{ color: '#0F172A' }}>Indicative price</th>
+                </tr>
+              </thead>
+              <tbody>
+                {priceRows.map(([t, p]) => (
+                  <tr key={t} className="border-t border-gray-100">
+                    <td className="px-4 py-3 text-gray-600">{t}</td>
+                    <td className="px-4 py-3 font-semibold text-blue-700">{p}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-gray-500 mt-4">
+            Full breakdown in our <Link href="/blog/gate-barrier-system-dubai-cost-guide-2026" className="text-blue-700 font-semibold hover:underline">gate barrier cost guide</Link>.
+          </p>
         </div>
       </section>
 

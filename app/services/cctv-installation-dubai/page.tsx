@@ -9,7 +9,7 @@ const BASE = 'https://www.cctvdubai.me'
 
 export const metadata: Metadata = {
   title: 'CCTV Installation in Dubai – SIRA Approved',
-  description: 'SIRA-approved CCTV installation in Dubai: HD, 4K and IP cameras, NVR recording and mobile viewing for homes and businesses. Free site survey and quote.',
+  description: 'SIRA-approved CCTV and security camera installation in Dubai and the UAE: HD, 4K and IP cameras, NVR recording and phone viewing. Free site survey and quote.',
   keywords: [
     'CCTV installation Dubai',
     'SIRA approved CCTV Dubai',
@@ -411,8 +411,8 @@ export default function CCTVPage() {
         <div className="container-custom">
           <div className="text-center mb-10">
             <div className="section-tag">PRICING GUIDE</div>
-            <h2 className="section-title mb-4">CCTV Installation Cost in Dubai 2026</h2>
-            <p className="section-subtitle max-w-2xl mx-auto">Transparent pricing guide. Exact cost depends on camera count, resolution, cable runs, and SIRA approval — our free site survey gives you a precise itemised quote.</p>
+            <h2 className="section-title mb-4">CCTV &amp; Security Camera Installation Cost in Dubai (2026)</h2>
+            <p className="section-subtitle max-w-2xl mx-auto">Transparent pricing guide. Exact cost depends on camera count, resolution, cable runs, and SIRA approval — our free site survey gives you a precise itemised quote. See the full <Link href="/cctv-installation-price-dubai" className="text-blue-700 font-semibold hover:underline">CCTV installation price guide</Link>.</p>
           </div>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full text-sm">
