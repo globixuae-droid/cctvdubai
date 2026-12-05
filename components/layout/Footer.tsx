@@ -15,6 +15,7 @@ const services = [
   { name: 'Structured Cabling UAE',   href: '/services/structured-cabling-uae' },
   { name: 'Access Control Systems',   href: '/services/access-control-systems' },
   { name: 'Biometric Attendance',     href: '/biometric-attendance-system-dubai' },
+  { name: 'Burglar Alarm Systems',    href: '/burglar-alarm-system-dubai' },
   { name: 'Intercom Systems Dubai',   href: '/services/intercom-systems' },
   { name: 'Smart Home Automation',    href: '/services/smart-home-automation' },
   { name: 'Audio Visual Systems',     href: '/services/audio-visual-systems' },
@@ -56,7 +57,7 @@ export default function Footer() {
             <div className="flex items-center gap-2.5">
               {[
                 { href: 'https://www.facebook.com/Mideatek2014',  icon: Facebook },
-                { href: 'https://instagram.com/mideatek',        icon: Instagram },
+                { href: 'https://www.instagram.com/mideatek.uae',        icon: Instagram },
                 { href: 'https://linkedin.com/company/mideatek', icon: Linkedin },
                 { href: 'https://youtube.com/@mideatek',         icon: Youtube },
               ].map(({ href, icon: Icon }) => (

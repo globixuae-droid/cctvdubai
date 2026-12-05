@@ -823,6 +823,59 @@ export const LANDING_PAGES: LandingPage[] = [
     ctaSubtitle: 'Free site survey in Sharjah, then a fixed, itemised quote.',
     formTitle: 'Get a Sharjah CCTV quote',
   },
+
+  // ─────────────────────────────────────────────────────────────── 16
+  // Owner confirmed 2026-12-05 that Mideatek installs burglar / intruder alarms
+  // (GBP keeps the "Burglar alarm shop" category). Targets "burglar alarm Dubai",
+  // "intruder alarm system Dubai", "home alarm system Dubai". No alarm prices have
+  // been published on this site, so there is deliberately no priceTable, and no
+  // brand list or monitoring-centre claim until the owner confirms them.
+  {
+    slug: 'burglar-alarm-system-dubai',
+    title: 'Burglar Alarm System Dubai – Intruder Alarms',
+    description:
+      'Burglar and intruder alarm installation in Dubai and Sharjah for villas, apartments, shops and offices. Sensors, sirens, app alerts, CCTV-linked. Free survey.',
+    keywords: [
+      'burglar alarm Dubai', 'burglar alarm system Dubai', 'intruder alarm system Dubai',
+      'home alarm system Dubai', 'security alarm system Dubai', 'villa alarm system Dubai',
+      'shop alarm system Dubai', 'wireless alarm system Dubai', 'intruder alarm Sharjah',
+    ],
+    h1: 'Burglar & Intruder Alarm Systems in Dubai',
+    intro:
+      'Cameras record a break-in; an alarm stops it. A properly zoned intruder alarm sounds the moment a door, window or room is breached, scares the intruder off and sends an alert to your phone. We design, install and maintain burglar alarm systems for villas, apartments, shops, offices and warehouses across Dubai and Sharjah, and link them to your CCTV so every alarm can be checked on video.',
+    serviceName: 'Burglar and Intruder Alarm Installation Dubai',
+    features: [
+      { icon: 'eye', title: 'Motion sensors', desc: 'Indoor PIR and dual-technology detectors placed to cover entry routes, with pet-tolerant options for homes with cats or dogs.' },
+      { icon: 'lock', title: 'Door & window contacts', desc: 'Magnetic contacts on doors, sliding doors and windows, so the system triggers before an intruder is inside.' },
+      { icon: 'bell', title: 'Sirens', desc: 'Indoor and outdoor sirens loud enough to make an intruder leave and warn neighbours or the building guard.' },
+      { icon: 'phone', title: 'App alerts & remote arming', desc: 'Arm, disarm and get alarm notifications on your phone, with separate user codes for family or staff.' },
+      { icon: 'video', title: 'Linked to CCTV', desc: 'Alarm events tied to camera footage, so you can see on your phone what set the alarm off before you react.' },
+      { icon: 'wifi', title: 'Wired or wireless', desc: 'Wired systems for new fit-outs, wireless systems for finished villas and apartments where you do not want new cabling.' },
+    ],
+    covered: [
+      { title: 'Zoned for how you live or work', desc: 'Perimeter-only arming at night for homes, full arming when you travel, and separate zones for stock rooms, offices or the majlis.' },
+      { title: 'Homes, shops and offices', desc: 'Villas and apartments, retail units, offices and warehouses, each designed around their own entry points and opening hours.' },
+      { title: 'One contractor for alarm and CCTV', desc: 'We are a SIRA approved security systems contractor in Dubai and Sharjah Police certified, so alarm, cameras and access control come from one team and one maintenance contract.' },
+      { title: 'Tested at handover', desc: 'Every sensor, contact and siren walk-tested in front of you, phones set up for alerts, and users trained on arming and codes.' },
+    ],
+    faqs: [
+      { q: 'Do I need a burglar alarm if I already have CCTV?', a: 'CCTV records what happened; an alarm reacts while it is happening. The alarm sounds and alerts your phone the moment someone gets in, and the linked cameras let you see straight away whether it is a real break-in.' },
+      { q: 'Wired or wireless alarm: which is better?', a: 'Wired alarms are ideal when walls are open during a fit-out. Wireless alarms install in a day in a finished villa or apartment with no chasing of walls. Both can send alerts to your phone.' },
+      { q: 'Will pets set the alarm off?', a: 'Not if the system is designed for them. We use pet-tolerant motion sensors and place them so cats and dogs do not trigger the alarm while the perimeter stays armed.' },
+      { q: 'Can I arm and disarm the alarm from my phone?', a: 'Yes. Most systems we install can be armed, disarmed and checked from a mobile app, and send a notification as soon as a zone is triggered.' },
+      { q: 'Do you install intruder alarms for shops and offices?', a: 'Yes. We install alarms for shops, offices and warehouses in Dubai and Sharjah, zoned around entrances, stock rooms and cash areas, and linked to the CCTV system.' },
+      { q: 'How much does a burglar alarm cost in Dubai?', a: 'It depends on the number of doors, windows and rooms to protect and whether the system is wired or wireless. After a free site survey you get a fixed, itemised quote.' },
+    ],
+    related: [
+      { href: '/services/cctv-installation-dubai', label: 'CCTV installation Dubai' },
+      { href: '/services/access-control-systems', label: 'Access control systems' },
+      { href: '/services/smart-home-automation', label: 'Smart home automation' },
+      { href: '/cctv-maintenance-dubai', label: 'Security system maintenance & AMC' },
+    ],
+    ctaTitle: 'Stop a break-in before it happens',
+    ctaSubtitle: 'Free site survey, then a fixed quote for sensors, sirens and app alerts.',
+    formTitle: 'Get a burglar alarm quote',
+  },
 ]
 
 export const getLandingPage = (slug: string) => LANDING_PAGES.find((p) => p.slug === slug)
