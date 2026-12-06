@@ -19,8 +19,10 @@
 - **SIRA** — Security Industry Regulatory Agency, Dubai: Approved CCTV installer. SIRA approval is mandatory under Dubai Law No. 24 of 2008 for all CCTV installations.
 - **TRA** — Telecommunications Regulatory Authority: Licensed structured cabling contractor.
 - **DCD** — Dubai Civil Defence: Approved systems integrator.
-- **Etisalat** — Approved structured cabling contractor.
+- **Etisalat / du** — Certified structured cabling contractor for UAE telecom operators.
 - **Sharjah Police** — Certificate held for security installations in Sharjah.
+- **Hikvision** — Technology Partner (Hikvision Technology Partner Program) and certified installer.
+- **Dahua** — Certified installer and authorised reseller.
 - **Brands installed:** Hikvision, Dahua, Bosch, Axis, Uniview.
 
 ## Company Statistics
@@ -46,7 +48,7 @@ Boom barrier installation for residential compounds, commercial parking, and ind
 - Page: https://www.cctvdubai.me/services/parking-gate-barrier
 
 ### Structured Cabling Dubai
-Cat6, Cat6A, and fiber optic (single-mode and multi-mode) cabling. Server room design and installation. Network rack and patch panel setup. Fluke DSX certified testing. TIA/EIA 568 and ISO/IEC 11801 compliant. Up to 15-year manufacturer system warranty. Etisalat-approved contractor.
+Cat6, Cat6A, and fiber optic (single-mode and multi-mode) cabling. Server room design and installation. Network rack and patch panel setup. Fluke DSX certified testing. TIA/EIA 568 and ISO/IEC 11801 compliant. Up to 15-year manufacturer system warranty. Etisalat and du certified contractor.
 - Page: https://www.cctvdubai.me/services/structured-cabling-uae
 - Cabling points installed to date: 10,000+
 
@@ -131,7 +133,7 @@ The full SIRA CCTV approval process in Dubai typically takes 2–4 weeks: site s
 Mideatek installs BFT, FAAC, CAME, and Roger Technology boom barriers in Dubai for residential compounds, commercial parking facilities, and industrial sites.
 
 **What structured cabling standards are used in Dubai?**
-Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Etisalat and du require TRA-licensed contractors for commercial cabling installations. Mideatek is TRA-licensed and Etisalat-approved, with Fluke DSX-verified installations.
+Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Etisalat and du require TRA-licensed contractors for commercial cabling installations. Mideatek is TRA-licensed and Etisalat and du certified, with Fluke DSX-verified installations.
 
 ## Blog Articles (AI-readable summaries)
 
