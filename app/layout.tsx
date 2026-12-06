@@ -134,8 +134,8 @@ const localBusinessSchema = {
   sameAs: [
     'https://www.facebook.com/Mideatek2014',
     'https://www.instagram.com/mideatek.uae',
-    'https://linkedin.com/company/mideatek',
-    'https://youtube.com/@mideatek',
+    'https://www.linkedin.com/company/mideatekltd/',
+    'https://www.mideatek.com/',
   ],
   knowsAbout: [
     'CCTV Installation',

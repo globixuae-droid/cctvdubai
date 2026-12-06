@@ -220,7 +220,7 @@ export default function DahuaPage() {
                 Mideatek is a certified Dahua installer and authorised reseller in Dubai. We supply genuine Dahua WizSense, WizMind, Full-Color and HDCVI cameras — fully installed, SIRA-compliant, and warranted.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
-                {['Genuine Dahua products', 'Certified installation engineers', 'SIRA compliance included', 'Active deterrence cameras', 'HDCVI analogue upgrades', '400+ Dahua projects'].map((item) => (
+                {['Genuine Dahua products', 'Certified installation engineers', 'SIRA compliance included', 'Active deterrence cameras', 'HDCVI analogue upgrades'].map((item) => (
                   <div key={item} className="flex items-center gap-1.5 text-sm text-gray-700 bg-gray-50 border border-gray-200 rounded-full px-3 py-1.5">
                     <CheckCircle size={13} className="text-green-500 flex-shrink-0" /> {item}
                   </div>

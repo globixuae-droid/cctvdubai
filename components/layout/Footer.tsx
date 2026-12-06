@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Youtube } from 'lucide-react'
+import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from 'lucide-react'
 
 const WA_LINK = 'https://wa.me/971545566456?text=Hi%2C%20I%20need%20a%20free%20quote'
 const WA_NUM  = '054 556 6456'
@@ -58,8 +58,7 @@ export default function Footer() {
               {[
                 { href: 'https://www.facebook.com/Mideatek2014',  icon: Facebook },
                 { href: 'https://www.instagram.com/mideatek.uae',        icon: Instagram },
-                { href: 'https://linkedin.com/company/mideatek', icon: Linkedin },
-                { href: 'https://youtube.com/@mideatek',         icon: Youtube },
+                { href: 'https://www.linkedin.com/company/mideatekltd/', icon: Linkedin },
               ].map(({ href, icon: Icon }) => (
                 <a key={href} href={href} target="_blank" rel="noopener noreferrer"
                   className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-slate-500 hover:text-white hover:bg-blue-600/20 hover:border-blue-500/40 transition-all">
