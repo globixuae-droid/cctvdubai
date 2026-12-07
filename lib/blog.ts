@@ -923,6 +923,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Complete guide to CCTV installation in Dubai Marina. Covers camera types, SIRA requirements, how many cameras you need for Marina apartments and towers, costs, and which company to call.',
     category: 'CCTV',
     date: '2026-05-01',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['CCTV installation Dubai Marina', 'CCTV Dubai Marina apartment', 'security camera Dubai Marina', 'SIRA CCTV Marina Dubai', 'CCTV company Dubai Marina'],
     content: `
@@ -938,9 +939,8 @@ export const blogPosts: BlogPost[] = [
 <h2>Why Dubai Marina Properties Need Professional CCTV</h2>
 <ul>
   <li><strong>High footfall</strong>: Marina Walk and JBR see millions of visitors annually — lobbies, car parks, and common areas require continuous surveillance</li>
-  <li><strong>SIRA mandatory for most buildings</strong>: Dubai law requires CCTV in all commercial premises, hotels, and most residential buildings above a certain occupancy</li>
+  <li><strong>SIRA rules for towers and hotels</strong>: SIRA sets CCTV requirements for hotels and for <a href="/blog/sira-cctv-requirements-residential-buildings-dubai">residential buildings</a></li>
   <li><strong>Parking management</strong>: High-rise towers with basement and podium parking need ANPR cameras and barrier integration</li>
-  <li><strong>Insurance requirements</strong>: Many building insurers in Dubai Marina now require SIRA-certified CCTV as a condition of coverage</li>
 </ul>
 
 <h2>Recommended CCTV Setup for Dubai Marina Properties</h2>
@@ -966,7 +966,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>Restaurant or Retail — Dubai Marina Walk / JBR</h3>
-<p>Restaurants and retail units on Marina Walk and JBR are required by Dubai Municipality and SIRA to have CCTV covering entrances, dining areas, cash desks, and back-of-house. A typical Marina restaurant needs 8–16 cameras.</p>
+<p>SIRA has published <a href="/blog/restaurant-cctv-installation-dubai-guide-2026">CCTV requirements for restaurants</a>, covering entrances, seating areas and cash desks. For retail units on Marina Walk and JBR, the rules depend on the licensed activity. A typical Marina restaurant needs 8–16 cameras.</p>
 <ul>
   <li>Indoor dome cameras for dining room and bar area</li>
   <li>Bullet camera for external entrance / valet area</li>
@@ -975,12 +975,12 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>SIRA Requirements for Dubai Marina CCTV</h2>
-<p>All CCTV installations in Dubai Marina must comply with SIRA (Security Industry Regulatory Agency) regulations. Key requirements:</p>
+<p>The company that installs your CCTV must be licensed by SIRA (Security Industry Regulatory Agency). For buildings and businesses covered by SIRA's requirements, the main points are:</p>
 <ul>
   <li>Minimum 2MP resolution for all cameras (4MP recommended)</li>
   <li>Minimum 31 days of recording storage for SIRA-regulated premises</li>
   <li>Installation by a SIRA-approved company only</li>
-  <li>SIRA technical drawings and submission required for commercial properties</li>
+  <li>SIRA approval before the system is installed and used</li>
   <li>Remote access capability for Dubai Police upon request</li>
 </ul>
 
@@ -1005,6 +1005,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'CCTV installation guide for Jumeirah Village Circle (JVC). Covers villa and apartment security camera systems, SIRA compliance, costs, and the best CCTV setup for JVC properties.',
     category: 'CCTV',
     date: '2026-05-03',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['CCTV installation JVC', 'CCTV Jumeirah Village Circle', 'security camera JVC Dubai', 'CCTV villa JVC', 'SIRA CCTV JVC'],
     content: `
@@ -1038,18 +1039,24 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>JVC Retail and F&B</h3>
-<p>JVC's neighbourhood retail strip and community centres require SIRA-compliant CCTV as a condition of their trade licence. Typical setup: 4–8 cameras covering the shop floor, cash desk, and entrance.</p>
+<p>JVC has neighbourhood shops, cafés and community centres. Whether SIRA's CCTV requirements apply depends on the licensed activity. Typical setup: 4–8 cameras covering the shop floor, cash desk, and entrance.</p>
 
 <h2>Is CCTV Mandatory in JVC?</h2>
-<p>For commercial properties (retail, restaurants, gyms, nurseries) in JVC — yes, CCTV is effectively mandatory under Dubai's licensing requirements. For residential villas and apartments, CCTV is strongly recommended but not legally required unless the property is rented out commercially. All systems must be installed by a SIRA-approved company regardless.</p>
+<p>It depends on the property. The rules are the same as in the rest of Dubai:</p>
+<ul>
+  <li><strong>Residential buildings:</strong> SIRA has <a href="/blog/sira-cctv-requirements-residential-buildings-dubai">camera requirements for shared areas</a>, such as entrances, lifts and parking.</li>
+  <li><strong>Businesses:</strong> SIRA has requirements for certain activities, including <a href="/blog/restaurant-cctv-installation-dubai-guide-2026">restaurants</a>, <a href="/blog/sira-cctv-requirements-gyms-dubai">sports clubs</a>, <a href="/blog/sira-cctv-requirements-pharmacies-dubai">pharmacies</a> and <a href="/blog/sira-cctv-requirements-schools-dubai">schools</a>. Check your licensed activity with SIRA.</li>
+  <li><strong>Your own villa or apartment:</strong> cameras are generally your choice. <a href="/blog/sira-requirements-holiday-homes-dubai">Holiday homes</a> have their own rules.</li>
+</ul>
+<p>In every case, the company that installs the system must be licensed by SIRA.</p>
 
 <h2>SIRA Compliance for JVC</h2>
-<p>JVC falls under Dubai jurisdiction for SIRA compliance. All the standard SIRA requirements apply:</p>
+<p>For properties covered by SIRA's requirements, the main points are:</p>
 <ul>
   <li>SIRA-approved installer (Mideatek is fully licensed)</li>
   <li>Minimum 31 days recording for SIRA-regulated premises</li>
   <li>Minimum 2MP resolution (4MP recommended for new installs)</li>
-  <li>Commercial properties require SIRA technical drawings and submission</li>
+  <li>SIRA approval before the system is installed and used</li>
 </ul>
 
 <h2>CCTV Cost in JVC Dubai</h2>
@@ -1286,15 +1293,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'restaurant-cctv-installation-dubai-guide-2026',
     title: 'Restaurant CCTV Installation Dubai 2026 — SIRA Compliance, Costs & Camera Guide',
-    excerpt: 'SIRA-compliant CCTV for Dubai restaurants. Covers mandatory camera positions, Dubai Municipality requirements, how many cameras you need, costs, and which system works best for F&B outlets.',
+    excerpt: 'SIRA-compliant CCTV for Dubai restaurants. Covers the camera areas SIRA lists for restaurants, how many cameras you need, costs, and which system works best for F&B outlets.',
     category: 'CCTV',
     date: '2026-05-11',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['restaurant CCTV Dubai', 'CCTV installation restaurant UAE', 'F&B CCTV Dubai', 'SIRA CCTV restaurant Dubai', 'cafe CCTV Dubai'],
     content: `
 <h2>Is CCTV Mandatory for Restaurants in Dubai?</h2>
-<p>Yes — CCTV is effectively mandatory for restaurants and cafés in Dubai. Dubai Municipality (DM) requires CCTV as part of the food establishment permit process, and SIRA (Security Industry Regulatory Agency) regulates the technical standards of any installed system. Operating a Dubai restaurant without a SIRA-compliant CCTV system risks your trade licence renewal and can result in fines during DM inspections.</p>
-<p>The good news: a well-designed restaurant CCTV system typically requires only 8–16 cameras and can be installed in a single day with minimal disruption to operations.</p>
+<p><strong>SIRA (Security Industry Regulatory Agency) has published <a href="https://www.sira.gov.ae/assets/bddff248/Security%20Conditions%20and%20Requirements%20of%20Restaurants.pdf.aspx" target="_blank" rel="noopener">security requirements for restaurants</a> in Dubai, and they include CCTV.</strong> They list the areas to cover, the level of detail and how long to keep recordings. Confirm with SIRA how they apply to your licensed activity, especially for a small café or a kiosk.</p>
+<p>Dubai Municipality handles food safety separately. In November 2026 it said it <a href="https://www.khaleejtimes.com/uae/dubai-restaurants-ai-food-safety-checks-cameras" target="_blank" rel="noopener">plans to use cameras in restaurants</a> to support food safety checks, but the report gave no start date or rule for owners. We have not found a current Municipality rule that makes CCTV a condition of the food permit.</p>
+<p>A mid-size restaurant typically needs 8–12 cameras. The system can often be installed in a single day.</p>
 
 <div style="background:#EFF6FF;border-left:4px solid #1B3F7C;padding:18px 22px;border-radius:12px;margin:24px 0;">
 <p style="margin:0 0 6px;font-weight:700;color:#1B3F7C;">→ Get a restaurant CCTV quote for your area</p>
@@ -1302,17 +1311,22 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <h2>Where Must CCTV Cameras Be Placed in a Dubai Restaurant?</h2>
-<p>Based on Dubai Municipality and SIRA guidelines, cameras must cover:</p>
-<ul>
-  <li><strong>All entrance and exit doors</strong>: Every door — including staff exits and emergency exits — must be covered</li>
-  <li><strong>Cash desk / POS terminals</strong>: High-resolution camera (4MP minimum) covering every point of sale from an angle that captures both the cashier and customer</li>
-  <li><strong>Dining area</strong>: Full coverage of all dining tables — ceiling-mounted fisheye or dome cameras typically achieve this with minimum camera count</li>
-  <li><strong>Bar area</strong> (if applicable): Full coverage of bar service area and back-bar stock</li>
-  <li><strong>Kitchen entrance</strong>: Camera at the pass between kitchen and dining room — required by Dubai Municipality</li>
-  <li><strong>Outdoor terrace</strong> (if applicable): Weatherproof cameras for outdoor dining areas</li>
-</ul>
-
-<p><strong>Note:</strong> Cameras inside the kitchen are encouraged by Dubai Municipality for food safety compliance monitoring but are not mandatory under SIRA.</p>
+<p>SIRA's restaurant requirements list these areas:</p>
+<table>
+  <thead><tr><th>Area</th><th>View SIRA asks for</th></tr></thead>
+  <tbody>
+    <tr><td>All entrances</td><td>Identification</td></tr>
+    <tr><td>Emergency exits that lead outside</td><td>Identification</td></tr>
+    <tr><td>Cash desk</td><td>Recognition</td></tr>
+    <tr><td>Reception desk</td><td>Observation</td></tr>
+    <tr><td>Waiting area</td><td>Detection</td></tr>
+    <tr><td>Seating tables</td><td>Detection</td></tr>
+    <tr><td>Alcohol serving table, if you serve alcohol</td><td>Observation</td></tr>
+    <tr><td>Alcohol storage room, if you serve alcohol</td><td>Detection</td></tr>
+  </tbody>
+</table>
+<p>Identification needs the most detail: the face must be clear enough to identify a stranger. Detection shows that a person is there and what they are doing.</p>
+<p>We also recommend cameras at the kitchen pass, the delivery entrance and any outdoor terrace. SIRA's list does not include the kitchen, but a camera there can help with food safety and complaints. Tell staff about it and put up a sign.</p>
 
 <h2>Recommended CCTV System for Dubai Restaurants</h2>
 
@@ -1344,14 +1358,15 @@ export const blogPosts: BlogPost[] = [
   <li>Cost: <strong>AED 18,000 – AED 50,000</strong></li>
 </ul>
 
-<h2>SIRA + Dubai Municipality Compliance for Restaurants</h2>
+<h2>SIRA Requirements for the CCTV System</h2>
 <ul>
-  <li>System must be installed by a SIRA-approved company (Mideatek is fully licensed)</li>
-  <li>Minimum 2MP resolution; 4MP recommended for POS and entrance cameras</li>
-  <li>31 days of recording — DM inspectors may request footage from any date within this window</li>
-  <li>SIRA technical drawings required for new installations</li>
-  <li>System must be operational at all times during trading hours</li>
+  <li>A SIRA-licensed company must install the system (Mideatek is SIRA approved)</li>
+  <li>At least 1080p (2MP) resolution; we recommend 4MP for the cash desk and entrances</li>
+  <li>At least 10 recorded frames per second for each camera</li>
+  <li>Keep recordings for at least 31 days. The restaurant document says 30, but SIRA's 2025 manual says 31, so plan for 31.</li>
+  <li>A connection to a service that monitors whether the CCTV is working</li>
 </ul>
+<p>Our <a href="/blog/sira-approval-cctv-dubai-guide-2025">SIRA approval guide</a> explains the process, renewal and fines.</p>
 
 <h2>Camera Placement Tips for Restaurants</h2>
 <ul>
@@ -1361,7 +1376,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Use WDR cameras at entrances</strong>: Dubai restaurant entrances have extreme contrast between bright outdoor sunlight and darker interior — Wide Dynamic Range cameras handle this well.</li>
 </ul>
 
-<p>Mideatek's <a href="/commercial-cctv-dubai">commercial CCTV Dubai</a> service covers restaurants across Dubai Marina, Downtown Dubai, JLT, DIFC, Business Bay, Deira, and all other areas. We manage the SIRA approval process completely — our <a href="/services/cctv-installation-dubai">CCTV installation service</a> delivers a system that satisfies Dubai Municipality inspection requirements. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free survey — we can typically install within 48 hours of your approval.</p>
+<p>Mideatek's <a href="/commercial-cctv-dubai">commercial CCTV Dubai</a> service covers restaurants across Dubai Marina, Downtown Dubai, JLT, DIFC, Business Bay, Deira, and all other areas. We manage the SIRA approval process as part of our <a href="/services/cctv-installation-dubai">CCTV installation service</a>. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free survey — we can typically install within 48 hours of your approval.</p>
     `,
   },
   {

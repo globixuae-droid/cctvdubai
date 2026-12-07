@@ -84,7 +84,7 @@ const cameraTypes = [
   {
     type: 'ANPR Camera',
     icon: '🔢',
-    desc: 'Automatic Number Plate Recognition cameras integrated with gate barriers and parking systems. Reads plates at up to 120km/h. Required for SIRA-compliant vehicle access control in Dubai.',
+    desc: 'Automatic Number Plate Recognition cameras integrated with gate barriers and parking systems. Reads plates at up to 120km/h. SIRA requires an approved ANPR system at some sites, such as schools and villa compounds.',
     use: 'Gate barriers, car parks, border control',
   },
   {
@@ -144,7 +144,7 @@ const faqs = [
   { q: 'How long is CCTV footage stored in Dubai?', a: 'SIRA requires regulated premises in Dubai to keep footage for at least 31 days. Some activities need longer: 75 days for ATM cameras and 90 days for self-storage facilities. We size your NVR storage accordingly — typically 2TB to 8TB depending on camera count and resolution.' },
   { q: 'Do you install CCTV in apartments and residential buildings?', a: 'Yes. We install CCTV for individual apartments, villas, townhouses, and entire residential buildings. For buildings with multiple units, we design systems with dedicated security rooms, digital recording, and management access for building security staff.' },
   { q: 'What areas in Dubai do you cover for CCTV installation?', a: 'We cover all areas of Dubai including Downtown Dubai, Dubai Marina, Business Bay, DIFC, JBR, Palm Jumeirah, Jumeirah, Al Quoz, Deira, Bur Dubai, Al Barsha, Mirdif, and all other communities. We also serve Abu Dhabi, Sharjah, and across the UAE.' },
-  { q: 'Is CCTV installation mandatory in Dubai?', a: 'CCTV is mandatory for many property types in Dubai under SIRA regulations — including hotels, restaurants, parking areas, and most commercial premises. For residential properties, while not always mandatory, SIRA requires that any installed system be done by a SIRA-approved company. We can advise on your specific legal obligations.' },
+  { q: 'Is CCTV installation mandatory in Dubai?', a: 'It depends on the property. SIRA sets CCTV requirements for certain sectors and buildings, including banks, jewellery shops, hotels, malls, healthcare, restaurants, schools and residential towers. Cameras in your own private home are generally your choice. In every case, the company that installs the system must be licensed by SIRA. Check your licensed activity with SIRA, or ask us during the free site survey.' },
 ]
 
 const galleryImages = [
