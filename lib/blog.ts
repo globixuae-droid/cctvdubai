@@ -1343,7 +1343,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Camera Placement Tips for Restaurants</h2>
 <ul>
   <li><strong>Use fisheye cameras in open dining areas</strong>: One 12MP fisheye on the ceiling can cover an entire 50-seat dining room. This minimises camera count and keeps the aesthetic clean.</li>
-  <li><strong>Avoid obvious camera placement at cash desks</strong>: A covert or semi-covert high-res camera at POS terminals is more effective for loss prevention than an obvious dome that staff can avoid.</li>
+  <li><strong>Keep cash desk cameras visible and well angled</strong>: Use a high-resolution camera that clearly covers the till, the cashier's hands and the customer. Avoid hidden cameras: SIRA prohibits them unless it has given approval.</li>
   <li><strong>Cover all delivery entrances</strong>: The back-of-house delivery area is a common point for supplier fraud — always include a camera here.</li>
   <li><strong>Use WDR cameras at entrances</strong>: Dubai restaurant entrances have extreme contrast between bright outdoor sunlight and darker interior — Wide Dynamic Range cameras handle this well.</li>
 </ul>
