@@ -32,7 +32,7 @@ const services = [
     tag: 'SIRA Approved',
     tagColor: '#DC2626',
     desc: 'HD, 4K, and AI-enabled IP CCTV cameras from Hikvision, Dahua, Bosch, Axis, and Uniview. Complete SIRA compliance documentation, NVR systems, remote mobile viewing, and 24/7 AI motion detection.',
-    highlights: ['Full SIRA compliance', '30-day recording standard', 'Hikvision & Dahua certified', 'Remote mobile viewing'],
+    highlights: ['Full SIRA compliance', '31-day recording standard', 'Hikvision & Dahua certified', 'Remote mobile viewing'],
     startPrice: 'From AED 1,500',
   },
   {

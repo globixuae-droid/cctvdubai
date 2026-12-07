@@ -52,7 +52,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>3. NVR / DVR Storage</h3>
-<p>Your recordings are stored on an NVR (Network Video Recorder) or DVR (Digital Video Recorder). Most Dubai properties require <strong>30 days of recording</strong> for SIRA compliance.</p>
+<p>Your recordings are stored on an NVR (Network Video Recorder) or DVR (Digital Video Recorder). SIRA-regulated premises in Dubai must keep <strong>at least 31 days of recording</strong>.</p>
 <ul>
   <li><strong>4-channel NVR (1TB)</strong> — AED 800–1,500</li>
   <li><strong>8-channel NVR (2TB)</strong> — AED 1,200–2,500</li>
@@ -143,10 +143,10 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Recording & Storage</h3>
 <ul>
-  <li><strong>Minimum 30 days of continuous recording</strong> must be maintained</li>
+  <li><strong>Minimum 31 days of recording</strong> must be kept (75 days for ATM cameras, 90 days for self-storage)</li>
   <li>Storage must be local (NVR/DVR) — cloud-only storage is not sufficient</li>
   <li>NVR must be in a secure, locked location</li>
-  <li>Recording must be 24/7, not motion-triggered only</li>
+  <li>24/7 recording is the safest choice; motion-activated recording is allowed only within the limits in SIRA's manual</li>
 </ul>
 
 <h3>Camera Coverage</h3>
@@ -882,7 +882,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 
 <h2>SIRA Compliance: Does It Matter Which System You Choose?</h2>
-<p>SIRA in Dubai does not specifically mandate IP cameras over analog for most applications — what matters is that the system meets the required resolution, recording duration, and is installed by a SIRA-approved company. However, SIRA's 2026 guidelines require <strong>minimum 4MP resolution</strong> for high-security and commercial premises — which effectively means IP cameras for new commercial installations.</p>
+<p>SIRA in Dubai does not specifically mandate IP cameras over analog for most applications — what matters is that the system meets the required resolution, recording duration, and is installed by a SIRA-approved company. SIRA's minimum is <strong>1080p (2MP)</strong> for cameras and recording. We recommend 4MP IP cameras for new commercial installations because they capture more detail.</p>
 
 <h2>Should You Upgrade from Analog to IP in Dubai?</h2>
 <p>Upgrade if:</p>
@@ -964,8 +964,8 @@ export const blogPosts: BlogPost[] = [
 <h2>SIRA Requirements for Dubai Marina CCTV</h2>
 <p>All CCTV installations in Dubai Marina must comply with SIRA (Security Industry Regulatory Agency) regulations. Key requirements:</p>
 <ul>
-  <li>Minimum 2MP resolution for all cameras (4MP recommended for 2026 compliance)</li>
-  <li>Minimum 30 days of continuous recording storage</li>
+  <li>Minimum 2MP resolution for all cameras (4MP recommended)</li>
+  <li>Minimum 31 days of recording storage for SIRA-regulated premises</li>
   <li>Installation by a SIRA-approved company only</li>
   <li>SIRA technical drawings and submission required for commercial properties</li>
   <li>Remote access capability for Dubai Police upon request</li>
@@ -1034,7 +1034,7 @@ export const blogPosts: BlogPost[] = [
 <p>JVC falls under Dubai jurisdiction for SIRA compliance. All the standard SIRA requirements apply:</p>
 <ul>
   <li>SIRA-approved installer (Mideatek is fully licensed)</li>
-  <li>Minimum 30 days recording</li>
+  <li>Minimum 31 days recording for SIRA-regulated premises</li>
   <li>Minimum 2MP resolution (4MP recommended for new installs)</li>
   <li>Commercial properties require SIRA technical drawings and submission</li>
 </ul>
@@ -1096,8 +1096,8 @@ export const blogPosts: BlogPost[] = [
 <h2>SIRA and DCD Compliance in Business Bay</h2>
 <p>Business Bay falls under Dubai SIRA jurisdiction. Commercial properties also typically need to comply with Dubai Civil Defence (DCD) requirements, which may require CCTV integration with the building's fire and security systems. Key SIRA requirements for Business Bay commercial premises:</p>
 <ul>
-  <li>Minimum 4MP resolution for all cameras in commercial applications</li>
-  <li>Minimum 30 days recording; critical areas 90 days</li>
+  <li>Minimum 1080p (2MP) resolution; 4MP recommended for commercial premises</li>
+  <li>Minimum 31 days recording; some activities need longer</li>
   <li>24/7 recording with time-stamped footage</li>
   <li>SIRA technical drawings and submission before installation</li>
   <li>Remote access capability for Dubai Police</li>
@@ -1250,8 +1250,8 @@ export const blogPosts: BlogPost[] = [
 <h2>SIRA Compliance for Dubai Warehouses</h2>
 <p>All commercial and industrial properties in Dubai require SIRA-approved CCTV. For warehouses, SIRA requirements include:</p>
 <ul>
-  <li>Minimum 4MP resolution (2MP for indoor staff areas)</li>
-  <li>30 days minimum recording</li>
+  <li>Minimum 1080p (2MP) resolution; 4MP recommended for entrances and loading areas</li>
+  <li>31 days minimum recording</li>
   <li>SIRA-approved installer and technical drawings</li>
   <li>For JAFZA and DIP: additional free zone authority compliance may apply</li>
 </ul>
@@ -1327,7 +1327,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Large Restaurant / Hotel F&B (100+ seats, multiple sections)</h3>
 <ul>
   <li>16–32 cameras covering main dining, private dining rooms, outdoor terrace, bar, POS terminals, and all exits</li>
-  <li>32-channel NVR with 8TB storage for 30-day retention</li>
+  <li>32-channel NVR with 8TB storage for 31-day retention</li>
   <li>Cost: <strong>AED 18,000 – AED 50,000</strong></li>
 </ul>
 
@@ -1335,7 +1335,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li>System must be installed by a SIRA-approved company (Mideatek is fully licensed)</li>
   <li>Minimum 2MP resolution; 4MP recommended for POS and entrance cameras</li>
-  <li>30 days continuous recording — DM inspectors may request footage from any date within this window</li>
+  <li>31 days of recording — DM inspectors may request footage from any date within this window</li>
   <li>SIRA technical drawings required for new installations</li>
   <li>System must be operational at all times during trading hours</li>
 </ul>
@@ -1372,8 +1372,8 @@ export const blogPosts: BlogPost[] = [
 <p>Under Dubai's SIRA regulations, all commercial premises — including offices — must:</p>
 <ul>
   <li>Install CCTV using a SIRA-approved company only</li>
-  <li>Achieve minimum 2MP resolution (4MP recommended for 2026 compliance)</li>
-  <li>Record continuously for a minimum of 30 days</li>
+  <li>Achieve minimum 2MP resolution (4MP recommended)</li>
+  <li>Keep recordings for a minimum of 31 days</li>
   <li>Cover all entrance and exit points</li>
   <li>Provide remote access to footage upon request by Dubai Police or SIRA</li>
 </ul>

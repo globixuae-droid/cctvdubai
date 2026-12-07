@@ -113,7 +113,7 @@ const whyMideatek = [
 const faqs = [
   {
     q: 'Is Hikvision SIRA-approved for Dubai installations?',
-    a: 'Yes. Hikvision is one of the most widely accepted CCTV brands by SIRA (Security Industry Regulatory Agency) in Dubai. Hikvision cameras meet the minimum resolution requirements (2MP for standard areas, 4MP+ for entry points) specified in SIRA regulations. All Hikvision systems installed by Mideatek include full SIRA compliance documentation.',
+    a: 'Yes. Hikvision is one of the most widely accepted CCTV brands by SIRA (Security Industry Regulatory Agency) in Dubai. Hikvision cameras of 2MP and above meet the minimum 1080p resolution specified by SIRA, and we recommend 4MP or higher for entry points. All Hikvision systems installed by Mideatek include full SIRA compliance documentation.',
   },
   {
     q: 'What is the difference between Hikvision AcuSense and ColorVu?',
@@ -389,7 +389,7 @@ export default function HikvisionPage() {
             </Link>
             <Link href="/commercial-cctv-dubai" className="bg-white rounded-2xl p-6 border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all group">
               <div className="font-bold font-heading mb-2 group-hover:text-blue-700 transition-colors" style={{ color: '#0F172A' }}>Hikvision for Commercial</div>
-              <p className="text-gray-500 text-sm mb-3">Enterprise NVR systems, DMCC/DED SIRA compliance, 30–90 day recording for offices and retail.</p>
+              <p className="text-gray-500 text-sm mb-3">Enterprise NVR systems, DMCC/DED SIRA compliance, 31–90 day recording for offices and retail.</p>
               <span className="text-sm font-semibold" style={{ color: '#1B3F7C' }}>Commercial CCTV →</span>
             </Link>
             <Link href="/services/cctv-installation-dubai" className="bg-white rounded-2xl p-6 border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all group">

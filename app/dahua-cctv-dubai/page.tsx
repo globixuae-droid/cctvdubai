@@ -125,7 +125,7 @@ const whyMideatek = [
 const faqs = [
   {
     q: 'Is Dahua CCTV SIRA-approved for Dubai?',
-    a: 'Yes. Dahua cameras are accepted by SIRA (Security Industry Regulatory Agency) for residential and commercial CCTV installations in Dubai. Dahua meets the minimum technical specifications for Dubai\'s regulatory framework including minimum 2MP resolution for standard areas and 4MP+ for entry points. Mideatek handles full SIRA documentation and submission on your behalf.',
+    a: 'Yes. Dahua cameras are accepted by SIRA (Security Industry Regulatory Agency) for residential and commercial CCTV installations in Dubai. Dahua meets the minimum technical specifications for Dubai\'s regulatory framework including the minimum 1080p (2MP) resolution. We recommend 4MP or higher for entry points. Mideatek handles full SIRA documentation and submission on your behalf.',
   },
   {
     q: 'What is the difference between Dahua WizSense and WizMind?',

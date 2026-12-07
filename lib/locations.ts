@@ -61,7 +61,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['Palm', 'The Palm'],
     shortDesc: 'High-end CCTV installation for Palm Jumeirah villas, beachfront mansions, and Atlantis-adjacent properties',
     intro:
-      'Palm Jumeirah villas and beachfront mansions need premium CCTV coverage that protects long perimeters, private beach access, and high-value assets — without spoiling the architectural look of the property. Our SIRA-approved engineers specialise in low-visibility installations: hidden bullet cameras inside coral-stone walls, weatherproof IP cameras with 30-day storage, and discreet smart-home integration that lets owners view footage from their phone while travelling. We work with most Palm Frond villa designs and have completed installations on the Trunk, Crescent, and signature villas at Atlantis Royal Residences.',
+      'Palm Jumeirah villas and beachfront mansions need premium CCTV coverage that protects long perimeters, private beach access, and high-value assets — without spoiling the architectural look of the property. Our SIRA-approved engineers specialise in low-visibility installations: discreet bullet cameras matched to coral-stone walls, weatherproof IP cameras with 30-day storage, and discreet smart-home integration that lets owners view footage from their phone while travelling. We work with most Palm Frond villa designs and have completed installations on the Trunk, Crescent, and signature villas at Atlantis Royal Residences.',
     propertyMix: 'beachfront villas, signature villas, Shoreline apartments, Atlantis residences',
     commonProperties: [
       { type: '4-5BR Villa', cameras: '8-14', price: 'AED 12,000 – 25,000' },
@@ -1272,7 +1272,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Is restaurant CCTV mandatory in Karama?',
-        a: 'Yes — all F&B premises in Dubai require SIRA-compliant CCTV with 30 days storage. We have a dedicated restaurant CCTV package covering till areas, kitchen entries, and customer areas.',
+        a: 'Yes — all F&B premises in Dubai require SIRA-compliant CCTV with at least 31 days storage. We have a dedicated restaurant CCTV package covering till areas, kitchen entries, and customer areas.',
       },
     ],
   },
@@ -1340,7 +1340,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'What does SIRA require for a Deira gold souk shop?',
-        a: 'Coverage of every customer-facing display, safe room and cash room with audio recording, entry/exit cameras at customer-counting density, tamper alerts on the NVR, and 30-day minimum storage. Inspection is rigorous — we design to pass first time.',
+        a: 'Coverage of every customer-facing display, safe room and cash room, entry/exit cameras at customer-counting density, tamper alerts on the NVR, and 31-day minimum storage. Inspection is rigorous — we design to pass first time.',
       },
       {
         q: 'Can you install CCTV at a money exchange in Deira?',

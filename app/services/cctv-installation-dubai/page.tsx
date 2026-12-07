@@ -141,7 +141,7 @@ const faqs = [
   { q: 'Do you offer CCTV maintenance and support in Dubai?', a: 'Yes. We offer 24/7 technical support and scheduled maintenance contracts (AMC) to keep your CCTV system operating at peak performance. Our AMC contracts include preventive maintenance visits, camera cleaning, firmware updates, and priority response.' },
   { q: 'Can I view my CCTV cameras remotely on my phone?', a: 'Yes. All our CCTV systems include remote monitoring via mobile app (Hikvision iVMS-4500, Dahua DMSS, or brand-specific apps). You can view live and recorded footage from anywhere in the world with an internet connection.' },
   { q: 'What is the difference between DVR and NVR in Dubai?', a: 'A DVR (Digital Video Recorder) works with older analog CCTV cameras, while an NVR (Network Video Recorder) connects to modern IP cameras over your network. We recommend NVR-based IP systems for all new installations in Dubai as they offer higher resolution, better scalability, and easier remote access.' },
-  { q: 'How long is CCTV footage stored in Dubai?', a: 'SIRA regulations in Dubai require a minimum of 30 days of recorded footage for most commercial properties. High-security facilities (banks, government buildings) may require 90 days. We size your NVR storage accordingly — typically 2TB to 8TB depending on camera count and resolution.' },
+  { q: 'How long is CCTV footage stored in Dubai?', a: 'SIRA requires regulated premises in Dubai to keep footage for at least 31 days. Some activities need longer: 75 days for ATM cameras and 90 days for self-storage facilities. We size your NVR storage accordingly — typically 2TB to 8TB depending on camera count and resolution.' },
   { q: 'Do you install CCTV in apartments and residential buildings?', a: 'Yes. We install CCTV for individual apartments, villas, townhouses, and entire residential buildings. For buildings with multiple units, we design systems with dedicated security rooms, digital recording, and management access for building security staff.' },
   { q: 'What areas in Dubai do you cover for CCTV installation?', a: 'We cover all areas of Dubai including Downtown Dubai, Dubai Marina, Business Bay, DIFC, JBR, Palm Jumeirah, Jumeirah, Al Quoz, Deira, Bur Dubai, Al Barsha, Mirdif, and all other communities. We also serve Abu Dhabi, Sharjah, and across the UAE.' },
   { q: 'Is CCTV installation mandatory in Dubai?', a: 'CCTV is mandatory for many property types in Dubai under SIRA regulations — including hotels, restaurants, parking areas, and most commercial premises. For residential properties, while not always mandatory, SIRA requires that any installed system be done by a SIRA-approved company. We can advise on your specific legal obligations.' },
@@ -177,9 +177,9 @@ const propertyTypes = [
     icon: Building2,
     title: 'Commercial CCTV Installation Dubai',
     href: '/commercial-cctv-dubai',
-    desc: 'Offices, retail, restaurants, hotels — SIRA compliance, DMCC/DED certification, access control integration, POS camera sync, 30–90 day recording.',
+    desc: 'Offices, retail, restaurants, hotels — SIRA compliance, DMCC/DED certification, access control integration, POS camera sync, 31–90 day recording.',
     cta: 'Commercial CCTV →',
-    highlights: ['SIRA certificate 48–72 hrs', 'DMCC & DED ready', '30–90 day recording', 'Enterprise NVR systems'],
+    highlights: ['SIRA certificate 48–72 hrs', 'DMCC & DED ready', '31–90 day recording', 'Enterprise NVR systems'],
   },
   {
     icon: Factory,
@@ -542,7 +542,7 @@ export default function CCTVPage() {
             </div>
             <div className="bg-blue-50 rounded-2xl p-6 border border-blue-100">
               <h3 className="font-bold font-heading mb-2" style={{ color: '#1B3F7C' }}>CCTV Installation Business Bay & DIFC</h3>
-              <p className="text-gray-600 text-sm">Enterprise-grade IP CCTV for offices, banks, and commercial towers. Full SIRA and DCD compliance. NVR systems with 30–90 day recording.</p>
+              <p className="text-gray-600 text-sm">Enterprise-grade IP CCTV for offices, banks, and commercial towers. Full SIRA and DCD compliance. NVR systems with 31–90 day recording.</p>
             </div>
           </div>
         </div>

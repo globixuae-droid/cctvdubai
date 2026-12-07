@@ -93,7 +93,7 @@ const allServices = [
   { icon: Shield,   key: 'DMCC Compliance',         desc: 'Specifications matching DMCC technical standards for free-zone tenants.' },
   { icon: Shield,   key: 'JAFZA Compliance',        desc: 'NOC and documentation per JAFZA Authority requirements.' },
   { icon: Shield,   key: 'Free-Zone Documentation', desc: 'Submission through DSO / JAFZA / DMCC portals where required.' },
-  { icon: Camera,   key: 'Discreet Installation',   desc: 'Hidden mini-cameras and concealed cabling for premium properties.' },
+  { icon: Camera,   key: 'Discreet Installation',   desc: 'Discreet mini-cameras and concealed cabling for premium properties.' },
   { icon: Camera,   key: 'Art Gallery Coverage',    desc: 'Ceiling-rail mini-domes positioned to cover artworks unobtrusively.' },
   { icon: Camera,   key: 'Showroom Surveillance',   desc: 'Wide-area cameras with stock-protection alerts.' },
   { icon: Lock,     key: 'Restaurant POS Integration', desc: 'Till-station cameras linked to POS for F&B SIRA compliance.' },
