@@ -193,8 +193,8 @@ export const LOCATIONS: LocationData[] = [
     ],
     uniqueFaqs: [
       {
-        q: 'Can you design an Emirates Hills CCTV system with no visible cameras?',
-        a: 'Yes — we use mini-bullet cameras hidden inside soffits, fascias, and pergola beams. Wired discreetly through existing cable routes, the cameras are virtually invisible from ground level. We can also integrate them inside light fittings for full concealment.',
+        q: 'Can you design a discreet CCTV system for an Emirates Hills villa?',
+        a: 'Yes — we use compact mini-bullet cameras fitted neatly under soffits, fascias, and pergola beams, in finishes that match the villa. Cabling runs through existing routes, so the cameras stay low-profile without spoiling the architecture.',
       },
       {
         q: 'How long does footage need to be retained for an Emirates Hills villa?',
@@ -359,7 +359,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['Mohammed Bin Rashid City', 'District One', 'MBRC'],
     shortDesc: 'CCTV installation for MBR City villas, District One mansions, and Meydan-adjacent residences',
     intro:
-      'Mohammed Bin Rashid City covers a vast area including District One, District 11, Sobha Hartland, and Meydan-adjacent zones. Most properties are large family villas or contemporary mansions with substantial plots, swimming pools, and modern architectural details that need carefully chosen camera placement. We install systems that match the architecture — recessed mini-bullets, hidden mounts, and monochrome-finish cameras that blend with the often white/grey villa exteriors.',
+      'Mohammed Bin Rashid City covers a vast area including District One, District 11, Sobha Hartland, and Meydan-adjacent zones. Most properties are large family villas or contemporary mansions with substantial plots, swimming pools, and modern architectural details that need carefully chosen camera placement. We install systems that match the architecture — recessed mini-bullets, low-profile mounts, and monochrome-finish cameras that blend with the often white/grey villa exteriors.',
     propertyMix: 'large villas, contemporary mansions, Sobha Hartland townhouses, District One lagoon villas',
     commonProperties: [
       { type: '4-5BR Villa', cameras: '8-14', price: 'AED 10,000 – 22,000' },
