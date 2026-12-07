@@ -1,3 +1,5 @@
+import { siraSectorPosts } from './blog-sira-sectors'
+
 export interface BlogPost {
   slug: string
   title: string
@@ -132,6 +134,17 @@ export const blogPosts: BlogPost[] = [
   <li>Petrol stations and car parks</li>
 </ul>
 <p>Even a single camera installed in a commercial property in Dubai technically requires SIRA compliance. For residential properties, SIRA approval is particularly important if cameras cover common areas or public spaces outside the property boundary.</p>
+
+<h2>SIRA Rules by Type of Business</h2>
+<p>SIRA's manual has separate requirements for each type of premises. Read the guide for yours:</p>
+<ul>
+  <li><a href="/blog/sira-cctv-requirements-schools-dubai">Schools</a></li>
+  <li><a href="/blog/sira-cctv-requirements-pharmacies-dubai">Pharmacies</a></li>
+  <li><a href="/blog/sira-cctv-requirements-clinics-dubai">Clinics and hospitals</a></li>
+  <li><a href="/blog/sira-cctv-requirements-gyms-dubai">Gyms and sports clubs</a></li>
+  <li><a href="/blog/sira-cctv-requirements-residential-buildings-dubai">Residential buildings</a></li>
+  <li><a href="/blog/sira-requirements-holiday-homes-dubai">Holiday homes</a></li>
+</ul>
 
 <h2>SIRA CCTV Technical Requirements</h2>
 <p>SIRA sets minimum technical standards that all CCTV systems in Dubai must meet. Key requirements include:</p>
@@ -1957,6 +1970,7 @@ export const blogPosts: BlogPost[] = [
 <p>We install <a href="/home-cctv-dubai">home CCTV</a> and <a href="/commercial-cctv-dubai">commercial CCTV</a>, and <a href="/cctv-repair-dubai">repair systems that have stopped recording</a>. Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free site survey</a>.</p>
     `,
   },
+  ...siraSectorPosts,
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {

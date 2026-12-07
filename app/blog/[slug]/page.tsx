@@ -35,6 +35,11 @@ const SEO_TITLES: Record<string, string> = {
   'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
   'sharjah-police-cctv-guidelines':                  'Sharjah Police CCTV Guidelines (2026)',
   'cctv-without-internet-or-power-dubai':            'Does CCTV Work Without Internet or Power?',
+  'sira-cctv-requirements-pharmacies-dubai': 'SIRA CCTV Requirements for Pharmacies in Dubai',
+  'sira-cctv-requirements-clinics-dubai': 'SIRA CCTV Requirements for Clinics in Dubai',
+  'sira-cctv-requirements-gyms-dubai': 'SIRA CCTV Requirements for Gyms in Dubai',
+  'sira-cctv-requirements-residential-buildings-dubai': 'SIRA CCTV Rules for Residential Buildings',
+  'sira-requirements-holiday-homes-dubai': 'SIRA Rules for Holiday Homes: Locks & Cameras',
 }
 
 const OG_IMAGE_BY_CATEGORY: Record<string, string> = {
@@ -201,7 +206,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="grid lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
 
             {/* Article */}
-            <article className="lg:col-span-2 bg-white rounded-2xl p-8 border border-gray-200 shadow-sm prose-custom"
+            <article className="min-w-0 lg:col-span-2 bg-white rounded-2xl p-8 border border-gray-200 shadow-sm prose-custom"
               style={{ lineHeight: '1.8' }}>
               <div
                 style={{ color: '#374151' }}
