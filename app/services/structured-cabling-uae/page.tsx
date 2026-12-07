@@ -49,7 +49,8 @@ const features = [
 
 const faqs = [
   { q: 'What structured cabling standards do you follow in Dubai?', a: 'We follow TIA/EIA 568 and ISO/IEC 11801 structured cabling standards. All installations are certified with Fluke DSX test reports and comply with Etisalat and du requirements for commercial properties in the UAE.' },
-  { q: 'What is the difference between Cat6 and Cat6A cabling?', a: 'Cat6 supports 1 Gigabit speeds up to 100 metres. Cat6A supports 10 Gigabit speeds up to 100 metres and is better shielded against interference, making it the recommended choice for new builds and data-intensive environments in Dubai.' },
+  { q: 'What is the difference between Cat6 and Cat6A cabling?', a: 'Cat6 carries 1 Gbps over 100 metres, and 10 Gbps only on short runs of up to about 55 metres. Cat6A carries 10 Gbps over the full 100 metres, so it is the better choice for new office fit-outs.' },
+  { q: 'How much does structured cabling cost per point in Dubai?', a: 'As a guide, AED 120–200 per Cat6 point and AED 180–300 per Cat6A point, including cable, faceplate, patch panel, labour and testing. The final price depends on the number of points and the cable route.' },
   { q: 'Do you install fiber optic cabling in Dubai?', a: 'Yes. We install both single-mode and multi-mode fiber optic cabling for building backbones, inter-floor connections, campus networks, and data centres across Dubai and the UAE.' },
   { q: 'How long does structured cabling installation take?', a: 'A 50-point office cabling installation typically takes 1–2 days. Larger projects (200+ points) are planned in phases to minimise disruption, with full testing and certification on completion.' },
   { q: 'Do you provide a warranty on structured cabling installations?', a: 'Yes. We offer up to 15-year system warranties on structured cabling installations, backed by manufacturer extended warranties from leading brands including Nexans, Belden, and Panduit.' },
@@ -135,9 +136,9 @@ export default function StructuredCablingPage() {
           <div className="grid lg:grid-cols-2 gap-14 items-center">
             <div>
               <div className="section-tag">STRUCTURED CABLING</div>
-              <h2 className="section-title mb-6">Future-Proof Network Infrastructure</h2>
+              <h2 className="section-title mb-6">Office and Building Network Cabling, Tested and Labelled</h2>
               <p className="text-gray-500 mb-8 leading-relaxed">
-                A well-designed structured cabling system is the backbone of your entire technology infrastructure. Mideatek designs and installs networks that support Gigabit and 10 Gigabit speeds, ensuring your business is ready for today's demands and tomorrow's growth.
+                A well-designed structured cabling system is the backbone of your entire technology infrastructure. Mideatek designs and installs networks that support 1 and 10 Gigabit speeds. Not sure which cable you need? Compare them in our <Link href="/blog/structured-cabling-cat6-fiber-optic-dubai-guide" className="text-blue-700 font-semibold underline">Cat6, Cat6A and fiber guide</Link>.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
                 {features.map((f) => (

@@ -144,7 +144,7 @@ export default function AboutPage() {
                   What started as a specialist CCTV and cabling company has grown into a full-service ELV systems integrator covering every layer of a building's technology infrastructure — from the underground fiber optic backbone to the smart home interface on your tablet.
                 </p>
                 <p>
-                  Today, Mideatek is trusted by real estate developers, hotel chains, government entities, and private villa owners across Dubai, Abu Dhabi, and Sharjah to deliver technology solutions that perform flawlessly for years to come.
+                  Today, Mideatek is trusted by real estate developers, hotel chains, government entities, and private villa owners across the UAE to deliver technology solutions that perform flawlessly for years to come.
                 </p>
               </div>
             </div>

@@ -143,7 +143,7 @@ const faqs = [
   { q: 'What is the difference between DVR and NVR in Dubai?', a: 'A DVR (Digital Video Recorder) works with older analog CCTV cameras, while an NVR (Network Video Recorder) connects to modern IP cameras over your network. We recommend NVR-based IP systems for all new installations in Dubai as they offer higher resolution, better scalability, and easier remote access.' },
   { q: 'How long is CCTV footage stored in Dubai?', a: 'SIRA requires regulated premises in Dubai to keep footage for at least 31 days. Some activities need longer: 75 days for ATM cameras and 90 days for self-storage facilities. We size your NVR storage accordingly — typically 2TB to 8TB depending on camera count and resolution.' },
   { q: 'Do you install CCTV in apartments and residential buildings?', a: 'Yes. We install CCTV for individual apartments, villas, townhouses, and entire residential buildings. For buildings with multiple units, we design systems with dedicated security rooms, digital recording, and management access for building security staff.' },
-  { q: 'What areas in Dubai do you cover for CCTV installation?', a: 'We cover all areas of Dubai including Downtown Dubai, Dubai Marina, Business Bay, DIFC, JBR, Palm Jumeirah, Jumeirah, Al Quoz, Deira, Bur Dubai, Al Barsha, Mirdif, and all other communities. We also serve Abu Dhabi, Sharjah, and across the UAE.' },
+  { q: 'What areas in Dubai do you cover for CCTV installation?', a: 'We cover all areas of Dubai including Downtown Dubai, Dubai Marina, Business Bay, DIFC, JBR, Palm Jumeirah, Jumeirah, Al Quoz, Deira, Bur Dubai, Al Barsha, Mirdif, and all other communities. We also work across the UAE.' },
   { q: 'Is CCTV installation mandatory in Dubai?', a: 'It depends on the property. SIRA sets CCTV requirements for certain sectors and buildings, including banks, jewellery shops, hotels, malls, healthcare, restaurants, schools and residential towers. Cameras in your own private home are generally your choice. In every case, the company that installs the system must be licensed by SIRA. Check your licensed activity with SIRA, or ask us during the free site survey.' },
 ]
 
@@ -509,7 +509,7 @@ export default function CCTVPage() {
           <div className="text-center mb-10">
             <div className="section-tag">COVERAGE</div>
             <h2 className="section-title mb-4">CCTV Installation Across All Dubai Areas</h2>
-            <p className="section-subtitle max-w-2xl mx-auto">Our SIRA-approved engineers provide CCTV installation across every community in Dubai, Abu Dhabi, and Sharjah. Same-day site surveys available.</p>
+            <p className="section-subtitle max-w-2xl mx-auto">Our SIRA-approved engineers provide CCTV installation across every community in Dubai. Same-day site surveys available.</p>
           </div>
           <div className="flex flex-wrap gap-3 justify-center mb-6">
             {areas.map((area) =>

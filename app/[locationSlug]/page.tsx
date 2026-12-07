@@ -35,7 +35,8 @@ export async function generateMetadata({ params }: { params: { locationSlug: str
   const base = `CCTV Installation ${loc.name}`
   const inDubai = /dubai/i.test(loc.name)
   const title =
-    base.length + 16 + 13 <= 62 ? `${base} – SIRA Approved`
+    loc.seoTitle ? loc.seoTitle
+    : base.length + 16 + 13 <= 62 ? `${base} – SIRA Approved`
     : !inDubai && base.length + 7 + 13 <= 62 ? `${base}, Dubai`
     : base
   // Use as many of the area's property types as fit, so each description is unique.
@@ -59,6 +60,9 @@ export async function generateMetadata({ params }: { params: { locationSlug: str
     },
   }
 }
+
+const SIRA_MANUAL_URL =
+  'https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html'
 
 const trustBadges = [
   { icon: Shield,  title: 'SIRA Approved',            desc: 'Licensed by SIRA to install security systems in Dubai.' },
@@ -241,7 +245,7 @@ export default function LocationPage({ params }: { params: { locationSlug: strin
                 <Shield size={13} /> SIRA Approved · {loc.name}
               </div>
               <h1 className="text-4xl md:text-5xl font-black font-heading leading-tight mb-5" style={{ color: '#0F172A' }}>
-                CCTV Installation {loc.name} — SIRA Approved
+                {loc.seoTitle ?? `CCTV Installation ${loc.name} — SIRA Approved`}
               </h1>
               <p className="text-gray-500 text-lg mb-8 leading-relaxed">
                 {loc.shortDesc}. Same-day site survey, fixed-price quotes, and full SIRA compliance handled for you.
@@ -275,6 +279,22 @@ export default function LocationPage({ params }: { params: { locationSlug: strin
           </p>
         </div>
       </section>
+
+      {loc.rules && (
+        <section className="section-pad bg-white" style={{ paddingTop: 0 }}>
+          <div className="container-custom max-w-4xl blog-content">
+            <h2>{loc.rules.heading}</h2>
+            <p>{loc.rules.intro}</p>
+            <table>
+              <thead><tr>{loc.rules.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
+              <tbody>
+                {loc.rules.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}
+              </tbody>
+            </table>
+            <p>{loc.rules.note} Source: <a href={SIRA_MANUAL_URL} target="_blank" rel="noopener">SIRA Preventive Systems Manual</a>.</p>
+          </div>
+        </section>
+      )}
 
       {/* Trust */}
       <section className="section-pad" style={{ background: '#F8FAFC' }}>

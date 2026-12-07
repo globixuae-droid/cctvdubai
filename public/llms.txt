@@ -41,7 +41,7 @@
 ### CCTV Installation Dubai
 Mideatek installs HD, 4K, and IP CCTV camera systems across Dubai. All installations are SIRA-compliant. Camera types include dome, bullet, PTZ, ANPR, fisheye/360-degree, and thermal cameras. Brands: Hikvision, Dahua, Bosch, Axis, Uniview. Full SIRA approval process handled on behalf of the client. Systems include NVR/DVR recording, remote mobile access, AI motion detection, and 24/7 technical support.
 - Page: https://www.cctvdubai.me/services/cctv-installation-dubai
-- SIRA approval: included in service
+- SIRA approval: we prepare the drawings and application where approval is needed
 
 ### Gate Barrier Systems Dubai
 Boom barrier installation for residential compounds, commercial parking, and industrial facilities. ANPR camera integration for number plate recognition. Long-range RFID access (up to 10m). Brands: BFT, FAAC, CAME, Roger Technology.
@@ -135,18 +135,42 @@ Mideatek installs BFT, FAAC, CAME, and Roger Technology boom barriers in Dubai f
 **What structured cabling standards are used in Dubai?**
 Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Etisalat and du require TRA-licensed contractors for commercial cabling installations. Mideatek is TRA-licensed and Etisalat and du certified, with Fluke DSX-verified installations.
 
-## Blog Articles (AI-readable summaries)
+## Guides
 
-- **CCTV Installation Cost Dubai 2025** — Complete price breakdown by property type, camera resolution, NVR storage, cabling, and SIRA fees. https://www.cctvdubai.me/blog/cctv-installation-cost-dubai-2025
-- **SIRA Approval for CCTV Dubai: Complete Guide** — SIRA requirements, technical standards, approval process steps, timeline, and non-compliance consequences. https://www.cctvdubai.me/blog/sira-approval-cctv-dubai-guide-2025
-- **Best CCTV Cameras for Dubai Villas and Homes 2025** — Camera type recommendations by property area, brand comparison, installation tips. https://www.cctvdubai.me/blog/best-cctv-cameras-dubai-villas-homes-2025
-- **Structured Cabling Dubai: Cat6 vs Cat6A vs Fiber Optic** — Technical comparison, use cases, and cost guidance for Dubai installations. https://www.cctvdubai.me/blog/structured-cabling-cat6-fiber-optic-dubai-guide
-- **Gate Barrier Systems Dubai 2025: BFT vs FAAC vs CAME** — Brand comparison, pricing, and installation guide. https://www.cctvdubai.me/blog/gate-barrier-systems-dubai-guide-2025
-- **CCTV Camera Types Dubai 2025: Dome, Bullet, PTZ, ANPR** — Comprehensive guide to camera types, use cases, and selection criteria. https://www.cctvdubai.me/blog/cctv-camera-types-dubai-guide-2025
-- **How to Choose the Right CCTV Company in Dubai 2025** — 7-point evaluation framework including SIRA verification, site survey quality, portfolio, brands, pricing, after-sales support, and reviews. https://www.cctvdubai.me/blog/how-to-choose-cctv-company-dubai-2025
-- **CCTV Maintenance Dubai 2025: AMC Contracts and Costs** — Annual maintenance contract structure, what is included, pricing, and why maintenance matters. https://www.cctvdubai.me/blog/cctv-maintenance-dubai-amc-contract-guide-2025
-- **CCTV Camera vs IP Camera: Analog or IP for Dubai?** — Technical comparison, cost difference, and which system is right for different property types. https://www.cctvdubai.me/blog/ip-camera-vs-analog-cctv-dubai-guide-2025
-- **Does CCTV Work Without Internet or During a Power Cut?** — What each camera type does without internet or power, and SIRA's UPS rule. https://www.cctvdubai.me/blog/cctv-without-internet-or-power-dubai
+### Rules by type of property (based on SIRA's 2025 manual)
+
+- [SIRA approval for CCTV in Dubai](https://www.cctvdubai.me/blog/sira-approval-cctv-dubai-guide-2025): Who needs it, how it works, renewal and fines.
+- [SIRA CCTV requirements for schools](https://www.cctvdubai.me/blog/sira-cctv-requirements-schools-dubai): Camera areas and recording rules for Dubai schools.
+- [SIRA CCTV requirements for pharmacies](https://www.cctvdubai.me/blog/sira-cctv-requirements-pharmacies-dubai): Camera areas and system requirements.
+- [SIRA CCTV requirements for clinics](https://www.cctvdubai.me/blog/sira-cctv-requirements-clinics-dubai): Camera areas and system requirements.
+- [SIRA CCTV requirements for gyms](https://www.cctvdubai.me/blog/sira-cctv-requirements-gyms-dubai): Camera areas and system requirements.
+- [SIRA CCTV rules for residential buildings](https://www.cctvdubai.me/blog/sira-cctv-requirements-residential-buildings-dubai): Cameras, number-plate recognition, guards and access control.
+- [SIRA rules for holiday homes](https://www.cctvdubai.me/blog/sira-requirements-holiday-homes-dubai): Approved locks, safes and cameras.
+- [Restaurant CCTV in Dubai](https://www.cctvdubai.me/blog/restaurant-cctv-installation-dubai-guide-2026): Areas SIRA lists, number of cameras and cost.
+- [Warehouse CCTV in Dubai](https://www.cctvdubai.me/blog/warehouse-cctv-installation-dubai-guide-2026): Areas SIRA lists, number of cameras and cost.
+- [Office CCTV in Dubai](https://www.cctvdubai.me/blog/office-cctv-installation-dubai-guide-2026): When SIRA rules apply, a sample camera plan and cost.
+- [Sharjah Police CCTV guidelines](https://www.cctvdubai.me/blog/sharjah-police-cctv-guidelines): Approval and requirements in Sharjah.
+
+### Costs and buying guides
+
+- [CCTV installation cost in Dubai](https://www.cctvdubai.me/blog/cctv-installation-cost-dubai-2025): Price ranges by property, camera, recorder and cabling.
+- [Villa CCTV in Dubai](https://www.cctvdubai.me/blog/villa-cctv-installation-dubai-guide-2026): Number of cameras by villa size, placement, cost and privacy.
+- [Cat6 vs Cat6A vs fiber](https://www.cctvdubai.me/blog/structured-cabling-cat6-fiber-optic-dubai-guide): Speed, distance, cost per point and which to choose.
+- [Access control system cost in Dubai](https://www.cctvdubai.me/blog/access-control-system-cost-dubai-2026): Price ranges per door and by system.
+- [Gate barrier cost in Dubai](https://www.cctvdubai.me/blog/gate-barrier-system-dubai-cost-guide-2026): Price ranges and installation.
+- [BFT vs FAAC vs CAME gate barriers](https://www.cctvdubai.me/blog/gate-barrier-systems-dubai-guide-2025): Brand comparison.
+- [CCTV maintenance and AMC contracts](https://www.cctvdubai.me/blog/cctv-maintenance-dubai-amc-contract-guide-2025): Contract types, cost and what a visit includes.
+- [How to choose a CCTV company in Dubai](https://www.cctvdubai.me/blog/how-to-choose-cctv-company-dubai-2025): Seven checks before you hire.
+- [CCTV camera types](https://www.cctvdubai.me/blog/cctv-camera-types-dubai-guide-2025): Dome, bullet, PTZ, ANPR, fisheye and thermal.
+- [Best CCTV cameras for villas and homes](https://www.cctvdubai.me/blog/best-cctv-cameras-dubai-villas-homes-2025): What to look for and suitable models.
+- [CCTV camera vs IP camera](https://www.cctvdubai.me/blog/ip-camera-vs-analog-cctv-dubai-guide-2025): Analogue or IP.
+- [Does CCTV work without internet or power?](https://www.cctvdubai.me/blog/cctv-without-internet-or-power-dubai): What each camera type does, and SIRA's UPS rule.
+
+### Area guides
+
+- [Dubai Marina](https://www.cctvdubai.me/blog/cctv-installation-dubai-marina-2026): Apartments and towers.
+- [JVC](https://www.cctvdubai.me/blog/cctv-installation-jumeirah-village-circle-2026): Villas, apartments and shops.
+- [Business Bay](https://www.cctvdubai.me/blog/cctv-installation-business-bay-dubai-2026): Offices and towers.
 
 ## Social Media & External Profiles
 

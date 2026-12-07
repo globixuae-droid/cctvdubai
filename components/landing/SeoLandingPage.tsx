@@ -108,7 +108,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
         <div className="container-custom">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <div className="section-tag">WHAT YOU GET</div>
-            <h2 className="section-title">Built for exactly this job</h2>
+            <h2 className="section-title">What you get with your {page.h1.replace(/ in (Dubai|Sharjah).*$/, '')}</h2>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -232,7 +232,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
         <div className="container-custom">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <div className="section-tag">QUESTIONS</div>
-            <h2 className="section-title">Frequently asked</h2>
+            <h2 className="section-title">{page.h1}: common questions</h2>
           </div>
 
           <div className="max-w-3xl mx-auto space-y-3">

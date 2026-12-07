@@ -94,7 +94,6 @@ const localBusinessSchema = {
   paymentAccepted: 'Cash, Credit Card, Bank Transfer',
   areaServed: [
     { '@type': 'City', name: 'Dubai', sameAs: 'https://www.wikidata.org/wiki/Q612' },
-    { '@type': 'City', name: 'Abu Dhabi' },
     { '@type': 'City', name: 'Sharjah' },
     { '@type': 'AdministrativeArea', name: 'United Arab Emirates' },
   ],

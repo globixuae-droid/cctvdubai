@@ -2,6 +2,10 @@ export type LocationData = {
   slug: string
   name: string
   aliases?: string[]
+  /** <title> override, without the site name. */
+  seoTitle?: string
+  /** Official SIRA camera areas that matter in this area. Source: Preventive Systems Manual, 2025. */
+  rules?: { heading: string; intro: string; columns: string[]; rows: string[][]; note: string }
   shortDesc: string
   intro: string
   propertyMix: string
@@ -1426,6 +1430,7 @@ export const LOCATIONS: LocationData[] = [
     slug: 'dip',
     name: 'DIP',
     aliases: ['Dubai Investment Park', 'Dubai Investments Park'],
+    seoTitle: 'CCTV Installation Dubai Investment Park (DIP)',
     shortDesc: 'CCTV installation for Dubai Investment Park warehouses, light industrial, offices, and labour accommodations',
     intro:
       'Dubai Investment Park (DIP) is one of the largest mixed industrial/commercial/residential zones in Dubai, with warehouses, light-industrial units, office buildings, and labour accommodation blocks. CCTV demand is heavily industrial — perimeter coverage, gate ANPR, warehouse interior cameras, loading-bay coverage, and high-channel-count NVRs. We have completed many DIP warehouse and labour-accommodation CCTV projects.',
@@ -1448,6 +1453,21 @@ export const LOCATIONS: LocationData[] = [
       'ANPR DIP',
       'SIRA approved DIP',
     ],
+    rules: {
+      heading: 'SIRA camera areas for labour accommodation and warehouses',
+      intro: "SIRA's Preventive Systems Manual (2025) has separate chapters for labour accommodation and warehouses. These are the main areas each one lists:",
+      columns: ['Labour accommodation', 'General warehouse'],
+      rows: [
+        ['Entrances (identification view)', 'Entrances (identification view)'],
+        ['Reception areas (recognition view)', 'Reception desks (recognition view)'],
+        ['Vehicle entrances (number-plate view)', 'Vehicle entrances and exits (number-plate view)'],
+        ['Dining rooms, sitting rooms and shared areas', 'Loading and unloading areas'],
+        ['Corridors, stairs, lift lobbies and inside lifts', 'Corridors'],
+        ['Emergency exit doors between floors', 'Inside the warehouse'],
+        ['Parking lanes, outdoor areas and around the building', 'Outside the warehouse'],
+      ],
+      note: 'Both chapters also ask for a system health monitoring service approved by SIRA. Labour accommodation also needs 24-hour security guards. Confirm with SIRA that the chapter covers your licensed activity.',
+    },
     uniqueFaqs: [
       {
         q: 'What does a 20,000 sqft DIP warehouse CCTV system cost?',
@@ -1455,7 +1475,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Do you install CCTV at labour accommodations in DIP?',
-        a: 'Yes — common areas, corridors, dining halls, and external coverage. Privacy regulations prohibit cameras inside sleeping rooms or shower areas. We design to meet labour-safety requirements.',
+        a: 'Yes. We cover entrances, reception, corridors, stairs, lifts, dining and shared areas, parking and the outside of the building, which are the areas SIRA lists. We do not put cameras in bedrooms, toilets or showers.',
       },
     ],
     blogPostSlug: 'warehouse-cctv-installation-dubai-guide-2026',

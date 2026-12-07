@@ -210,21 +210,22 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'best-cctv-cameras-dubai-villas-homes-2025',
-    title: 'Best CCTV Cameras for Dubai Villas & Homes 2025',
+    title: 'Best CCTV Cameras for Dubai Villas and Homes',
     excerpt: 'Which CCTV cameras are best for Dubai homes and villas? Expert recommendations from Mideatek — covering Hikvision, Dahua, indoor/outdoor, 4K, and budget options. SIRA-compliant picks only.',
     category: 'CCTV',
     date: '2025-05-08',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['best CCTV camera Dubai home', 'CCTV for villa Dubai', 'Hikvision Dubai', 'Dahua CCTV Dubai', 'home CCTV Dubai 2025'],
     content: `
 <h2>Choosing the Best CCTV Camera for Your Dubai Home</h2>
-<p>With hundreds of CCTV camera models available in Dubai, choosing the right one for your villa or apartment can be overwhelming. As a <strong>SIRA-approved CCTV installer with 10+ years experience in Dubai</strong>, Mideatek has installed thousands of cameras across every type of residential property. Here are our top recommendations for 2025.</p>
+<p>With hundreds of CCTV camera models available in Dubai, choosing the right one for your villa or apartment can be overwhelming. As a <strong>SIRA-approved CCTV installer with 10+ years experience in Dubai</strong>, Mideatek has installed thousands of cameras across every type of residential property. Here are our recommendations.</p>
 
 <h2>Key Factors for Home CCTV in Dubai</h2>
 <p>Dubai's climate and property types present specific challenges for CCTV systems:</p>
 <ul>
   <li><strong>Extreme heat</strong> — Outdoor cameras must be rated for 50°C+ operating temperatures</li>
-  <li><strong>Dust and sand</strong> — IP67 or IP67 dust and water resistance rating is essential outdoors</li>
+  <li><strong>Dust and sand</strong> — An IP66 or IP67 dust and water resistance rating is essential outdoors</li>
   <li><strong>Strong sunlight</strong> — Wide dynamic range (WDR) is critical to avoid washed-out images in bright UAE sunlight</li>
   <li><strong>SIRA compliance</strong> — Cameras must meet minimum 1080p resolution requirements</li>
   <li><strong>Night vision</strong> — Good infrared (IR) range for driveways, gardens, and perimeter walls</li>
@@ -253,10 +254,10 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>3. Hikvision DS-2CD2T47G2-L — Best for Driveways (AED 500–700)</h3>
-<p>The ColorVu series is specifically designed for low-light colour imaging — ideal for capturing licence plates and faces at villa entrances:</p>
+<p>The ColorVu series is specifically designed for low-light colour imaging — ideal for faces and vehicles at villa entrances. To read number plates reliably, use an ANPR camera:</p>
 <ul>
-  <li>4MP full-colour 24/7 (even in complete darkness)</li>
-  <li>120m illumination range</li>
+  <li>4MP full-colour 24/7 (uses its own light in darkness)</li>
+  <li>Built-in white light for colour images at night; check the datasheet for the range of your lens</li>
   <li>Perfect for villa driveways, gate areas, and perimeter walls</li>
 </ul>
 
@@ -308,35 +309,46 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'structured-cabling-cat6-fiber-optic-dubai-guide',
-    title: 'Structured Cabling in Dubai: Cat6 vs Cat6A vs Fiber Optic — Complete Guide',
-    excerpt: 'Cat6, Cat6A or fiber optic cabling for your Dubai office? This complete guide covers speeds, distances, costs, TIA/EIA standards, and which cable type is right for your project.',
+    title: 'Structured Cabling in Dubai: Cat6 vs Cat6A vs Fiber, With Cost per Point',
+    excerpt: 'Cat6, Cat6A or fiber for your Dubai office? Compare speed, distance and cost per point in AED, and see which cable suits each type of project.',
     category: 'Structured Cabling',
     date: '2025-05-10',
+    updated: '2026-12-07',
     readTime: '7 min read',
     keywords: ['structured cabling Dubai', 'Cat6 vs fiber optic UAE', 'Cat6A cabling Dubai', 'fiber optic cabling Dubai', 'TRA cabling contractor Dubai'],
     content: `
 <h2>Which Structured Cabling is Right for Your Dubai Project?</h2>
-<p>Structured cabling is the backbone of every building's IT and communications infrastructure. Choosing the wrong cable type leads to performance bottlenecks, expensive re-cabling within a few years, and compliance issues with TRA and Etisalat/du standards in the UAE.</p>
-<p>This guide explains the differences between Cat6, Cat6A, and fiber optic cabling and which is right for different types of Dubai projects.</p>
+<table>
+  <thead><tr><th>Your project</th><th>What we usually recommend</th></tr></thead>
+  <tbody>
+    <tr><td>Villa, apartment or small shop</td><td>Cat6</td></tr>
+    <tr><td>Small office, up to 20 desks</td><td>Cat6, or Cat6A if you plan to stay more than 5 years</td></tr>
+    <tr><td>New office fit-out with more than 20 desks</td><td>Cat6A to the desks, fiber between floors</td></tr>
+    <tr><td>WiFi 6 or WiFi 7 access points</td><td>Cat6A</td></tr>
+    <tr><td>Warehouse or any run over 100 metres</td><td>Fiber to a local cabinet, then Cat6 or Cat6A</td></tr>
+    <tr><td>Links between buildings</td><td>Single-mode fiber</td></tr>
+  </tbody>
+</table>
+<p>The cable stays in the ceiling for many years, while switches and access points change every few years. Opening a finished ceiling to change cables costs far more than choosing the better cable at the start.</p>
 
 <h2>Structured Cabling Standards in the UAE</h2>
-<p>All structured cabling in Dubai and the UAE must comply with:</p>
+<p>These are the standards and approvals you will see in UAE cabling projects:</p>
 <ul>
-  <li><strong>TIA/EIA 568</strong> — The primary North American standard used in most UAE commercial buildings</li>
-  <li><strong>ISO/IEC 11801</strong> — International standard, often referenced for government and multinational projects</li>
-  <li><strong>TRA (Telecommunications Regulatory Authority)</strong> — All commercial cabling contractors in Dubai must hold a TRA licence</li>
-  <li><strong>Etisalat (e&) and du</strong> — Certified contractors required for telecom infrastructure projects</li>
+  <li><strong>ANSI/TIA-568</strong> (often written TIA/EIA 568): the North American standard, common in UAE commercial buildings</li>
+  <li><strong>ISO/IEC 11801</strong>: the international standard, often used by multinational companies</li>
+  <li><strong>TDRA</strong> (the UAE telecom regulator, formerly TRA): your consultant or landlord may ask for the contractor's approval</li>
+  <li><strong>Etisalat (e&amp;) and du</strong>: ask the operator which approvals it needs if the work connects to its network</li>
 </ul>
-<p>Mideatek holds <strong>TRA licence</strong> and is <strong>Etisalat and du certified</strong> — required for all commercial structured cabling projects in Dubai.</p>
+<p>Mideatek is <strong>TRA licensed</strong> and <strong>Etisalat and du certified</strong>.</p>
 
 <h2>Cat6 vs Cat6A vs Fiber Optic — Side by Side Comparison</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
   <thead><tr style="background:#1B3F7C;color:white"><th style="padding:10px;text-align:left">Specification</th><th style="padding:10px;text-align:center">Cat6</th><th style="padding:10px;text-align:center">Cat6A</th><th style="padding:10px;text-align:center">Fiber Optic</th></tr></thead>
   <tbody>
-    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Max Speed</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">1 Gbps</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">10 Gbps</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100 Gbps+</td></tr>
-    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Max Distance</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">2km+</td></tr>
+    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Max Speed</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">1 Gbps to 100 m; 10 Gbps to about 55 m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">10 Gbps to 100 m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100 Gbps+</td></tr>
+    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Max Distance</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">100m</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Hundreds of metres (multi-mode) to 10 km or more (single-mode)</td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Frequency</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">250 MHz</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">500 MHz</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">—</td></tr>
-    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">EMI Interference</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Susceptible</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Better (shielded)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Immune</td></tr>
+    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">EMI Interference</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Susceptible</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Better, especially shielded versions</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Immune</td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">PoE Support</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Yes</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Yes (better)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">No (needs media converter)</td></tr>
     <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Cost per Point (AED)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">120 – 200</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">180 – 300</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">250 – 500</td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Best For</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Small offices, homes</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Commercial offices, hotels</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Backbone, long runs, data centres</td></tr>
@@ -351,7 +363,7 @@ export const blogPosts: BlogPost[] = [
   <li>Retail shops and restaurants</li>
   <li>Projects where budget is the primary constraint</li>
 </ul>
-<p>Cat6 delivers 1 Gbps at 100 metres — more than sufficient for standard internet connections, VoIP, and office applications. All Mideatek Cat6 installations are Fluke DSX verified and include a 15-year system warranty.</p>
+<p>Cat6 delivers 1 Gbps at 100 metres, which is enough for normal internet use, VoIP phones and office applications. All Mideatek Cat6 installations are Fluke DSX verified and include a 15-year system warranty.</p>
 
 <h2>When to Use Cat6A Cabling in Dubai</h2>
 <p>Cat6A is the <strong>recommended standard for most commercial projects in Dubai</strong> and is increasingly specified by Etisalat and major developers:</p>
@@ -363,7 +375,7 @@ export const blogPosts: BlogPost[] = [
   <li>Areas with high electromagnetic interference (near generators, plant rooms)</li>
   <li>PoE++ devices (high-power IP cameras, wireless access points)</li>
 </ul>
-<p>The shielded (F/UTP or S/FTP) construction of Cat6A is particularly important in Dubai buildings where plant rooms, generators, and mechanical equipment can interfere with unshielded cabling.</p>
+<p>Cat6A comes in unshielded (U/UTP) and shielded (F/UTP or S/FTP) versions. Choose a shielded version near plant rooms, generators and other heavy equipment, and make sure the shield is earthed correctly.</p>
 
 <h2>When to Use Fiber Optic Cabling in Dubai</h2>
 <p>Fiber optic is essential for <strong>high-bandwidth backbone connections and long cable runs</strong>:</p>
@@ -393,16 +405,25 @@ export const blogPosts: BlogPost[] = [
   </tbody>
 </table>
 
+<h3>What makes a cabling quotation higher or lower?</h3>
+<ul>
+  <li><strong>Number of points:</strong> the price per point normally falls on larger jobs</li>
+  <li><strong>Cable route:</strong> an open false ceiling is quick; finished walls and high ceilings are slow</li>
+  <li><strong>Working hours:</strong> many towers allow noisy work only in the evening or at weekends</li>
+  <li><strong>Cabinet and equipment:</strong> check if the rack, patch cords and network switches are included</li>
+</ul>
+
 <p>All Mideatek <a href="/services/structured-cabling-uae">structured cabling in Dubai</a> includes <strong>Fluke DSX certification testing</strong>, TRA-compliant documentation, and a <strong>15-year system warranty</strong>. We serve offices, hotels, data centres, and residential developments across Dubai and the UAE.</p>
 <p><a href="/contact">Request a free site survey</a> or call <a href="tel:+971545566456">+971 54 556 6456</a> for a detailed cabling quotation.</p>
     `,
   },
   {
     slug: 'gate-barrier-systems-dubai-guide-2025',
-    title: 'Gate Barrier Systems in Dubai 2025 — BFT vs FAAC vs CAME Complete Guide',
+    title: 'Gate Barriers in Dubai: BFT vs FAAC vs CAME Compared',
     excerpt: 'Everything about gate barrier and boom barrier systems in Dubai. BFT vs FAAC vs CAME comparison, ANPR integration, long-range card readers, costs, and installation guide for Dubai properties.',
     category: 'Gate Barriers',
     date: '2025-05-12',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['gate barrier Dubai', 'boom barrier Dubai', 'BFT gate barrier UAE', 'FAAC barrier Dubai', 'CAME barrier Dubai', 'parking barrier Dubai'],
     content: `
@@ -488,12 +509,12 @@ export const blogPosts: BlogPost[] = [
 </ul>
 <p>Mideatek offers annual maintenance contracts for all gate barrier systems we install. A maintained barrier lasts 10–15 years in Dubai conditions; a neglected one may fail within 3–5 years.</p>
 
-<p>Contact Mideatek for a free site survey and quotation for your <a href="/services/parking-gate-barrier">gate barrier system in Dubai</a>. We install and service BFT, FAAC, CAME, and Roger Technology barriers across Dubai, Abu Dhabi, and Sharjah. Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free survey online</a>.</p>
+<p>Contact Mideatek for a free site survey and quotation for your <a href="/services/parking-gate-barrier">gate barrier system in Dubai</a>. We install and service BFT, FAAC, CAME, and Roger Technology barriers across the UAE. Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free survey online</a>.</p>
     `,
   },
   {
     slug: 'cctv-camera-types-dubai-guide-2025',
-    title: 'CCTV Camera Types in Dubai 2025 — Dome, Bullet, PTZ, ANPR & More',
+    title: 'CCTV Camera Types Explained: Dome, Bullet, PTZ, ANPR and More',
     excerpt: 'Not all CCTV cameras are the same. This guide explains every camera type available in Dubai — dome, bullet, PTZ, ANPR, fisheye, and thermal — and which one is right for your property.',
     category: 'CCTV',
     date: '2025-05-15',
@@ -614,7 +635,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'how-to-choose-cctv-company-dubai-2025',
-    title: 'How to Choose the Right CCTV Company in Dubai 2025 — Expert Guide',
+    title: 'How to Choose a CCTV Company in Dubai: 7 Checks',
     excerpt: 'With hundreds of CCTV companies in Dubai, how do you find one you can trust? This guide explains the 7 questions to ask before hiring any CCTV installer in Dubai — and the red flags to avoid.',
     category: 'CCTV',
     date: '2025-05-18',
@@ -731,10 +752,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'cctv-maintenance-dubai-amc-contract-guide-2025',
-    title: 'CCTV Maintenance in Dubai 2025 — AMC Contracts, Costs & What to Expect',
+    title: 'CCTV Maintenance in Dubai: AMC Contracts, Costs and What Is Included',
     excerpt: 'What does a CCTV maintenance contract in Dubai include? This guide covers AMC contract types, costs, what maintenance tasks are performed, and how to avoid expensive CCTV failures.',
     category: 'CCTV',
     date: '2025-05-20',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['CCTV maintenance Dubai', 'CCTV AMC contract Dubai', 'CCTV service contract UAE', 'annual maintenance contract CCTV Dubai', 'CCTV repair Dubai'],
     content: `
@@ -815,9 +837,9 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>How Often Should CCTV Be Maintained in Dubai?</h2>
-<p>For residential properties: <strong>twice yearly</strong> (before summer in April, and after summer in October) is the minimum. For commercial properties with SIRA compliance requirements: <strong>quarterly</strong>. For 24/7 critical security environments (hotels, hospitals, data centres): <strong>monthly</strong>.</p>
+<p>For residential properties: <strong>twice yearly</strong> (before summer in April, and after summer in October) is the minimum. For establishments covered by SIRA: at least four visits a year, under a yearly contract with a SIRA-registered company. For 24/7 critical security environments (hotels, hospitals, data centres): <strong>monthly</strong>.</p>
 
-<p>Mideatek offers flexible CCTV maintenance contracts across Dubai, Abu Dhabi, and Sharjah. Our AMC contracts include priority response within 4 hours for emergencies, genuine replacement parts, and a detailed service report after every visit. Call <a href="tel:+971545566456">+971 54 556 6456</a> to get an AMC quotation for your system.</p>
+<p>Mideatek offers flexible CCTV maintenance contracts across the UAE. Our AMC contracts include priority response within 4 hours for emergencies, genuine replacement parts, and a detailed service report after every visit. Call <a href="tel:+971545566456">+971 54 556 6456</a> to get an AMC quotation for your system.</p>
     `,
   },
   {
@@ -1141,10 +1163,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'villa-cctv-installation-dubai-guide-2026',
-    title: 'Villa CCTV Installation Dubai 2026 — Complete Guide for Dubai Villas',
-    excerpt: 'How many cameras does a Dubai villa need? Where should they go? How much does villa CCTV cost? This guide answers everything for villa owners in Dubai — from Emirates Hills to Arabian Ranches.',
+    title: 'Villa CCTV in Dubai: How Many Cameras, Where to Put Them and Cost',
+    excerpt: 'How many cameras a Dubai villa needs by size, where each one should go, what it costs, and the privacy points to check before you install.',
     category: 'CCTV',
     date: '2026-05-07',
+    updated: '2026-12-07',
     readTime: '7 min read',
     keywords: ['villa CCTV Dubai', 'CCTV installation villa Dubai', 'home CCTV Dubai villa', 'security cameras Dubai villa', 'villa surveillance system Dubai'],
     content: `
@@ -1172,7 +1195,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Must-Have Camera Positions</h3>
 <ul>
-  <li><strong>Main entrance gate</strong>: One bullet camera covering the gate, driveway, and street. This is the most critical camera — it captures every visitor entering and leaving.</li>
+  <li><strong>Main entrance gate</strong>: One bullet camera covering the gate and driveway. This is the most critical camera — it captures every visitor entering and leaving.</li>
   <li><strong>Front door</strong>: One dome or doorbell-style camera at the main entrance door, capturing faces at close range.</li>
   <li><strong>All external corners</strong>: Cameras at each external corner of the villa, angled to provide overlapping coverage with no blind spots along the walls.</li>
   <li><strong>Rear garden / pool area</strong>: 1–3 cameras covering the garden, pool, and any rear access gates. This is the most common point of entry for opportunistic theft.</li>
@@ -1183,7 +1206,14 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li><strong>Staff quarters / service entrance</strong>: A camera covering the staff entrance and domestic staff area is standard for larger villas with live-in staff.</li>
   <li><strong>Internal common areas</strong>: Ground floor hallway, staircase landing, and living room entrance for internal monitoring if required.</li>
-  <li><strong>Maids room / storage</strong>: Discreet dome cameras in valuable storage areas where jewellery, cash, or electronics are kept.</li>
+  <li><strong>Storage or safe room</strong>: A visible dome camera at the door of a room where valuables are kept.</li>
+</ul>
+
+<h3>Where Not to Put Cameras in a Villa</h3>
+<ul>
+  <li>Bedrooms, bathrooms and changing areas, including the rooms of live-in staff</li>
+  <li>Any position that looks into a neighbour's garden, windows or front door</li>
+  <li>Hidden positions. Keep indoor cameras visible and tell household staff about them</li>
 </ul>
 
 <h2>Best Camera Types for Dubai Villas</h2>
@@ -1193,6 +1223,19 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Pool and garden</strong>: 4MP bullet with 60m IR range — covers large outdoor distances</li>
   <li><strong>Internal / front door</strong>: 2MP fisheye dome — wide-angle coverage with no distortion at close range</li>
 </ul>
+
+<h2>How Much Storage Does Villa CCTV Need?</h2>
+<p>Plan for about 30 days, so footage is still there when you return from a long holiday. For continuous recording, a 4MP camera needs roughly 1 to 1.5 TB a month. Recording only on movement needs much less. We calculate the hard drive size for your cameras before we quote.</p>
+
+<h2>What to Check Before You Sign a Villa CCTV Quote</h2>
+<ol>
+  <li>The installer's SIRA licence is valid</li>
+  <li>Camera models are written in the quotation, not only "4MP camera"</li>
+  <li>The price says whether cables are hidden or run in visible trunking</li>
+  <li>The recorder has space for extra cameras later</li>
+  <li>You get the administrator password and the app stays in your name</li>
+  <li>The warranty terms are in writing</li>
+</ol>
 
 <h2>Villa CCTV in Dubai — Community-Specific Notes</h2>
 <ul>
@@ -1204,7 +1247,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>Remote Viewing for Villa CCTV</h2>
-<p>Every Mideatek villa CCTV system includes full remote viewing setup. You can watch live and recorded footage from anywhere in the world — whether you are in your Dubai office, travelling abroad, or on holiday. We set up the Hikvision or Dahua mobile app on your phone and tablet during commissioning, and provide training so you know exactly how to use it.</p>
+<p>For packages and a quotation, see our <a href="/home-cctv-dubai">home CCTV installation</a> page. Every Mideatek villa CCTV system includes full remote viewing setup. You can watch live and recorded footage from anywhere in the world — whether you are in your Dubai office, travelling abroad, or on holiday. We set up the Hikvision or Dahua mobile app on your phone and tablet during commissioning, and provide training so you know exactly how to use it.</p>
 
 <p>Call <a href="tel:+971545566456">+971 54 556 6456</a> to book a free site survey at your Dubai villa. We cover Emirates Hills, Palm Jumeirah, Arabian Ranches, Jumeirah, JVC, Al Barsha, Mirdif, and all other Dubai villa communities.</p>
     `,
@@ -1398,8 +1441,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'office-cctv-installation-dubai-guide-2026',
-    title: 'Office CCTV Installation Dubai 2026 — Security Cameras for Offices & Commercial Spaces',
-    excerpt: 'How to set up CCTV for your Dubai office. Covers camera positions, how many cameras you need, SIRA compliance, access control integration, and costs for small, medium and large offices.',
+    title: 'Office CCTV in Dubai: Rules, Number of Cameras and Cost',
+    excerpt: 'How many cameras your Dubai office needs, where to put them, what SIRA asks for and what it costs, for offices from 5 to 200 staff.',
     category: 'CCTV',
     date: '2026-05-13',
     updated: '2026-12-07',
@@ -1454,11 +1497,26 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li><strong>Main entrance / reception</strong>: A 4MP camera covering the reception desk and entrance door — captures every visitor entering. A fisheye dome can cover the entire reception area with one camera.</li>
   <li><strong>All access doors</strong>: Every access-controlled door and fire exit should have a camera. This creates a record of every person entering and leaving each secure area.</li>
-  <li><strong>Server room / IT room</strong>: A 4MP camera inside the server room is essential for any office handling sensitive data or client information. Required by many ISO and security certifications.</li>
+  <li><strong>Server room / IT room</strong>: A 4MP camera inside the server room is essential for any office handling sensitive data or client information. It also helps with security audits.</li>
   <li><strong>Finance / accounts area</strong>: Camera covering the accounts team desks and any cash-handling areas.</li>
   <li><strong>Main open-plan office floor</strong>: Ceiling-mounted fisheye cameras give complete coverage of open-plan areas without intruding on individual workstations.</li>
   <li><strong>Car park / building entrance</strong>: If the office has dedicated parking, ANPR at the entry and dome cameras in the car park are recommended.</li>
 </ul>
+
+<h3>A Simple Plan for a 20-Person Office</h3>
+<table>
+  <thead><tr><th>Position</th><th>Cameras</th><th>Type</th></tr></thead>
+  <tbody>
+    <tr><td>Main entrance, facing people as they come in</td><td>1</td><td>4MP dome with WDR</td></tr>
+    <tr><td>Reception and waiting area</td><td>1</td><td>4MP dome</td></tr>
+    <tr><td>Open-plan area</td><td>2</td><td>Fisheye or wide dome</td></tr>
+    <tr><td>Corridor to meeting rooms</td><td>1</td><td>4MP dome</td></tr>
+    <tr><td>Server room door</td><td>1</td><td>4MP dome</td></tr>
+    <tr><td>Store or stock room</td><td>1</td><td>4MP dome</td></tr>
+    <tr><td>Back door or fire exit</td><td>1</td><td>4MP dome</td></tr>
+  </tbody>
+</table>
+<p>That is 8 cameras on an 8-channel recorder. Choose a 16-channel recorder if you expect to grow. This is an example; your layout decides the final number.</p>
 
 <h3>Areas NOT to Cover with CCTV</h3>
 <p>UAE privacy law prohibits CCTV in toilets, prayer rooms, changing rooms, and in areas where there is a reasonable expectation of privacy. Mideatek will advise you on exactly which areas can and cannot be covered during the site survey.</p>
@@ -1469,7 +1527,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Remote Monitoring for Office CCTV</h2>
 <p>Every Mideatek office CCTV system includes remote monitoring setup. The business owner, CEO, or security manager can view live and recorded footage from any device — phone, tablet, or laptop — from anywhere in the world. We set up the app and provide training during commissioning, and our 24/7 support team is available if you need help accessing footage at any time.</p>
 
-<p>Many office projects combine our <a href="/services/cctv-installation-dubai">CCTV installation service</a> with <a href="/services/access-control-systems">access control systems in Dubai</a> under one contract. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free office survey covering all major districts — DIFC, Business Bay, Downtown Dubai, JLT, Dubai Media City, Dubai Internet City, and Sheikh Zayed Road. We handle the SIRA paperwork where approval is needed.</p>
+<p>Ready for a quotation? See our <a href="/office-cctv-installation-dubai">office CCTV installation</a> page. Many projects combine our <a href="/services/cctv-installation-dubai">CCTV installation service</a> with <a href="/services/access-control-systems">access control systems in Dubai</a> under one contract. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free office survey covering all major districts — DIFC, Business Bay, Downtown Dubai, JLT, Dubai Media City, Dubai Internet City, and Sheikh Zayed Road. We handle the SIRA paperwork where approval is needed.</p>
     `,
   },
   {
@@ -1853,6 +1911,14 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Can Mideatek survey our school for compliance?</h3>
 <p>Yes. We are a SIRA-approved installer and provide position-by-position gap surveys against the current specification, with full documentation including camera schedules and view-class calculations. Free site survey — call <a href="tel:+971545566456">+971 54 556 6456</a>.</p>
+<h2>SIRA Rules for Other Properties</h2>
+<ul>
+  <li><a href="/blog/office-cctv-installation-dubai-guide-2026">Offices and business centres</a></li>
+  <li><a href="/blog/sira-cctv-requirements-clinics-dubai">Clinics</a> and <a href="/blog/sira-cctv-requirements-pharmacies-dubai">pharmacies</a></li>
+  <li><a href="/blog/restaurant-cctv-installation-dubai-guide-2026">Restaurants</a> and <a href="/blog/sira-cctv-requirements-gyms-dubai">gyms</a></li>
+  <li><a href="/blog/warehouse-cctv-installation-dubai-guide-2026">Warehouses</a>, and <a href="/cctv-installation-dip">labour accommodation in Dubai Investment Park</a></li>
+  <li><a href="/blog/sira-cctv-requirements-residential-buildings-dubai">Residential buildings</a> and <a href="/blog/villa-cctv-installation-dubai-guide-2026">private villas</a></li>
+</ul>
     `,
   },
   {

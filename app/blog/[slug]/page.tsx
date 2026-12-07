@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { blogPosts, getBlogPost, getAllSlugs } from '@/lib/blog'
+import { BLOG_ANSWERS } from '@/lib/blog-answers'
 import { Clock, ChevronRight, Phone, MessageCircle } from 'lucide-react'
 import CTASection from '@/components/shared/CTASection'
 
@@ -17,7 +18,7 @@ const SEO_TITLES: Record<string, string> = {
   'cctv-installation-cost-dubai-2025':               'CCTV Installation Cost in Dubai – Price Guide',
   'sira-approval-cctv-dubai-guide-2025':             'SIRA Approval for CCTV in Dubai – Full Guide',
   'best-cctv-cameras-dubai-villas-homes-2025':       'Best CCTV Cameras for Dubai Villas & Homes',
-  'structured-cabling-cat6-fiber-optic-dubai-guide': 'Cat6 vs Cat6A vs Fiber Cabling in Dubai',
+  'structured-cabling-cat6-fiber-optic-dubai-guide': 'Cat6 vs Cat6A vs Fiber in Dubai: Cost & Uses',
   'gate-barrier-systems-dubai-guide-2025':           'BFT vs FAAC vs CAME Gate Barriers in Dubai',
   'cctv-camera-types-dubai-guide-2025':              'CCTV Camera Types Explained: Dome, Bullet, PTZ',
   'how-to-choose-cctv-company-dubai-2025':           'How to Choose a CCTV Company in Dubai',
@@ -26,10 +27,10 @@ const SEO_TITLES: Record<string, string> = {
   'cctv-installation-dubai-marina-2026':             'Dubai Marina CCTV Guide for Apartments & Towers',
   'cctv-installation-jumeirah-village-circle-2026':  'JVC CCTV Guide for Villas, Flats & Retail',
   'cctv-installation-business-bay-dubai-2026':       'Business Bay CCTV Guide for Offices & Towers',
-  'villa-cctv-installation-dubai-guide-2026':        'Villa CCTV Installation in Dubai – Full Guide',
+  'villa-cctv-installation-dubai-guide-2026':        'Villa CCTV in Dubai: Cameras, Placement & Cost',
   'warehouse-cctv-installation-dubai-guide-2026':    'Warehouse CCTV Installation in Dubai – Guide',
   'restaurant-cctv-installation-dubai-guide-2026':   'Restaurant CCTV in Dubai – Rules, Costs, Cameras',
-  'office-cctv-installation-dubai-guide-2026':       'Office CCTV Installation in Dubai – Guide',
+  'office-cctv-installation-dubai-guide-2026':       'Office CCTV in Dubai: Rules, Cameras & Cost',
   'access-control-system-cost-dubai-2026':           'Access Control System Cost in Dubai (2026)',
   'gate-barrier-system-dubai-cost-guide-2026':       'Gate Barrier Cost in Dubai – Installation Guide',
   'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
@@ -96,9 +97,28 @@ const categoryColors: Record<string, string> = {
   'Smart Home':         'bg-purple-50 text-purple-700 border-purple-200',
 }
 
+/** Give every <h2> an id and return the list, for the "On this page" links. */
+function withHeadingIds(content: string) {
+  const headings: { id: string; text: string }[] = []
+  const html = content.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
+    const text = inner.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim()
+    let id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'section'
+    if (headings.some((h) => h.id === id)) id = `${id}-${headings.length + 1}`
+    headings.push({ id, text })
+    return `<h2 id="${id}">${inner}</h2>`
+  })
+  return { html, headings }
+}
+
 export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const post = getBlogPost(params.slug)
   if (!post) notFound()
+
+  // Guides with their own `faqs` already print them inside the content.
+  const extra = BLOG_ANSWERS[post.slug]
+  const faqs = post.faqs ?? extra?.faqs ?? []
+  const { html, headings } = withHeadingIds(post.content)
+  const toc = !post.faqs && extra ? [...headings, { id: 'common-questions', text: 'Common questions' }] : headings
 
   // Related: same-category posts first, then the next posts in sequence (wrapping),
   // so internal links are spread across every post instead of always the first 3.
@@ -152,10 +172,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     ],
   }
 
-  const faqSchema = post.faqs && post.faqs.length > 0 ? {
+  const faqSchema = faqs.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: post.faqs.map(({ q, a }) => ({
+    mainEntity: faqs.map(({ q, a }) => ({
       '@type': 'Question',
       name: q,
       acceptedAnswer: { '@type': 'Answer', text: a },
@@ -208,11 +228,38 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             {/* Article */}
             <article className="min-w-0 lg:col-span-2 bg-white rounded-2xl p-8 border border-gray-200 shadow-sm prose-custom"
               style={{ lineHeight: '1.8' }}>
+              {extra && (
+                <div className="rounded-xl p-5 mb-6" style={{ background: '#EFF6FF', borderLeft: '4px solid #1B3F7C' }}>
+                  <p className="font-bold text-sm mb-1" style={{ color: '#1B3F7C' }}>Short answer</p>
+                  <p style={{ color: '#0F172A', lineHeight: 1.7 }}>{extra.answer}</p>
+                </div>
+              )}
+              {toc.length >= 4 && (
+                <details className="rounded-xl border border-gray-200 px-5 py-4 mb-6">
+                  <summary className="font-bold text-sm cursor-pointer" style={{ color: '#0F172A' }}>On this page</summary>
+                  <ul className="mt-3 space-y-2 text-sm">
+                    {toc.map((h) => (
+                      <li key={h.id}><a href={`#${h.id}`} className="text-blue-700 hover:underline">{h.text}</a></li>
+                    ))}
+                  </ul>
+                </details>
+              )}
               <div
                 style={{ color: '#374151' }}
                 className="blog-content"
-                dangerouslySetInnerHTML={{ __html: post.content }}
+                dangerouslySetInnerHTML={{ __html: html }}
               />
+              {!post.faqs && extra && (
+                <div className="blog-content">
+                  <h2 id="common-questions">Common questions</h2>
+                  {extra.faqs.map((f) => (
+                    <div key={f.q}>
+                      <h3>{f.q}</h3>
+                      <p>{f.a}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
             </article>
 
             {/* Sidebar */}

@@ -64,7 +64,7 @@ export default function FloatingActions() {
       {stickyBar && (
         <div className="hidden md:flex fixed bottom-0 left-0 right-0 z-40 items-center justify-center gap-5 py-3 px-4 bg-white border-t border-gray-200 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
           <span className="font-semibold text-sm" style={{ color: '#0F172A' }}>
-            🔒 Free Site Survey — SIRA Approved Installations. Limited Slots!
+            🔒 Free Site Survey — SIRA Approved Installations.
           </span>
           <a href={WA_LINK} target="_blank" rel="noopener noreferrer"
             className="flex items-center gap-2 text-white text-sm font-bold px-5 py-2 rounded-lg transition-all hover:opacity-90"
