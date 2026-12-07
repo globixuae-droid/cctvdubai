@@ -563,6 +563,9 @@ export default function CCTVPage() {
               </div>
             ))}
           </div>
+          <p className="text-gray-500 text-sm text-center mt-8">
+            Read more: <Link href="/blog/ip-camera-vs-analog-cctv-dubai-guide-2025" className="text-blue-700 font-semibold hover:underline">CCTV camera or IP camera</Link> and <Link href="/blog/cctv-without-internet-or-power-dubai" className="text-blue-700 font-semibold hover:underline">CCTV without internet or power</Link>.
+          </p>
         </div>
       </section>
 

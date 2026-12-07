@@ -91,6 +91,14 @@ const faqs = [
     q: 'Do you offer maintenance contracts?',
     a: 'Yes. We offer annual maintenance contracts (AMC) that include quarterly inspections, camera cleaning, firmware updates, and priority response in case of any faults.',
   },
+  {
+    q: 'Does CCTV work without internet or WiFi?',
+    a: 'Yes. A wired CCTV system records to its own recorder (NVR or DVR) and does not need internet. You only need internet to watch the cameras on your phone, get alerts or use cloud backup. If the connection drops, recording continues and remote viewing returns when it comes back.',
+  },
+  {
+    q: 'Does CCTV keep recording during a power cut?',
+    a: 'Only if it has backup power. Wired cameras and recorders stop when the electricity goes off, unless they are connected to a UPS (a battery backup). The UPS must feed the recorder, the network switch and the cameras, not only the recorder. SIRA\'s Preventive Systems Manual (2025) says security systems must have a UPS that runs them for at least 30 minutes in a power cut. Some activities need longer; self-storage needs 8 hours.',
+  },
 ]
 
 const serviceSchema = {

@@ -22,7 +22,7 @@ const SEO_TITLES: Record<string, string> = {
   'cctv-camera-types-dubai-guide-2025':              'CCTV Camera Types Explained: Dome, Bullet, PTZ',
   'how-to-choose-cctv-company-dubai-2025':           'How to Choose a CCTV Company in Dubai',
   'cctv-maintenance-dubai-amc-contract-guide-2025':  'CCTV Maintenance & AMC Contracts in Dubai',
-  'ip-camera-vs-analog-cctv-dubai-guide-2025':       'IP Camera vs Analog CCTV: Which for Dubai?',
+  'ip-camera-vs-analog-cctv-dubai-guide-2025':       'CCTV Camera vs IP Camera: Which Is Better?',
   'cctv-installation-dubai-marina-2026':             'Dubai Marina CCTV Guide for Apartments & Towers',
   'cctv-installation-jumeirah-village-circle-2026':  'JVC CCTV Guide for Villas, Flats & Retail',
   'cctv-installation-business-bay-dubai-2026':       'Business Bay CCTV Guide for Offices & Towers',
@@ -34,6 +34,7 @@ const SEO_TITLES: Record<string, string> = {
   'gate-barrier-system-dubai-cost-guide-2026':       'Gate Barrier Cost in Dubai – Installation Guide',
   'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
   'sharjah-police-cctv-guidelines':                  'Sharjah Police CCTV Guidelines (2026)',
+  'cctv-without-internet-or-power-dubai':            'Does CCTV Work Without Internet or Power?',
 }
 
 const OG_IMAGE_BY_CATEGORY: Record<string, string> = {
@@ -109,7 +110,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     image: {
       '@type': 'ImageObject',
       url: `${BASE}${ogImageFor(post.category)}`,

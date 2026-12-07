@@ -4,6 +4,8 @@ export interface BlogPost {
   excerpt: string
   category: string
   date: string
+  /** Last real content change, if later than `date`. */
+  updated?: string
   readTime: string
   keywords: string[]
   content: string
@@ -821,15 +823,30 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'ip-camera-vs-analog-cctv-dubai-guide-2025',
-    title: 'IP Camera vs Analog CCTV in Dubai 2025 — Which System Should You Choose?',
+    title: 'CCTV Camera vs IP Camera: Analog or IP for Dubai?',
     excerpt: 'IP cameras vs analog CCTV — what is the real difference, which is better for Dubai properties, and is it worth upgrading? This guide compares both technologies across resolution, cost, scalability, and SIRA compliance.',
     category: 'CCTV',
     date: '2025-05-22',
+    updated: '2026-12-07',
     readTime: '8 min read',
-    keywords: ['IP camera vs analog CCTV Dubai', 'IP CCTV Dubai', 'analog CCTV vs IP Dubai', 'best CCTV system Dubai 2025', 'CCTV upgrade Dubai'],
+    keywords: ['CCTV camera vs IP camera', 'IP camera vs analog CCTV Dubai', 'IP CCTV Dubai', 'analog CCTV vs IP Dubai', 'best CCTV system Dubai 2025', 'CCTV upgrade Dubai'],
+    faqs: [
+      { q: 'CCTV camera or IP camera: which is better?', a: 'An IP camera is a type of CCTV camera. The real choice is between analogue cameras, which use coaxial cable and a DVR, and IP cameras, which use network cable and an NVR. For a new installation we recommend IP. Analogue makes sense when you already have good coaxial cable and want a lower-cost upgrade.' },
+    ],
     content: `
-<h2>IP Camera vs Analog CCTV — The Short Answer</h2>
-<p>For any <strong>new CCTV installation in Dubai in 2025</strong>, the answer is clear: <strong>IP cameras are the right choice</strong>. They offer higher resolution, better scalability, easier remote access, and are the system type required for SIRA compliance in most commercial applications.</p>
+<h2>CCTV camera or IP camera: which is better?</h2>
+<p><strong>An IP camera is a type of CCTV camera. The real choice is between analogue cameras, which use coaxial cable and a DVR, and IP cameras, which use network cable and an NVR. For a new installation we recommend IP. Analogue makes sense when you already have good coaxial cable and want a lower-cost upgrade.</strong></p>
+<table>
+  <thead><tr><th></th><th>Analogue (DVR)</th><th>IP (NVR)</th></tr></thead>
+  <tbody>
+    <tr><td>Cable</td><td>Coaxial, usually plus a power cable</td><td>One network cable for video and power (PoE)</td></tr>
+    <tr><td>Picture</td><td>Good on modern HD analogue</td><td>Higher resolutions available</td></tr>
+    <tr><td>Adding cameras</td><td>Limited by the DVR's ports</td><td>Easier, through the network</td></tr>
+    <tr><td>Smart alerts (people, vehicles)</td><td>Some models</td><td>More choice</td></tr>
+    <tr><td>Best for</td><td>Upgrading an old system</td><td>New homes, shops, offices and buildings</td></tr>
+  </tbody>
+</table>
+<p>Businesses regulated by SIRA need cameras of at least 1080p. We check your existing cable first and tell you if it can be reused.</p>
 <p>However, if you have an existing analog system that is working well, upgrading is not always immediately necessary — understanding both technologies helps you make the right decision for your situation.</p>
 
 <h2>What is an Analog CCTV System?</h2>
@@ -864,7 +881,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>IP cameras are inherently networked.</strong> Every IP camera can be accessed remotely over the internet via VPN, DDNS, or cloud platform — it is designed into the technology. Analog systems can be accessed remotely via the DVR's network port, but with limitations.</p>
 
 <h3>AI and Smart Features</h3>
-<p><strong>IP cameras win comprehensively.</strong> Modern IP cameras from Hikvision and Dahua include on-camera AI: facial recognition, people counting, intrusion detection, line crossing, vehicle detection, and licence plate reading — processed on the camera chip without requiring an AI server. Analog cameras have none of these capabilities.</p>
+<p><strong>IP cameras win comprehensively.</strong> Modern IP cameras from Hikvision and Dahua include on-camera AI: facial recognition, people counting, intrusion detection, line crossing, vehicle detection, and licence plate reading — processed on the camera chip without requiring an AI server. Some analog recorders offer basic person and vehicle alerts, but the choice is much smaller.</p>
 
 <h3>Cost</h3>
 <p><strong>Analog is cheaper for small, simple systems.</strong> For a 4-camera home system where existing coaxial cable is already in place, analog can be the most cost-effective solution. For commercial systems above 8 cameras, the total cost of ownership usually favours IP.</p>
@@ -874,7 +891,7 @@ export const blogPosts: BlogPost[] = [
   <tbody>
     <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Max Resolution</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">8MP (4K)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">32MP+</td></tr>
     <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Cabling</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Coaxial (RG59)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Cat5e / Cat6</td></tr>
-    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">AI Features</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">None</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Full AI (facial, LPR, intrusion)</td></tr>
+    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">AI Features</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Basic, on some models</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Full AI (facial, LPR, intrusion)</td></tr>
     <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Scalability</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Limited by DVR</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Unlimited (network)</td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Hardware cost (per camera)</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Lower</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Slightly higher</td></tr>
     <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Best for</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">Retrofits with existing coax</td><td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:center">New installations</td></tr>
@@ -1900,6 +1917,44 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Can a company without Sharjah Police certification install my system?</h3>
 <p>For premises that need approval, the installation is expected to be done by a Sharjah Police certified contractor and is inspected against the requirements. An uncertified installer risks a failed inspection and paying to redo the work.</p>
+    `,
+  },
+  {
+    slug: 'cctv-without-internet-or-power-dubai',
+    title: 'Does CCTV Work Without Internet or During a Power Cut?',
+    excerpt: 'Wired CCTV keeps recording without internet, but it stops in a power cut unless it has a UPS. What each type of camera can do, and the SIRA backup power rule for Dubai businesses.',
+    category: 'CCTV',
+    date: '2026-12-07',
+    readTime: '3 min read',
+    keywords: ['does CCTV work without internet', 'CCTV without WiFi', 'CCTV power cut', 'CCTV UPS Dubai', '4G CCTV camera Dubai', 'SIRA UPS requirement'],
+    faqs: [
+      { q: 'Does CCTV work without internet or WiFi?', a: 'Yes. A wired CCTV system records to its own recorder (NVR or DVR) and does not need internet. You only need internet to watch the cameras on your phone, get alerts or use cloud backup. If the connection drops, recording continues and remote viewing returns when it comes back.' },
+      { q: 'Does CCTV keep recording during a power cut?', a: 'Only if it has backup power. Wired cameras and recorders stop when the electricity goes off, unless they are connected to a UPS (a battery backup). The UPS must feed the recorder, the network switch and the cameras, not only the recorder.' },
+      { q: 'Do businesses in Dubai need a UPS for CCTV?', a: 'SIRA\'s Preventive Systems Manual (2025) says security systems must have a UPS that runs them for at least 30 minutes in a power cut. Some activities need longer; self-storage needs 8 hours.' },
+    ],
+    content: `
+<h2>Does CCTV work without internet or WiFi?</h2>
+<p><strong>Yes. A wired CCTV system records to its own recorder (NVR or DVR) and does not need internet. You only need internet to watch the cameras on your phone, get alerts or use cloud backup. If the connection drops, recording continues and remote viewing returns when it comes back.</strong></p>
+<table>
+  <thead><tr><th>Type of camera</th><th>Records without internet?</th><th>Phone viewing without internet?</th></tr></thead>
+  <tbody>
+    <tr><td>Wired cameras with an NVR or DVR</td><td>Yes</td><td>No, only on a monitor or the local network</td></tr>
+    <tr><td>WiFi camera with a memory card</td><td>Usually yes, depending on the model</td><td>No</td></tr>
+    <tr><td>WiFi camera with cloud storage only</td><td>Usually no</td><td>No</td></tr>
+    <tr><td>4G camera with a SIM card</td><td>Yes, with a memory card</td><td>Yes, over mobile data while there is signal</td></tr>
+  </tbody>
+</table>
+<p>For a villa, shop or office in Dubai we normally recommend wired cameras with a recorder, because recording does not depend on your WiFi. For a site with no internet line, a 4G camera is the practical choice.</p>
+
+<h2>Does CCTV keep recording during a power cut?</h2>
+<p><strong>Only if it has backup power. Wired cameras and recorders stop when the electricity goes off, unless they are connected to a UPS (a battery backup). The UPS must feed the recorder, the network switch and the cameras, not only the recorder.</strong></p>
+<p>How long it lasts depends on the battery size and the number of cameras, so we calculate it for each system. Battery and solar cameras keep working by themselves, but most record only when they detect movement.</p>
+
+<h2>Do businesses in Dubai need a UPS for CCTV?</h2>
+<p>SIRA's Preventive Systems Manual (2025) says security systems must have a UPS that runs them for at least 30 minutes in a power cut. Some activities need longer; self-storage needs 8 hours. See our <a href="/blog/sira-approval-cctv-dubai-guide-2025">SIRA approval guide</a> for the other requirements.</p>
+
+<h2>Need help with your system?</h2>
+<p>We install <a href="/home-cctv-dubai">home CCTV</a> and <a href="/commercial-cctv-dubai">commercial CCTV</a>, and <a href="/cctv-repair-dubai">repair systems that have stopped recording</a>. Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free site survey</a>.</p>
     `,
   },
 ]

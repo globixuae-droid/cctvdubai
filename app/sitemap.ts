@@ -7,7 +7,7 @@ const BASE = 'https://www.cctvdubai.me'
 
 // Date of the last real content change to the static/area pages. Bump this when
 // you edit them — a lastmod that changes on every build is ignored by Google.
-const SITE_UPDATED = new Date('2026-12-04')
+const SITE_UPDATED = new Date('2026-12-07')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const landingEntries: MetadataRoute.Sitemap = LANDING_PAGES.map((p) => ({
@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
     url: `${BASE}/blog/${post.slug}`,
-    lastModified: new Date(post.date),
+    lastModified: new Date(post.updated ?? post.date),
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   }))

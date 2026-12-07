@@ -145,7 +145,8 @@ Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Eti
 - **CCTV Camera Types Dubai 2025: Dome, Bullet, PTZ, ANPR** — Comprehensive guide to camera types, use cases, and selection criteria. https://www.cctvdubai.me/blog/cctv-camera-types-dubai-guide-2025
 - **How to Choose the Right CCTV Company in Dubai 2025** — 7-point evaluation framework including SIRA verification, site survey quality, portfolio, brands, pricing, after-sales support, and reviews. https://www.cctvdubai.me/blog/how-to-choose-cctv-company-dubai-2025
 - **CCTV Maintenance Dubai 2025: AMC Contracts and Costs** — Annual maintenance contract structure, what is included, pricing, and why maintenance matters. https://www.cctvdubai.me/blog/cctv-maintenance-dubai-amc-contract-guide-2025
-- **IP Camera vs Analog CCTV in Dubai 2025** — Technical comparison, cost difference, and which system is right for different property types. https://www.cctvdubai.me/blog/ip-camera-vs-analog-cctv-dubai-guide-2025
+- **CCTV Camera vs IP Camera: Analog or IP for Dubai?** — Technical comparison, cost difference, and which system is right for different property types. https://www.cctvdubai.me/blog/ip-camera-vs-analog-cctv-dubai-guide-2025
+- **Does CCTV Work Without Internet or During a Power Cut?** — What each camera type does without internet or power, and SIRA's UPS rule. https://www.cctvdubai.me/blog/cctv-without-internet-or-power-dubai
 
 ## Social Media & External Profiles
 

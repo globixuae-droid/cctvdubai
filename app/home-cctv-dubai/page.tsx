@@ -94,6 +94,14 @@ const faqs = [
     q: 'Is there a warranty on the cameras?',
     a: 'Yes. All cameras and NVR units come with a 2-year manufacturer warranty. We also provide a 1-year free labour warranty on the installation itself. Extended support contracts are available.',
   },
+  {
+    q: 'Does CCTV work without internet or WiFi?',
+    a: 'Yes. A wired CCTV system records to its own recorder (NVR or DVR) and does not need internet. You only need internet to watch the cameras on your phone, get alerts or use cloud backup. If the connection drops, recording continues and remote viewing returns when it comes back.',
+  },
+  {
+    q: 'Does CCTV keep recording during a power cut?',
+    a: 'Only if it has backup power. Wired cameras and recorders stop when the electricity goes off, unless they are connected to a UPS (a battery backup). The UPS must feed the recorder, the network switch and the cameras, not only the recorder.',
+  },
 ]
 
 const serviceSchema = {
