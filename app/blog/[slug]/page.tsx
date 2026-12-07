@@ -183,7 +183,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               {post.category}
             </span>
             <span className="flex items-center gap-1.5 text-sm text-gray-400"><Clock size={13} /> {post.readTime}</span>
-            <span className="text-sm text-gray-400">{formatDate(post.date)}</span>
+            <span className="text-sm text-gray-400">{post.updated ? `Updated ${formatDate(post.updated)}` : formatDate(post.date)}</span>
           </div>
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-black font-heading leading-tight mb-6" style={{ color: '#0F172A' }}>
             {post.title}

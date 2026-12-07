@@ -16,7 +16,7 @@
 
 ## Regulatory Approvals & Certifications
 
-- **SIRA** — Security Industry Regulatory Agency, Dubai: Approved CCTV installer. SIRA approval is mandatory under Dubai Law No. 24 of 2008 for all CCTV installations.
+- **SIRA** — Security Industry Regulatory Agency, Dubai: Approved CCTV installer. Companies that install security systems in Dubai must hold a SIRA licence under Law No. 12 of 2016 and its 2026 implementing bylaw (Resolution No. 1 of 2026).
 - **TRA** — Telecommunications Regulatory Authority: Licensed structured cabling contractor.
 - **DCD** — Dubai Civil Defence: Approved systems integrator.
 - **Etisalat / du** — Certified structured cabling contractor for UAE telecom operators.
@@ -101,12 +101,12 @@ Mideatek provides CCTV installation and ELV services across all Dubai communitie
 
 SIRA is the Security Industry Regulatory Agency, the Dubai government body that regulates all security system installations in the emirate. Key facts:
 
-- All CCTV systems in Dubai must be installed by a SIRA-approved company.
+- Security systems in Dubai must be installed by a SIRA-licensed company. SIRA's camera requirements apply to vital sectors, major compounds and the activities SIRA lists, not to every private home.
 - Minimum camera resolution required: Full HD 1080p (2MP). Entry points and car parks: 4MP or higher recommended.
 - Mandatory recording period for SIRA-regulated premises: minimum 31 days (75 days for ATM cameras, 90 days for self-storage facilities). Source: SIRA Preventive Systems Manual, Administrative Resolution No. 13 of 2025.
-- Storage must be local (NVR or DVR). Cloud-only storage does not meet SIRA requirements.
-- SIRA approval process typically takes 2–4 weeks end-to-end.
-- Non-compliance consequences: fines, mandatory system removal at owner's expense, potential business licence renewal issues, and footage inadmissible in legal proceedings.
+- SIRA's manual requires digital recording devices, kept in a secure place with restricted access.
+- SIRA decides on an application to install and use security equipment in covered sectors within three working days once it meets all requirements. Total project time depends on the site.
+- Non-compliance: SIRA may give notice and up to 30 days to fix a violation. Fines can reach AED 500,000, or AED 1,000,000 if the same violation is repeated within a year (Law No. 12 of 2016, as amended by Law No. 3 of 2018).
 - Mideatek handles the complete SIRA approval process: site survey, technical drawings, documentation, submission, and inspection coordination.
 
 ## Frequently Asked Questions
@@ -127,7 +127,7 @@ SIRA requires regulated premises in Dubai to keep CCTV footage for at least 31 d
 SIRA requires a minimum of Full HD 1080p (2MP) resolution. We recommend 4MP or higher for entry points, car parks, and cash handling areas. Cameras must provide clear facial recognition capability at the intended coverage distance.
 
 **How long does the SIRA approval process take?**
-The full SIRA CCTV approval process in Dubai typically takes 2–4 weeks: site survey and system design (2–5 days), technical drawing preparation (3–7 days), SIRA submission and review (5–10 days), installation (1–3 days), SIRA inspection and certificate issuance (3–5 days). Mideatek manages the entire process.
+SIRA decides on an application to install and use security equipment in covered sectors within three working days, once it meets all requirements (Resolution No. 1 of 2026). Survey, design, installation and any corrections take extra time, so the total depends on the site.
 
 **What gate barrier brands does Mideatek install in Dubai?**
 Mideatek installs BFT, FAAC, CAME, and Roger Technology boom barriers in Dubai for residential compounds, commercial parking facilities, and industrial sites.

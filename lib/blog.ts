@@ -111,31 +111,39 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'sira-approval-cctv-dubai-guide-2025',
-    title: 'SIRA Approval for CCTV in Dubai: Complete 2025 Guide',
-    excerpt: 'Everything you need to know about SIRA approval for CCTV installation in Dubai. Requirements, process, timeline, costs, and why you must use a SIRA-approved company. Updated for 2025.',
+    title: 'SIRA Approval for CCTV in Dubai: Who Needs It and How It Works',
+    excerpt: 'Which businesses and buildings in Dubai must meet SIRA\'s CCTV rules, what the system needs, how approval works, and what the law says about fines.',
     category: 'SIRA Compliance',
     date: '2025-05-05',
-    readTime: '7 min read',
-    keywords: ['SIRA approval CCTV Dubai', 'SIRA CCTV requirements', 'SIRA approved CCTV company Dubai', 'CCTV compliance Dubai'],
+    updated: '2026-12-07',
+    readTime: '5 min read',
+    keywords: ['SIRA approval CCTV Dubai', 'SIRA CCTV requirements', 'SIRA approved CCTV company Dubai', 'CCTV compliance Dubai', 'SIRA certificate Dubai'],
+    faqs: [
+      { q: 'Is SIRA approval required for all CCTV in Dubai?', a: 'No. SIRA\'s CCTV requirements apply to vital sectors and major compounds, such as banks, jewellery shops, hotels, malls, healthcare, towers and villa compounds, and to the business activities SIRA lists. A single private home is generally not on that list. The company that installs security systems must be licensed by SIRA in every case.' },
+      { q: 'How long does SIRA take to approve a system?', a: 'The 2026 bylaw says SIRA decides on an application to install and use security equipment in the sectors it covers within three working days, once the application meets every requirement. Design, installation and corrections take extra time, so the full project depends on your site.' },
+      { q: 'What is the fine for breaking SIRA rules?', a: 'The law allows a fine of up to AED 500,000. If the same violation is repeated within a year, the fine can be doubled, up to AED 1,000,000. SIRA may first give notice and up to 30 days to fix the problem.' },
+      { q: 'How long must CCTV recordings be kept in Dubai?', a: 'At least 31 days under SIRA\'s 2025 manual. Some uses need longer: 75 days for ATM cameras and 90 days for self-storage.' },
+    ],
     content: `
-<h2>What is SIRA and Why Does It Matter for CCTV in Dubai?</h2>
-<p>SIRA stands for the <strong>Security Industry Regulatory Agency</strong> — the Dubai government body responsible for regulating all security systems including CCTV cameras, access control, and alarm systems across the emirate.</p>
-<p>Under Dubai Law No. 24 of 2008 and subsequent regulations, <strong>all CCTV installations in Dubai must be installed by a SIRA-approved company</strong> and the system must meet SIRA technical standards. Installing CCTV without SIRA approval is illegal and can result in fines, system removal, and prosecution.</p>
+<h2>What is SIRA?</h2>
+<p>SIRA is the <strong>Security Industry Regulatory Agency</strong>, the Dubai government body that regulates security companies and security systems. It works under <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2016/Law%20No.%20%2812%29%20of%202016.html" target="_blank" rel="noopener">Law No. 12 of 2016</a>, which replaced the older Law No. 24 of 2008. The current <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Resolution%20No.%20%281%29%20of%202026%20Regulating%20the%20Security%20Industry.html" target="_blank" rel="noopener">implementing bylaw</a> was issued in June 2026.</p>
 
-<h2>Who Needs SIRA Approval?</h2>
-<p>SIRA approval is required for virtually all CCTV installations in Dubai, including:</p>
+<h2>Who needs SIRA approval?</h2>
+<p><strong>There are two separate rules: one for the installer and one for the property.</strong></p>
 <ul>
-  <li>Residential villas and apartment buildings</li>
-  <li>Commercial offices, retail shops, and restaurants</li>
-  <li>Hotels, serviced apartments, and hospitality venues</li>
-  <li>Warehouses, factories, and industrial facilities</li>
-  <li>Government buildings and semi-government entities</li>
-  <li>Schools, hospitals, and educational institutions</li>
-  <li>Petrol stations and car parks</li>
+  <li><strong>The installer:</strong> a company that installs or maintains security systems in Dubai must hold a SIRA licence. The bylaw also says nobody may hire an unlicensed security company. This covers homes as well as businesses.</li>
+  <li><strong>The property:</strong> SIRA's camera and system requirements apply to "vital sectors" and "major compounds", and to the business activities SIRA lists.</li>
 </ul>
-<p>Even a single camera installed in a commercial property in Dubai technically requires SIRA compliance. For residential properties, SIRA approval is particularly important if cameras cover common areas or public spaces outside the property boundary.</p>
+<table>
+  <thead><tr><th>Group</th><th>Examples in the bylaw</th></tr></thead>
+  <tbody>
+    <tr><td>Vital sectors</td><td>Banks, money exchanges, gold and jewellery shops, hotels, shopping malls, healthcare, and places that handle hazardous materials</td></tr>
+    <tr><td>Major compounds</td><td>Buildings, towers and villa compounds</td></tr>
+  </tbody>
+</table>
+<p>SIRA's manual also has chapters for other activities, such as schools, pharmacies, warehouses and sports clubs. SIRA can ask a place outside these groups to install security systems if it sees a risk. If you are not sure, check your licensed activity with SIRA before you buy equipment.</p>
 
-<h2>SIRA Rules by Type of Business</h2>
+<h2>SIRA rules by type of business</h2>
 <p>SIRA's manual has separate requirements for each type of premises. Read the guide for yours:</p>
 <ul>
   <li><a href="/blog/sira-cctv-requirements-schools-dubai">Schools</a></li>
@@ -146,82 +154,57 @@ export const blogPosts: BlogPost[] = [
   <li><a href="/blog/sira-requirements-holiday-homes-dubai">Holiday homes</a></li>
 </ul>
 
-<h2>SIRA CCTV Technical Requirements</h2>
-<p>SIRA sets minimum technical standards that all CCTV systems in Dubai must meet. Key requirements include:</p>
-
-<h3>Image Quality</h3>
+<h2>What the CCTV system must have</h2>
+<p>These are the main minimums in SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> (2025):</p>
 <ul>
-  <li>Minimum resolution: <strong>Full HD 1080p (2MP)</strong> for standard areas</li>
-  <li>4MP or higher recommended for entry points, cash handling areas, and car parks</li>
-  <li>Cameras must provide clear facial recognition at the specified coverage area</li>
+  <li>Cameras and recordings of at least 1080p Full HD. We often recommend 4MP at entrances and cash desks.</li>
+  <li>Recordings kept for at least 31 days (75 days for ATM cameras, 90 days for self-storage)</li>
+  <li>At least 10 recorded frames per second. Motion-activated recording is allowed only within the manual's limits.</li>
+  <li>A UPS (battery backup) that runs the system for at least 30 minutes</li>
+  <li>A separate network for security systems, and no wireless links without approval</li>
+  <li>Recorders in a secure place, with access limited to authorised people and a log of who enters</li>
+  <li>SIRA-approved CCTV warning signs at the main entrances and inside lifts</li>
+  <li>A connection to a SIRA-approved service that monitors whether the system is working</li>
+  <li>A yearly <a href="/cctv-maintenance-dubai">maintenance contract</a> with a SIRA-registered company, with at least four visits a year</li>
+</ul>
+<p>Each area must also give a set level of detail. An entrance camera, for example, must be clear enough to identify a stranger's face.</p>
+
+<h2>How the approval process works</h2>
+<ol>
+  <li><strong>Survey and design:</strong> we check your activity, the areas SIRA lists and the cable routes, then prepare the camera plan.</li>
+  <li><strong>Application:</strong> we submit the documents SIRA asks for. Covered sites need SIRA's approval before security equipment is installed and used.</li>
+  <li><strong>Installation:</strong> the system is installed to match the approved design.</li>
+  <li><strong>Inspection:</strong> the system is checked against the requirements, and we correct anything that does not pass.</li>
+  <li><strong>Certificate:</strong> SIRA certifies that the site meets its security requirements.</li>
+</ol>
+<p>The certificate has to be renewed. SIRA's <a href="https://www.sira.gov.ae/en/services/security-system-certification-d188848d" target="_blank" rel="noopener">renewal page</a> asks for a successful security audit report, and lists a fee of AED 120 and two business days for the service. The audit and any repairs are separate. Check the expiry date on your certificate and book the audit early.</p>
+
+<h2>What happens if a site does not comply?</h2>
+<ul>
+  <li><strong>Notice:</strong> SIRA may give you up to 30 days to fix the problem before a penalty, and can extend this once.</li>
+  <li><strong>Fines:</strong> <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2018/Law%20No.%20%283%29%20of%202018.html" target="_blank" rel="noopener">the law</a> allows up to AED 500,000. Repeating the same violation within a year can double the fine, up to AED 1,000,000.</li>
+  <li><strong>Objection:</strong> you can object in writing within 30 days of being told about a decision.</li>
 </ul>
 
-<h3>Recording & Storage</h3>
-<ul>
-  <li><strong>Minimum 31 days of recording</strong> must be kept (75 days for ATM cameras, 90 days for self-storage)</li>
-  <li>Storage must be local (NVR/DVR) — cloud-only storage is not sufficient</li>
-  <li>NVR must be in a secure, locked location</li>
-  <li>24/7 recording is the safest choice; motion-activated recording is allowed only within the limits in SIRA's manual</li>
-</ul>
+<h2>How to check a CCTV company</h2>
+<ol>
+  <li>Ask for a copy of its SIRA licence and check the expiry date. Company licences last one year.</li>
+  <li>Check that the licence covers installation and maintenance of security devices.</li>
+  <li>Check that the name on the licence matches the quotation and contract.</li>
+  <li>If anything is unclear, ask SIRA to confirm it.</li>
+</ol>
+<p>Mideatek is a SIRA-approved installer. For <a href="/services/cctv-installation-dubai">CCTV installation in Dubai</a> or a check of your current system, call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free site survey</a>.</p>
 
-<h3>Camera Coverage</h3>
-<ul>
-  <li>All entry and exit points must be covered</li>
-  <li>Car parks, lobbies, and common areas must be monitored</li>
-  <li>Cameras must cover cashier points in retail and hospitality</li>
-  <li>No blind spots in critical security zones</li>
-</ul>
-
-<h3>System Access</h3>
-<ul>
-  <li>Dubai Police and SIRA officers must be able to access footage within 15 minutes of a request</li>
-  <li>Remote access must be enabled for authorised authorities</li>
-  <li>Access logs must be maintained</li>
-</ul>
-
-<h2>The SIRA CCTV Approval Process</h2>
-<p>When you hire Mideatek, we handle the entire SIRA approval process on your behalf. Here is how it works:</p>
-
-<h3>Step 1: Site Survey & System Design</h3>
-<p>Our engineers visit your property to assess coverage requirements, camera positions, NVR location, and cable routes. We design a system that meets SIRA technical standards from the outset.</p>
-
-<h3>Step 2: Technical Drawing Submission</h3>
-<p>We prepare SIRA-compliant technical drawings (floor plans with camera positions, field of view, specifications) and submit these to SIRA for pre-approval before installation begins.</p>
-
-<h3>Step 3: Installation</h3>
-<p>Installation is carried out by our SIRA-certified engineers. Cable management, camera angles, NVR placement, and system configuration all follow SIRA standards.</p>
-
-<h3>Step 4: SIRA Inspection</h3>
-<p>After installation, SIRA inspects the system. Our engineers attend the inspection and address any observations immediately.</p>
-
-<h3>Step 5: SIRA Certificate Issuance</h3>
-<p>Once approved, SIRA issues a compliance certificate for the installation. This certificate must be renewed annually.</p>
-
-<h2>How Long Does SIRA Approval Take?</h2>
-<table style="width:100%;border-collapse:collapse;margin:20px 0">
-  <thead><tr style="background:#1B3F7C;color:white"><th style="padding:10px;text-align:left">Stage</th><th style="padding:10px;text-align:left">Typical Timeline</th></tr></thead>
-  <tbody>
-    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">Drawing submission & pre-approval</td><td style="padding:10px;border-bottom:1px solid #e5e7eb">3–7 working days</td></tr>
-    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Installation</td><td style="padding:10px;border-bottom:1px solid #e5e7eb">1–5 days (depending on project size)</td></tr>
-    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb">SIRA inspection scheduling</td><td style="padding:10px;border-bottom:1px solid #e5e7eb">3–10 working days</td></tr>
-    <tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">Certificate issuance</td><td style="padding:10px;border-bottom:1px solid #e5e7eb">1–3 working days after approval</td></tr>
-    <tr style="background:#f8fafc"><td style="padding:10px;border-bottom:1px solid #e5e7eb"><strong>Total (typical)</strong></td><td style="padding:10px;border-bottom:1px solid #e5e7eb"><strong>2–4 weeks end to end</strong></td></tr>
-  </tbody>
-</table>
-
-<h2>What Happens if You Don't Get SIRA Approval?</h2>
-<p>Operating CCTV in Dubai without SIRA approval carries significant risks:</p>
-<ul>
-  <li><strong>Fines</strong> — SIRA can issue fines to property owners and business operators</li>
-  <li><strong>System removal</strong> — Non-compliant systems can be ordered to be removed at the owner's expense</li>
-  <li><strong>Legal liability</strong> — In the event of a security incident, footage from a non-compliant system may not be admissible as evidence</li>
-  <li><strong>Insurance issues</strong> — Many property insurers in Dubai require a valid SIRA certificate</li>
-  <li><strong>Business licence complications</strong> — Government entities and DED may require SIRA compliance certificates for certain business licence renewals</li>
-</ul>
-
-<h2>How to Check if a CCTV Company is SIRA Approved</h2>
-<p>You can verify any company's SIRA approval status on the <strong>SIRA website (sira.gov.ae)</strong> under the "Licensed Companies" section. Always verify before signing a contract — the SIRA approval number should be displayed on the company's quotation and contract documents.</p>
-<p>Mideatek's SIRA approval covers <a href="/services/cctv-installation-dubai">CCTV installation in Dubai</a>, maintenance, and system integration across all property types. <a href="/contact">Contact us</a> for your free site survey and SIRA compliance assessment.</p>
+<h2>Common questions</h2>
+<h3>Is SIRA approval required for all CCTV in Dubai?</h3>
+<p>No. SIRA's CCTV requirements apply to vital sectors and major compounds, such as banks, jewellery shops, hotels, malls, healthcare, towers and villa compounds, and to the business activities SIRA lists. A single private home is generally not on that list. The company that installs security systems must be licensed by SIRA in every case.</p>
+<h3>How long does SIRA take to approve a system?</h3>
+<p>The 2026 bylaw says SIRA decides on an application to install and use security equipment in the sectors it covers within three working days, once the application meets every requirement. Design, installation and corrections take extra time, so the full project depends on your site.</p>
+<h3>What is the fine for breaking SIRA rules?</h3>
+<p>The law allows a fine of up to AED 500,000. If the same violation is repeated within a year, the fine can be doubled, up to AED 1,000,000. SIRA may first give notice and up to 30 days to fix the problem.</p>
+<h3>How long must CCTV recordings be kept in Dubai?</h3>
+<p>At least 31 days under SIRA's 2025 manual. Some uses need longer: 75 days for ATM cameras and 90 days for self-storage.</p>
+<p><em>This guide explains the rules in simple terms and is not legal advice. If the English and Arabic texts differ, the Arabic text applies.</em></p>
     `,
   },
   {
