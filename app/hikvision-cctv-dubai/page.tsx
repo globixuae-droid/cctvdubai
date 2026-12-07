@@ -104,7 +104,7 @@ const pricingData = [
 const whyMideatek = [
   { title: 'Certified Hikvision Installer', desc: 'Our engineers hold Hikvision certifications and receive regular product training. We install to manufacturer specification for full warranty compliance.' },
   { title: 'Authorised Reseller', desc: 'We supply genuine Hikvision products through authorised distribution channels. Counterfeit Hikvision products are common in Dubai — we guarantee authentic hardware.' },
-  { title: 'SIRA Compliance Included', desc: 'Every Hikvision installation includes SIRA documentation, technical drawings, and submission on your behalf. Certificate issued within 48–72 hours for most projects.' },
+  { title: 'SIRA Application Handled', desc: 'Where your property needs SIRA approval, we prepare the drawings and documents and submit the application on your behalf.' },
   { title: 'Every Property Type', desc: 'From single apartments to 500+ camera enterprise systems, we have deployed Hikvision across hotels, residential towers, warehouses, and government facilities in Dubai.' },
   { title: 'Full Warranty Support', desc: 'Mideatek provides 2-year warranty on all Hikvision hardware plus lifetime free remote configuration help. Optional AMC extends coverage to 5 years.' },
   { title: 'Integration Expertise', desc: 'We integrate Hikvision CCTV with Hikvision access control, gate barriers, intercoms, and third-party VMS platforms including Milestone, Genetec, and Avigilon.' },
@@ -389,7 +389,7 @@ export default function HikvisionPage() {
             </Link>
             <Link href="/commercial-cctv-dubai" className="bg-white rounded-2xl p-6 border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all group">
               <div className="font-bold font-heading mb-2 group-hover:text-blue-700 transition-colors" style={{ color: '#0F172A' }}>Hikvision for Commercial</div>
-              <p className="text-gray-500 text-sm mb-3">Enterprise NVR systems, DMCC/DED SIRA compliance, 31–90 day recording for offices and retail.</p>
+              <p className="text-gray-500 text-sm mb-3">Enterprise NVR systems, SIRA application support, 31–90 day recording for offices and retail.</p>
               <span className="text-sm font-semibold" style={{ color: '#1B3F7C' }}>Commercial CCTV →</span>
             </Link>
             <Link href="/services/cctv-installation-dubai" className="bg-white rounded-2xl p-6 border border-gray-200 hover:border-blue-200 hover:shadow-md transition-all group">

@@ -318,7 +318,7 @@ export const LANDING_PAGES: LandingPage[] = [
       'An office camera system has to do more than deter theft. It has to satisfy SIRA, protect the server room and document store, cover reception and fire exits, and do all of it without making your staff feel watched at their desks. We install office CCTV across Dubai — from single-floor fit-outs in Business Bay to multi-floor corporate offices in DIFC — with the compliance paperwork handled.',
     serviceName: 'Office CCTV Installation Dubai',
     features: [
-      { icon: 'shield', title: 'SIRA-compliant by design', desc: 'Camera positions, resolution and 31-day retention specified to pass SIRA inspection, with drawings and submission handled for you.' },
+      { icon: 'shield', title: 'SIRA-compliant by design', desc: 'Camera positions, resolution and 31-day retention specified to SIRA requirements, with drawings and submission handled for you.' },
       { icon: 'users', title: 'Reception & visitor flow', desc: 'Clear, identifiable face capture at the main entrance and reception, where most incidents and disputes actually begin.' },
       { icon: 'lock', title: 'Server room & document store', desc: 'Dedicated cameras on your highest-risk rooms, tied to access control so an entry is matched to footage automatically.' },
       { icon: 'eye', title: 'Corridors & fire exits', desc: 'Coverage of circulation routes and back doors, the points most often used for after-hours removal of equipment.' },
@@ -332,7 +332,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { title: 'Grows with the office', desc: 'NVR and switch capacity specified with spare ports, so adding cameras after a desk move does not mean replacing the recorder.' },
     ],
     faqs: [
-      { q: 'Is CCTV mandatory for offices in Dubai?', a: 'Many commercial premises fall under SIRA requirements, and most landlords in Dubai towers require a compliant system as a condition of fit-out approval. We confirm what applies to your premises during the survey.' },
+      { q: 'Is CCTV mandatory for offices in Dubai?', a: 'It depends on the building and your activity. SIRA sets CCTV requirements for multi-storey commercial buildings and for business centres, including shared offices. Your landlord may also have fit-out rules. We confirm what applies to your office during the survey, and the installer must be licensed by SIRA in every case.' },
       { q: 'Can we have cameras pointed at staff desks?', a: 'General coverage of open-plan areas is normal, but cameras trained on individual employees are poor practice and invite complaints. We recommend covering entrances, corridors and high-value areas, with clear signage displayed.' },
       { q: 'How many cameras does a typical office need?', a: 'A 2,000 sq ft office usually needs six to ten: main entrance, reception, each corridor, server room, store room and fire exit. The survey gives an exact count.' },
       { q: 'Can CCTV integrate with our access control?', a: 'Yes. We link door events to camera footage so every badge entry has matching video, which makes investigating an incident far quicker.' },
@@ -374,13 +374,13 @@ export const LANDING_PAGES: LandingPage[] = [
       { icon: 'phone', title: 'Check your shop from home', desc: 'Live view on your phone for owners running several units or checking the closing shift remotely.' },
     ],
     covered: [
-      { title: 'SIRA compliance for retail', desc: 'Retail premises in Dubai are SIRA-regulated. We specify to standard, submit drawings and handle approval as part of the job.' },
+      { title: 'SIRA compliance for retail', desc: 'SIRA rules depend on what you sell and the size of the store. We check your activity, design to the rules that apply and handle the application.' },
       { title: 'Mall fit-out rules', desc: 'Work permits, night-shift installation and mall management approvals handled for Dubai Mall, Mall of the Emirates, Deira City Centre and similar.' },
       { title: 'Deterrence where it counts', desc: 'Visible cameras and monitors at the entrance reduce opportunistic theft before it starts, not just record it afterwards.' },
       { title: 'Trading hours respected', desc: 'Installation scheduled overnight or before opening so you never close the shop for our cabling.' },
     ],
     faqs: [
-      { q: 'Is CCTV mandatory for shops in Dubai?', a: 'Yes. Retail premises are SIRA-regulated and require a compliant CCTV system with a minimum retention period. Trade licence renewal and inspections can be affected if the system is non-compliant.' },
+      { q: 'Is CCTV mandatory for shops in Dubai?', a: 'It depends on what you sell. SIRA sets CCTV requirements for some shops, including gold and jewellery shops, pharmacies, tobacco shops and large stores. Shops inside a mall may also have mall rules. Other shops often install CCTV by choice. The installer must be licensed by SIRA in every case. Check your licensed activity with SIRA, or ask us during the free survey.' },
       { q: 'How many cameras does a small shop need?', a: 'A typical 500 to 1,000 sq ft unit needs four to six: entrance face capture, one per till, two covering aisles and high-value stock, and one on the stock room door.' },
       { q: 'What is POS integration and do I need it?', a: 'It overlays till data onto the video, letting you search directly for a void, refund or no-sale and see the matching footage. For any shop with cash handling and several staff, it is the fastest way to resolve losses.' },
       { q: 'Can I watch several branches at once?', a: 'Yes. Multiple shops can be viewed in one app, each with its own recorder, so an owner can check every branch from a single screen.' },
@@ -470,8 +470,8 @@ export const LANDING_PAGES: LandingPage[] = [
     ],
     covered: [
       { title: 'Grease and heat resistant', desc: 'Kitchen cameras in sealed housings that can be wiped down. Standard cameras fog and fail within months above a cook line.' },
-      { title: 'Food-safety evidence', desc: 'Footage supporting Dubai Municipality food-safety records, and a clear answer if a customer complaint escalates.' },
-      { title: 'SIRA compliant', desc: 'F&B premises are SIRA-regulated. Specification, drawings and submission are handled as part of the installation.' },
+      { title: 'Food-safety evidence', desc: 'Kitchen footage that supports your own food-safety checks, and a clear answer if a customer complaint escalates.' },
+      { title: 'SIRA compliant', desc: 'SIRA has published CCTV requirements for restaurants. We design to them and handle the drawings and application.' },
       { title: 'Installed overnight', desc: 'Cabling and mounting done after close or before opening, so you never lose a service.' },
     ],
     faqs: [
@@ -616,7 +616,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { icon: 'camera', title: 'Camera type', desc: '2MP for general coverage, 4–5MP for faces and plates, 4K for large areas, PTZ and ANPR for car parks and gates.' },
       { icon: 'disk', title: 'Recorder & storage', desc: 'NVR size and hard drive capacity are set by camera count and the retention you need: 31 days for SIRA premises.' },
       { icon: 'settings', title: 'Cabling', desc: 'Concealed cabling in a finished building costs more than exposed or new-build runs, and is often 30–40% of the job.' },
-      { icon: 'shield', title: 'SIRA approval', desc: 'Commercial and regulated premises need SIRA-compliant design and approval, which adds a fee scaled to system size.' },
+      { icon: 'shield', title: 'SIRA approval', desc: 'Businesses and buildings covered by SIRA need approval for the system, which adds a cost scaled to system size.' },
       { icon: 'phone', title: 'Remote viewing', desc: 'App setup on your phones is included, so you can view live and recorded footage from anywhere.' },
       { icon: 'check', title: 'Fixed, itemised quote', desc: 'Every camera, cable run and recorder is listed with its price, so you can compare quotes like for like.' },
     ],

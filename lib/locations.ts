@@ -23,7 +23,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['Marina', 'DM'],
     shortDesc: 'SIRA-approved CCTV installation for Dubai Marina apartments, penthouses, and waterfront villas',
     intro:
-      'Dubai Marina is one of the densest high-rise communities in the UAE, with thousands of apartments, retail outlets along Marina Walk, and tower car parks that all require professional CCTV coverage. Most residents are tenants in serviced apartments and short-term holiday lets — which means landlords prioritise discreet, vandal-resistant dome cameras and lobby/lift coverage that satisfies SIRA without disturbing aesthetics. Our SIRA-approved engineers install Marina-specific systems daily, working closely with building security teams, FM companies, and Owners Associations to deliver compliant installations that pass first-time DBD/SIRA inspection.',
+      'Dubai Marina is one of the densest high-rise communities in the UAE, with thousands of apartments, retail outlets along Marina Walk, and tower car parks that all require professional CCTV coverage. Most residents are tenants in serviced apartments and short-term holiday lets — which means landlords prioritise discreet, vandal-resistant dome cameras and lobby/lift coverage that satisfies SIRA without disturbing aesthetics. Our SIRA-approved engineers install Marina-specific systems daily, working closely with building security teams, FM companies, and Owners Associations to agree access, cabling routes and permits before work starts.',
     propertyMix: 'high-rise apartments, penthouses, Marina Walk retail, JBR townhouses',
     commonProperties: [
       { type: '1-2BR Apartment', cameras: '2-4', price: 'AED 1,800 – 4,500' },
@@ -98,7 +98,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['Downtown', 'Burj Khalifa District'],
     shortDesc: 'CCTV installation for Downtown Dubai apartments, Burj Khalifa, Old Town, and DIFC-adjacent commercial properties',
     intro:
-      'Downtown Dubai covers some of the most security-conscious addresses in the Emirate — Burj Khalifa, the Address residences, Old Town, Boulevard towers, and the commercial spine running into DIFC. CCTV here must satisfy both SIRA residential compliance and (for any office or retail unit) Dubai Civil Defence integration with the building life-safety system. Our team handles both. We complete Downtown installations in carefully scheduled out-of-hours slots to minimise disruption to neighbours and have standing approval letters with most major Emaar-managed properties.',
+      'Downtown Dubai covers some of the most security-conscious addresses in the Emirate — Burj Khalifa, the Address residences, Old Town, Boulevard towers, and the commercial spine running into DIFC. The rules depend on the property: SIRA sets CCTV requirements for towers, hotels, malls and some businesses, and building managers have their own permit rules. We check both before work starts. We complete Downtown installations in carefully scheduled out-of-hours slots to minimise disruption to neighbours and have standing approval letters with most major Emaar-managed properties.',
     propertyMix: 'luxury apartments, branded residences, Old Town townhouses, retail boulevards',
     commonProperties: [
       { type: '1-2BR Apartment', cameras: '2-4', price: 'AED 2,000 – 5,000' },
@@ -125,7 +125,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Is CCTV mandatory for retail units on Mohammed Bin Rashid Boulevard?',
-        a: 'Yes. All Downtown retail and F&B premises must have a SIRA-compliant CCTV system with 30+ days of footage retention. Inspections are routine — we install systems sized to pass first-time inspection and handle the renewal documentation.',
+        a: 'It depends on what you sell. SIRA sets CCTV requirements for some shops, such as jewellery shops, pharmacies and large stores, and has published requirements for restaurants. Covered premises must keep at least 31 days of recording. We check your licensed activity during the free survey and handle the application if one is needed.',
       },
     ],
   },
@@ -272,7 +272,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Can JBR Walk restaurants get a full SIRA-compliant POS-linked CCTV system?',
-        a: 'Yes. We integrate cameras over each POS station so the footage timeline syncs with the till transaction log. Useful for staff training, dispute resolution, and SIRA F&B compliance which requires camera coverage at all till points.',
+        a: 'Yes. We integrate cameras over each POS station so the footage timeline syncs with the till transaction log. Useful for staff training, dispute resolution, and SIRA F&B compliance which asks for a camera view of the cash desk.',
       },
     ],
   },
@@ -282,7 +282,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['BB'],
     shortDesc: 'SIRA-approved CCTV installation for Business Bay offices, towers, apartments, and Bay Square retail',
     intro:
-      'Business Bay is Dubai\'s densest commercial-residential mixed-use district, with hundreds of towers, Bay Square retail, and the Canal-front developments. CCTV demand here is split between office tenants needing DCD-compliant systems, retail outlets needing SIRA-approved coverage for shop fronts and stockrooms, and apartment owners wanting basic 2-3 camera coverage with remote viewing. We complete dozens of Business Bay installations every month and have approved-contractor status with several major tower management companies, which means faster NOC turnaround and out-of-hours installation slots.',
+      'Business Bay is Dubai\'s densest commercial-residential mixed-use district, with hundreds of towers, Bay Square retail, and the Canal-front developments. CCTV demand here is split between office tenants covering entrances, reception and server rooms, retail outlets covering shop fronts and stockrooms, and apartment owners wanting basic 2-3 camera coverage with remote viewing. We complete dozens of Business Bay installations every month and have approved-contractor status with several major tower management companies, which means faster NOC turnaround and out-of-hours installation slots.',
     propertyMix: 'office towers, mixed-use apartments, Bay Square retail, Canal-front F&B',
     commonProperties: [
       { type: 'Office Suite (small)', cameras: '4-8', price: 'AED 4,500 – 10,000' },
@@ -305,7 +305,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'Does my Business Bay office CCTV need to integrate with the building fire panel?',
-        a: 'For most BB towers, yes — Dubai Civil Defence requires CCTV to be fail-safe under fire alarm conditions. We supply DCD-compliant systems and coordinate the wiring through the tower\'s FM team. The integration cost is typically AED 1,500-3,500 depending on system size.',
+        a: 'Not always. It depends on your tower\'s fit-out rules, so ask the building management before work starts. If they ask for it, we coordinate the wiring with the tower\'s FM team. The integration cost is typically AED 1,500-3,500 depending on system size.',
       },
       {
         q: 'Can I install CCTV in a Business Bay co-working space?',
@@ -468,7 +468,7 @@ export const LOCATIONS: LocationData[] = [
     name: 'City Walk',
     shortDesc: 'CCTV installation for City Walk apartments, retail outlets, La Mer-adjacent properties, and F&B premises',
     intro:
-      'City Walk is the Meraas-designed urban district running off Al Wasl Road, combining boutique apartments, street-level retail, premium F&B, and Coca-Cola Arena. Residents and retail tenants both require SIRA-compliant CCTV with discreet, well-finished installations to match the district\'s architectural standards. We have completed numerous City Walk installations including retail outlets that operate during peak tourist hours and need POS-linked camera systems.',
+      'City Walk is the Meraas-designed urban district running off Al Wasl Road, combining boutique apartments, street-level retail, premium F&B, and Coca-Cola Arena. Residents and retail tenants usually want discreet, well-finished cameras that suit the district\'s design. We have completed numerous City Walk installations including retail outlets that operate during peak tourist hours and need POS-linked camera systems.',
     propertyMix: 'low-rise apartments, retail outlets, F&B premises, hotel residences',
     commonProperties: [
       { type: '1-2BR Apartment', cameras: '2-4', price: 'AED 2,000 – 4,800' },
@@ -986,7 +986,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['Jumeirah Lake Towers'],
     shortDesc: 'CCTV installation for JLT offices, apartments, retail units, and DMCC-licensed companies',
     intro:
-      'Jumeirah Lake Towers (JLT) houses thousands of DMCC-licensed businesses and apartment residents across 80+ towers. CCTV demand is split between office tenants (often DMCC-mandated for certain licence types), retail outlets at cluster ground floors, and apartment owners. DMCC has its own technical standards for office CCTV which we are familiar with — we have completed installs for dozens of DMCC-licensed businesses including trading, consulting, and recruitment firms.',
+      'Jumeirah Lake Towers (JLT) houses thousands of DMCC-licensed businesses and apartment residents across 80+ towers. CCTV demand is split between office tenants, retail outlets at cluster ground floors, and apartment owners. We check any DMCC and building permit rules before we design the system, and have completed installs for dozens of DMCC-licensed businesses including trading, consulting, and recruitment firms.',
     propertyMix: 'office towers, residential apartments, retail and F&B',
     commonProperties: [
       { type: 'Studio / 1BR Apartment', cameras: '2-3', price: 'AED 1,600 – 3,500' },
@@ -994,14 +994,14 @@ export const LOCATIONS: LocationData[] = [
       { type: 'Cluster Retail / F&B', cameras: '6-12', price: 'AED 7,000 – 16,000' },
     ],
     subCommunities: ['Cluster A-Z', 'Almas Tower', 'Jumeirah Bay X1-X3', 'Goldcrest', 'Lake Terrace'],
-    localAngle: 'DMCC has separate technical requirements for CCTV — we know the spec and supply compliant kit.',
-    popularServices: ['CCTV Cameras', 'SIRA Approval', 'DMCC Compliance', 'Access Control'],
+    localAngle: 'Offices in JLT may need a permit from DMCC or the tower before cabling starts — we check this during the survey.',
+    popularServices: ['CCTV Cameras', 'SIRA Approval', 'DMCC Permit Support', 'Access Control'],
     nearbyAreaSlugs: ['dubai-marina', 'the-greens', 'al-barsha', 'barsha-heights'],
     keywords: [
       'CCTV installation JLT',
       'Jumeirah Lake Towers CCTV',
       'JLT office CCTV',
-      'DMCC compliant CCTV',
+      'DMCC office CCTV',
       'JLT apartment CCTV',
       'Cluster F CCTV',
       'JLT retail CCTV',
@@ -1009,7 +1009,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'Does my DMCC-licensed office in JLT need DMCC-specific CCTV?',
-        a: 'Some licence types (e.g. precious metals, trading) require specific camera coverage of stockrooms and till areas. We check your licence requirements during the survey and supply a system that meets them.',
+        a: 'It depends on your activity. SIRA has specific requirements for businesses that make or sell precious metals and gemstones, including their offices. For other activities, check with DMCC and SIRA. We go through your licensed activity during the survey and design the system around the rules that apply.',
       },
       {
         q: 'Can you install CCTV in a JLT cluster retail unit during business hours?',
@@ -1245,7 +1245,7 @@ export const LOCATIONS: LocationData[] = [
     name: 'Karama',
     shortDesc: 'CCTV installation for Karama apartments, retail shops, restaurants, and Mideatek-local properties',
     intro:
-      'Karama is our home neighbourhood — Mideatek\'s head office is on Offices Land Building, first floor. This makes Karama our fastest-response area: same-day surveys are routine, and we often complete installations within 24 hours of enquiry. Property mix is dense: low-rise apartments, retail shops, restaurants, and small offices. SIRA requirements are particularly enforced on F&B premises here.',
+      'Karama is our home neighbourhood — Mideatek\'s head office is on Offices Land Building, first floor. This makes Karama our fastest-response area: same-day surveys are routine, and we often complete installations within 24 hours of enquiry. Property mix is dense: low-rise apartments, retail shops, restaurants, and small offices. SIRA has published CCTV requirements for restaurants, and we can check yours against them.',
     propertyMix: 'low-rise apartments, retail shops, restaurants, small offices',
     commonProperties: [
       { type: 'Studio / 1BR Apartment', cameras: '2-3', price: 'AED 1,400 – 3,000' },
@@ -1272,7 +1272,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Is restaurant CCTV mandatory in Karama?',
-        a: 'Yes — all F&B premises in Dubai require SIRA-compliant CCTV with at least 31 days storage. We have a dedicated restaurant CCTV package covering till areas, kitchen entries, and customer areas.',
+        a: 'SIRA has published security requirements for restaurants in Dubai, and they include CCTV with at least 31 days of recording. Confirm with SIRA how they apply to a small café or kiosk. We have a dedicated restaurant CCTV package covering till areas, kitchen entries, and customer areas.',
       },
     ],
   },
@@ -1289,7 +1289,7 @@ export const LOCATIONS: LocationData[] = [
       { type: 'Restaurant / Cafe', cameras: '6-10', price: 'AED 5,500 – 12,500' },
     ],
     subCommunities: ['Meena Bazaar', 'Al Fahidi / Bastakiya', 'Al Ghubaiba', 'Al Mankhool', 'Al Hamriya', 'Al Raffa'],
-    localAngle: 'Gold shops need camera coverage of the safe room and every display vitrine — we know the SIRA spec for jewellery retail.',
+    localAngle: 'Gold shops need camera coverage of the entrance, display tables, cashier desk and safe — we work from SIRA\'s list for jewellery shops.',
     popularServices: ['CCTV Cameras', 'SIRA Approval', 'Jewellery Shop CCTV', 'Restaurant POS Integration'],
     nearbyAreaSlugs: ['deira', 'karama', 'al-quoz', 'jumeirah'],
     keywords: [
@@ -1304,7 +1304,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'What CCTV do I need for a Meena Bazaar gold shop?',
-        a: 'SIRA mandates: camera coverage of every display, safe room cameras (visible to customer area), entry/exit cameras with face recognition resolution, 30+ days storage, and tamper alerts. We design jewellery-shop CCTV systems that pass SIRA inspection first time.',
+        a: 'SIRA\'s 2025 manual asks for cameras at the entrances, display and inspection tables, cashier and reception desks, the safe, and the inside of the shop. Shops outside malls and buildings also need a camera on the external area. Recordings must be kept for at least 31 days. An alarm system with panic buttons, approved locks and 30 minutes of backup power are also on the list. We check your shop against it during the survey.',
       },
       {
         q: 'Can you install CCTV at a Bastakiya heritage property?',
@@ -1317,7 +1317,7 @@ export const LOCATIONS: LocationData[] = [
     name: 'Deira',
     shortDesc: 'CCTV installation for Deira gold souk, spice market, low-rise apartments, and Naif retail',
     intro:
-      'Deira covers the gold souk, spice souk, Naif retail district, and a dense mix of low-rise apartments and offices. Similar to Bur Dubai but with even more high-density retail — gold shops, electronics retailers, and money exchanges. SIRA enforcement here is strict, particularly for any premises holding high-value stock. We have completed many Deira gold-shop and electronics-retailer CCTV installations.',
+      'Deira covers the gold souk, spice souk, Naif retail district, and a dense mix of low-rise apartments and offices. Similar to Bur Dubai but with even more high-density retail — gold shops, electronics retailers, and money exchanges. SIRA has specific camera and alarm requirements for gold shops and money exchanges. We have completed many Deira gold-shop and electronics-retailer CCTV installations.',
     propertyMix: 'gold souks, retail shops, low-rise apartments, money exchanges',
     commonProperties: [
       { type: 'Apartment (1-2BR)', cameras: '2-3', price: 'AED 1,400 – 3,200' },
@@ -1325,7 +1325,7 @@ export const LOCATIONS: LocationData[] = [
       { type: 'Money Exchange', cameras: '6-10', price: 'AED 6,500 – 13,000' },
     ],
     subCommunities: ['Gold Souk', 'Spice Souk', 'Naif', 'Al Rigga', 'Al Muteena', 'Hor Al Anz', 'Al Murar'],
-    localAngle: 'Deira gold souk shops need specific till-area and safe-room camera placements to pass SIRA inspection.',
+    localAngle: 'Deira gold souk shops need cameras on the entrance, display tables, cashier desk and safe under SIRA\'s 2025 manual.',
     popularServices: ['CCTV Cameras', 'SIRA Approval', 'Gold Souk Compliance', 'Cash Handling Coverage'],
     nearbyAreaSlugs: ['bur-dubai', 'karama', 'al-quoz', 'mirdif'],
     keywords: [
@@ -1340,11 +1340,11 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'What does SIRA require for a Deira gold souk shop?',
-        a: 'Coverage of every customer-facing display, safe room and cash room, entry/exit cameras at customer-counting density, tamper alerts on the NVR, and 31-day minimum storage. Inspection is rigorous — we design to pass first time.',
+        a: 'SIRA\'s 2025 manual lists cameras at the entrances, display and inspection tables, cashier and reception desks, the safe, and the inside of the shop. Shops outside malls and buildings also need a camera on the external area. It also asks for at least 31 days of recording, an alarm system with panic buttons, approved locks and 30 minutes of backup power. We go through the list with you during the survey.',
       },
       {
         q: 'Can you install CCTV at a money exchange in Deira?',
-        a: 'Yes — and the regulatory requirements are even tighter than gold shops. Central Bank UAE has its own standards plus SIRA. We provide compliant systems and handle both submissions.',
+        a: 'Yes. SIRA\'s manual has a chapter for financial institutions. It covers cameras at entrances, cashier desks and safes, at least 31 days of recording (75 days for ATM cameras), an alarm system and a security guard during working hours. Check with the Central Bank for any rules of its own. We handle the SIRA application for you.',
       },
     ],
   },
@@ -1436,7 +1436,7 @@ export const LOCATIONS: LocationData[] = [
       { type: 'Labour Accommodation Block', cameras: '12-30', price: 'AED 14,000 – 32,000' },
     ],
     subCommunities: ['DIP 1', 'DIP 2', 'Green Community DIP', 'Schools area', 'Industrial sectors'],
-    localAngle: 'DIP warehouses typically need ANPR at gates, 16-32 internal cameras, and 60-90 day NVR storage to meet insurance requirements.',
+    localAngle: 'DIP warehouses typically need ANPR at gates, 16-32 internal cameras, and storage for at least 31 days, or 60-90 days if you want longer to settle stock disputes.',
     popularServices: ['CCTV Cameras', 'ANPR Gate Cameras', 'Warehouse Coverage', 'Long-Storage NVR'],
     nearbyAreaSlugs: ['jebel-ali', 'al-quoz', 'discovery-gardens', 'mudon'],
     keywords: [
@@ -1451,7 +1451,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'What does a 20,000 sqft DIP warehouse CCTV system cost?',
-        a: 'Typically AED 22,000 – 35,000 for 20-32 cameras covering perimeter, gates (with ANPR), all loading bays, and major aisles. Long-storage 8TB NVR for 60-90 day retention. Insurance often requires this spec.',
+        a: 'Typically AED 22,000 – 35,000 for 20-32 cameras covering perimeter, gates (with ANPR), all loading bays, and major aisles. Long-storage 8TB NVR for 60-90 day retention. SIRA\'s minimum for covered warehouses is 31 days; ask your insurer if they want more.',
       },
       {
         q: 'Do you install CCTV at labour accommodations in DIP?',
@@ -1466,7 +1466,7 @@ export const LOCATIONS: LocationData[] = [
     aliases: ['JAFZA', 'Jebel Ali Free Zone'],
     shortDesc: 'CCTV installation for Jebel Ali warehouses, JAFZA offices, port-adjacent properties, and Jebel Ali Village',
     intro:
-      'Jebel Ali covers the port area, JAFZA free zone (one of the world\'s largest free zones), Jebel Ali Village residential, and Discovery Gardens border. CCTV demand is dominated by JAFZA warehouses and offices — and JAFZA has its own technical standards for CCTV separate from SIRA. We are familiar with both frameworks and submit the correct documentation per the property\'s zoning.',
+      'Jebel Ali covers the port area, JAFZA free zone (one of the world\'s largest free zones), Jebel Ali Village residential, and Discovery Gardens border. CCTV demand is dominated by JAFZA warehouses and offices — where permit rules can differ from the rest of Dubai. We check what applies to your unit and prepare the documents.',
     propertyMix: 'warehouses, port-area facilities, free-zone offices, residential village',
     commonProperties: [
       { type: 'JAFZA Office', cameras: '6-14', price: 'AED 6,500 – 14,500' },
@@ -1474,8 +1474,8 @@ export const LOCATIONS: LocationData[] = [
       { type: 'Jebel Ali Village Villa', cameras: '6-10', price: 'AED 6,000 – 12,000' },
     ],
     subCommunities: ['JAFZA North', 'JAFZA South', 'Jebel Ali Village', 'Industrial Area 1-4', 'Port-adjacent'],
-    localAngle: 'JAFZA has its own NOC and technical standards — separate from Dubai Municipality SIRA. We handle both submissions.',
-    popularServices: ['CCTV Cameras', 'JAFZA Compliance', 'Warehouse Coverage', 'Free-Zone Documentation'],
+    localAngle: 'Work inside JAFZA may need a free zone permit as well as SIRA approval — we check both before work starts.',
+    popularServices: ['CCTV Cameras', 'JAFZA Permit Support', 'Warehouse Coverage', 'Free-Zone Documentation'],
     nearbyAreaSlugs: ['dip', 'discovery-gardens', 'al-furjan', 'jvt'],
     keywords: [
       'CCTV installation Jebel Ali',
@@ -1489,7 +1489,7 @@ export const LOCATIONS: LocationData[] = [
     uniqueFaqs: [
       {
         q: 'Does JAFZA have its own CCTV requirements?',
-        a: 'Yes. JAFZA Authority issues its own NOCs and has technical specifications separate from Dubai Police SIRA. For premises inside JAFZA we submit through their portal. For Jebel Ali Village and other non-free-zone areas, standard SIRA process applies.',
+        a: 'JAFZA may ask for its own permit before work starts, so check with the free zone for your unit. SIRA\'s manual also sets camera requirements for warehouses. We confirm both during the survey and prepare the documents.',
       },
       {
         q: 'Can you install CCTV at a port-adjacent facility?',
@@ -1529,7 +1529,7 @@ export const LOCATIONS: LocationData[] = [
       },
       {
         q: 'Can you install CCTV at an automotive showroom in Al Quoz?',
-        a: 'Yes — automotive showrooms need wide-angle cameras for the showroom floor, dedicated stock-area cameras, and entry/exit cameras with ANPR for the service bay. Insurance often dictates the spec.',
+        a: 'Yes — automotive showrooms need wide-angle cameras for the showroom floor, dedicated stock-area cameras, and entry/exit cameras with ANPR for the service bay. Ask your insurer if they have any camera conditions, and we will design to them.',
       },
     ],
   },

@@ -116,7 +116,7 @@ const vsHikvision = [
 const whyMideatek = [
   { title: 'Certified Dahua Installer', desc: 'Our engineers are Dahua-certified with product training on WizSense, WizMind, and HDCVI systems. We install to manufacturer specifications for full warranty compliance.' },
   { title: 'Authorised Dahua Reseller', desc: 'We supply genuine Dahua products through authorised UAE distribution. We do not sell grey-market or counterfeit Dahua products, which are common in Dubai retail and online markets.' },
-  { title: 'SIRA Compliance Included', desc: 'Dahua systems installed by Mideatek include full SIRA documentation, technical drawings, and regulatory submission. Certificate typically issued within 48–72 hours for standard residential and commercial projects.' },
+  { title: 'SIRA Application Handled', desc: 'Where your property needs SIRA approval, we prepare the technical drawings and documents and submit the application for you.' },
   { title: 'Ideal for Dubai Villas', desc: 'Dahua WizSense is our most-specified camera for Dubai villa owners — active deterrence (strobe + siren) means potential intruders see and hear a visible warning before any incident escalates.' },
   { title: 'AMC & 24/7 Support', desc: 'Annual Maintenance Contracts for Dahua systems include firmware updates, preventive cleaning, health checks, and priority response time. Optional extended hardware coverage available.' },
   { title: 'HDCVI Upgrade Specialists', desc: 'If you have existing analogue coaxial cabling, we can upgrade to Dahua HDCVI HD or 4K resolution without rewiring — typically saving 40-60% versus a full IP camera replacement project.' },

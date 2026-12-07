@@ -22,6 +22,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'How much does CCTV installation cost in Dubai? Complete 2025 price breakdown — from AED 1,500 for a home system to AED 50,000+ for commercial projects. Includes camera types, NVR, cabling, and SIRA fees.',
     category: 'CCTV',
     date: '2025-05-01',
+    updated: '2026-12-07',
     readTime: '8 min read',
     keywords: ['CCTV installation cost Dubai', 'CCTV price Dubai 2025', 'how much CCTV Dubai', 'CCTV camera price UAE'],
     content: `
@@ -72,7 +73,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>5. SIRA Approval Fees</h3>
-<p>All CCTV installations in Dubai require <strong>SIRA (Security Industry Regulatory Agency) approval</strong>. Only SIRA-approved companies like Mideatek can handle this process. SIRA fees vary by project size:</p>
+<p>Every CCTV system in Dubai must be installed by a company licensed by <strong>SIRA (Security Industry Regulatory Agency)</strong>. Approval of the system itself is needed in the <a href="/blog/sira-approval-cctv-dubai-guide-2025">sectors and buildings SIRA covers</a>, not in every private home. Where approval applies, the cost varies by project size. As a guide:</p>
 <ul>
   <li>Residential (up to 8 cameras): AED 500–1,000</li>
   <li>Commercial (8–32 cameras): AED 1,000–3,000</li>
@@ -102,7 +103,7 @@ export const blogPosts: BlogPost[] = [
 <ol>
   <li><strong>Always get a site survey first</strong> — Accurate quotes require measuring cable runs and assessing camera positions. Any company quoting without a site visit is guessing.</li>
   <li><strong>Ask for an itemised quotation</strong> — Camera model, NVR model, cable type, labour, and SIRA fees should all be listed separately.</li>
-  <li><strong>Choose a SIRA-approved installer</strong> — Only SIRA-approved companies can legally install CCTV in Dubai. Using an unapproved installer means your system is non-compliant and you could face fines.</li>
+  <li><strong>Choose a SIRA-approved installer</strong> — Only companies licensed by SIRA can legally install CCTV in Dubai, and customers are not allowed to hire an unlicensed one. Ask to see the licence before you pay.</li>
   <li><strong>Ask about warranty</strong> — All Mideatek installations include a minimum 1-year warranty on equipment and labour.</li>
 </ol>
 
@@ -496,6 +497,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Not all CCTV cameras are the same. This guide explains every camera type available in Dubai — dome, bullet, PTZ, ANPR, fisheye, and thermal — and which one is right for your property.',
     category: 'CCTV',
     date: '2025-05-15',
+    updated: '2026-12-07',
     readTime: '9 min read',
     keywords: ['CCTV camera types Dubai', 'dome camera Dubai', 'bullet camera UAE', 'PTZ camera Dubai', 'ANPR camera Dubai', 'fisheye camera Dubai', 'thermal camera UAE'],
     content: `
@@ -553,7 +555,7 @@ export const blogPosts: BlogPost[] = [
 <p>Large open areas such as hotel pool decks, stadium concourses, port terminals, Dubai Mall common areas, construction sites, and anywhere a human operator needs to actively monitor and respond to incidents.</p>
 
 <h2>4. ANPR Cameras — Automatic Number Plate Recognition</h2>
-<p>ANPR (Automatic Number Plate Recognition) cameras are specialist cameras designed specifically to capture and read vehicle number plates — even at speed, in poor lighting, and at challenging angles. In Dubai, they are mandatory for SIRA-compliant gate barrier and car park management systems.</p>
+<p>ANPR (Automatic Number Plate Recognition) cameras are specialist cameras designed specifically to capture and read vehicle number plates — even at speed, in poor lighting, and at challenging angles. SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> requires number-plate cameras at the vehicle entrances of many sites, including commercial buildings, villa complexes and warehouses.</p>
 
 <h3>Key Features</h3>
 <ul>
@@ -564,7 +566,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>Best For</h3>
-<p>Residential compounds, commercial car parks, hotel car parks, industrial gates, and any vehicle access point. Required for SIRA-compliant parking management systems in Dubai.</p>
+<p>Residential compounds, commercial car parks, hotel car parks, industrial gates, and any vehicle access point. Where SIRA asks for an ANPR system, the system must be one it has approved.</p>
 
 <h2>5. Fisheye / 360° Cameras — Zero Blind Spots</h2>
 <p>Fisheye cameras use ultra-wide-angle lenses (typically 180°–360°) to capture an entire room or area in a single camera. The curved image is "de-warped" by software into multiple usable views — providing corridor, quad, PTZ, and panorama modes from one camera.</p>
@@ -616,25 +618,26 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'With hundreds of CCTV companies in Dubai, how do you find one you can trust? This guide explains the 7 questions to ask before hiring any CCTV installer in Dubai — and the red flags to avoid.',
     category: 'CCTV',
     date: '2025-05-18',
+    updated: '2026-12-07',
     readTime: '7 min read',
     keywords: ['best CCTV company Dubai', 'how to choose CCTV company Dubai', 'CCTV installer Dubai', 'SIRA approved CCTV installer', 'CCTV company UAE'],
     content: `
 <h2>Why Choosing the Right CCTV Company in Dubai Matters</h2>
 <p>A poorly installed CCTV system doesn't just waste money — it creates a <em>false sense of security</em>. Cameras with blind spots, poor-quality recording, or systems installed by non-SIRA-approved companies can leave you legally exposed and completely unprotected when you need the footage most.</p>
-<p>With over 400 SIRA-approved CCTV companies in Dubai, and hundreds more operating without approval, knowing how to choose the right one is essential. This guide gives you the exact framework our clients use to evaluate any CCTV company before signing a contract.</p>
+<p>Many companies offer CCTV installation in Dubai, so it helps to know how to compare them. This guide gives you the exact framework our clients use to evaluate any CCTV company before signing a contract.</p>
 
 <h2>1. Verify SIRA Approval First — Non-Negotiable</h2>
-<p>This is the single most important check. In Dubai, it is <strong>illegal</strong> to install CCTV without using a SIRA (Security Industry Regulatory Agency) approved company. Any company that cannot immediately provide their current SIRA approval certificate should be disqualified — no exceptions.</p>
+<p>This is the single most important check. In Dubai, a company must be licensed by SIRA (Security Industry Regulatory Agency) to install security systems, and customers are <strong>not allowed</strong> to hire one that is not. If a company cannot show you a current SIRA licence, choose another.</p>
 
 <h3>How to Verify SIRA Approval</h3>
 <ul>
-  <li>Ask for the company's SIRA licence number and approval certificate</li>
-  <li>Verify directly on the SIRA online portal (sira.gov.ae)</li>
-  <li>Check that the approval is current (not expired)</li>
+  <li>Ask for a copy of the company's SIRA licence and its number</li>
+  <li>If you have any doubt, contact SIRA (<a href="https://www.sira.gov.ae" target="_blank" rel="noopener">sira.gov.ae</a>) and ask them to confirm it</li>
+  <li>Check the expiry date. Company licences last one year</li>
   <li>Confirm the approval covers CCTV installation specifically (not just guards or alarms)</li>
 </ul>
 
-<p><strong>Red flag:</strong> Any company that says "SIRA approval is optional" or "we can get approval after installation" is both incorrect and operating outside the law.</p>
+<p><strong>Red flag:</strong> Be careful with any company that says it does not need a SIRA licence. If your business is in a sector SIRA covers, also be careful with "we can get approval after installation", because approval must come first.</p>
 
 <h2>2. Ask for a Free Site Survey — and Evaluate the Survey Quality</h2>
 <p>Every reputable CCTV company in Dubai offers a free site survey before providing a quotation. The survey is not just a formality — it is how a competent company designs your system. The quality of the survey tells you everything about the company's competence.</p>
@@ -981,7 +984,6 @@ export const blogPosts: BlogPost[] = [
   <li>Minimum 31 days of recording storage for SIRA-regulated premises</li>
   <li>Installation by a SIRA-approved company only</li>
   <li>SIRA approval before the system is installed and used</li>
-  <li>Remote access capability for Dubai Police upon request</li>
 </ul>
 
 <h2>CCTV Installation Cost in Dubai Marina</h2>
@@ -1080,6 +1082,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Professional CCTV installation guide for Business Bay, Dubai. Office buildings, hotel apartments, residential towers and retail units. SIRA approved. Free site survey.',
     category: 'CCTV',
     date: '2026-05-05',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['CCTV installation Business Bay', 'CCTV Business Bay Dubai', 'office CCTV Business Bay', 'SIRA CCTV Business Bay', 'security camera Business Bay Dubai'],
     content: `
@@ -1094,7 +1097,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Business Bay Property Types and CCTV Requirements</h2>
 
 <h3>Commercial Office Towers</h3>
-<p>Business Bay's commercial towers — including Bay Square, Aspect Tower, Ontario Tower, and dozens of others — require comprehensive CCTV covering lobbies, lifts, stairwells, car parks, and office floors. Requirements are driven by both SIRA regulations and corporate security policies.</p>
+<p>Business Bay's commercial towers — including Bay Square, Aspect Tower, Ontario Tower, and dozens of others — need CCTV covering lobbies, lifts, stairs, corridors and car parks. SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> has a section for multi-storey commercial buildings that lists these areas. Cameras inside a tenant's own office usually depend on the tenant's activity and security policy.</p>
 <ul>
   <li><strong>Ground floor lobby</strong>: 4MP dome cameras with WDR for high-contrast lighting, PTZ for wide lobby areas</li>
   <li><strong>Lifts and stairwells</strong>: 2MP fisheye cameras for complete coverage with one unit per lift</li>
@@ -1105,22 +1108,21 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>Hotel Apartments and Serviced Residences</h3>
-<p>Business Bay has a high concentration of hotel apartments and serviced residences (The Oberoi, Damac Maison, Paramount Hotel, etc.). These require CCTV for common areas, car parks, pool decks, gym facilities, and all guest-facing areas — with footage available to Dubai Police on request.</p>
+<p>Business Bay has a high concentration of hotel apartments and serviced residences (The Oberoi, Damac Maison, Paramount Hotel, etc.). SIRA has separate requirements for hotels. Plan coverage for entrances, reception, common areas, car parks, pool decks and gym entrances.</p>
 
 <h3>Residential Towers</h3>
 <p>Business Bay residential towers (Aykon City, Damac Towers, etc.) require building management CCTV for lobbies, podium floors, car parks, and service areas. Individual unit owners also increasingly install apartment-level cameras for personal security.</p>
 
 <h3>Canal-Facing Retail</h3>
-<p>Business Bay's growing waterfront retail and F&B strip on the canal walk requires SIRA-compliant CCTV covering indoor dining areas, outdoor terraces, and entrance points.</p>
+<p>Business Bay's growing waterfront retail and F&B strip on the canal walk needs cameras at entrances, cash desks, indoor seating and terraces. SIRA has published <a href="/blog/restaurant-cctv-installation-dubai-guide-2026">CCTV requirements for restaurants</a>. For shops, the rules depend on the licensed activity.</p>
 
-<h2>SIRA and DCD Compliance in Business Bay</h2>
-<p>Business Bay falls under Dubai SIRA jurisdiction. Commercial properties also typically need to comply with Dubai Civil Defence (DCD) requirements, which may require CCTV integration with the building's fire and security systems. Key SIRA requirements for Business Bay commercial premises:</p>
+<h2>SIRA Requirements in Business Bay</h2>
+<p>The company that installs your CCTV must be licensed by SIRA. Your building manager may also have rules for permits, cabling and work near fire systems, so ask before work starts. For buildings and businesses covered by SIRA's requirements, the main points are:</p>
 <ul>
   <li>Minimum 1080p (2MP) resolution; 4MP recommended for commercial premises</li>
   <li>Minimum 31 days recording; some activities need longer</li>
   <li>24/7 recording with time-stamped footage</li>
-  <li>SIRA technical drawings and submission before installation</li>
-  <li>Remote access capability for Dubai Police</li>
+  <li>SIRA approval before the system is installed and used</li>
 </ul>
 
 <h2>CCTV Cost in Business Bay</h2>
@@ -1213,6 +1215,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Complete guide to CCTV for warehouses in Dubai. Covers camera placement, outdoor perimeter security, ANPR, loading bay surveillance, Al Quoz and Jebel Ali warehouses, costs and SIRA compliance.',
     category: 'CCTV',
     date: '2026-05-09',
+    updated: '2026-12-07',
     readTime: '7 min read',
     keywords: ['warehouse CCTV Dubai', 'CCTV installation warehouse UAE', 'warehouse security cameras Dubai', 'industrial CCTV Dubai', 'Al Quoz warehouse CCTV'],
     content: `
@@ -1265,16 +1268,30 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>NVR and Storage for Warehouses</h2>
-<p>Warehouses typically need 32–64 channel NVR systems with substantial storage. A 50-camera system recording 24/7 at 1080p requires approximately 20–30TB for 30 days of footage. We recommend a RAID-configured NVR in a dedicated server room or security cabinet for redundancy.</p>
+<p>Warehouses typically need 32–64 channel NVR systems with substantial storage. A 50-camera system recording 24/7 at 1080p requires approximately 20–30TB for a month of footage. We recommend a RAID-configured NVR in a dedicated server room or security cabinet for redundancy.</p>
 
 <h2>SIRA Compliance for Dubai Warehouses</h2>
-<p>All commercial and industrial properties in Dubai require SIRA-approved CCTV. For warehouses, SIRA requirements include:</p>
+<p>SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> (2025) has a chapter on warehouses. It applies to the activities SIRA lists, so confirm yours with SIRA or ask us during the survey. For general warehouses, it asks for cameras in these areas:</p>
+<table>
+  <thead><tr><th>Area</th><th>View SIRA asks for</th></tr></thead>
+  <tbody>
+    <tr><td>Entrances</td><td>Identification</td></tr>
+    <tr><td>Reception desks</td><td>Recognition</td></tr>
+    <tr><td>Vehicle entrances and exits</td><td>Number-plate recognition</td></tr>
+    <tr><td>Loading and unloading areas</td><td>Monitoring</td></tr>
+    <tr><td>Corridors</td><td>Detection</td></tr>
+    <tr><td>Inside the warehouse</td><td>Detection</td></tr>
+    <tr><td>Outside the warehouse</td><td>Detection</td></tr>
+  </tbody>
+</table>
+<p>The main technical points are:</p>
 <ul>
-  <li>Minimum 1080p (2MP) resolution; 4MP recommended for entrances and loading areas</li>
-  <li>31 days minimum recording</li>
-  <li>SIRA-approved installer and technical drawings</li>
-  <li>For JAFZA and DIP: additional free zone authority compliance may apply</li>
+  <li>Minimum 1080p (2MP) resolution. We recommend 4MP for entrances and loading areas</li>
+  <li>At least 31 days of recording. Self-storage facilities need 90 days</li>
+  <li>A system health monitoring service approved by SIRA</li>
+  <li>Installation by a company licensed by SIRA</li>
 </ul>
+<p>Warehouses for hazardous, valuable or tobacco goods have extra requirements, including SIRA-approved locks, and an alarm system unless the warehouse operates 24 hours. In a warehouse compound, the compound owner is responsible for the compound's cameras. Free zones such as JAFZA may have their own permit rules.</p>
 
 <h2>Warehouse CCTV Cost in Dubai</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
@@ -1385,11 +1402,13 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'How to set up CCTV for your Dubai office. Covers camera positions, how many cameras you need, SIRA compliance, access control integration, and costs for small, medium and large offices.',
     category: 'CCTV',
     date: '2026-05-13',
+    updated: '2026-12-07',
     readTime: '6 min read',
     keywords: ['office CCTV Dubai', 'CCTV installation office Dubai', 'commercial CCTV Dubai', 'office security cameras UAE', 'SIRA CCTV office Dubai'],
     content: `
-<h2>Office CCTV in Dubai — What the Law Requires and What You Actually Need</h2>
-<p>Commercial offices in Dubai are required by SIRA regulations to have a CCTV system installed and operational. Whether you occupy a single floor in a Business Bay tower or an entire office building in DIFC, a SIRA-compliant CCTV system is a legal requirement — and a practical one. Well-positioned office cameras deter theft, protect your staff, assist in HR investigations, and can provide critical evidence in the event of a security incident.</p>
+<h2>Is CCTV Mandatory for Offices in Dubai?</h2>
+<p><strong>It depends on the building and your activity.</strong> SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> (2025) sets CCTV requirements for multi-storey commercial buildings and for business centres, including shared offices. We found no separate chapter for an ordinary private office inside a tower, so confirm your licensed activity with SIRA. Whatever the answer, the company that installs your cameras must be licensed by SIRA.</p>
+<p>Many offices install CCTV by choice. Well-positioned office cameras deter theft, protect your staff, assist in HR investigations, and can provide critical evidence in the event of a security incident.</p>
 
 <div style="background:#EFF6FF;border-left:4px solid #1B3F7C;padding:18px 22px;border-radius:12px;margin:24px 0;">
 <p style="margin:0 0 6px;font-weight:700;color:#1B3F7C;">→ Get an office CCTV quote for your district</p>
@@ -1397,15 +1416,26 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <h2>SIRA Requirements for Office CCTV in Dubai</h2>
-<p>Under Dubai's SIRA regulations, all commercial premises — including offices — must:</p>
+<p>These are the main camera areas the manual lists:</p>
+<table>
+  <thead><tr><th>Multi-storey commercial building</th><th>Business centre</th></tr></thead>
+  <tbody>
+    <tr><td>Building entrances, and entrances from shops</td><td>Entrances</td></tr>
+    <tr><td>Main lobby and reception desks</td><td>Reception, cashier and customer service desks</td></tr>
+    <tr><td>Lift lobbies, stairs and inside lifts</td><td>Lift lobbies and stairs</td></tr>
+    <tr><td>Corridors and emergency exit doors between floors</td><td>Corridors and emergency exit doors between floors</td></tr>
+    <tr><td>Parking lanes, plus an approved number-plate system</td><td>Waiting halls</td></tr>
+    <tr><td>Outside walls of the building</td><td>Not listed</td></tr>
+  </tbody>
+</table>
+<p>Where the requirements apply, the system also needs:</p>
 <ul>
-  <li>Install CCTV using a SIRA-approved company only</li>
-  <li>Achieve minimum 2MP resolution (4MP recommended)</li>
-  <li>Keep recordings for a minimum of 31 days</li>
-  <li>Cover all entrance and exit points</li>
-  <li>Provide remote access to footage upon request by Dubai Police or SIRA</li>
+  <li>Minimum 1080p (2MP) resolution. We recommend 4MP</li>
+  <li>At least 31 days of recording</li>
+  <li>A system health monitoring service approved by SIRA</li>
+  <li>SIRA approval before the system is installed and used</li>
 </ul>
-<p>SIRA technical drawings must be submitted and approved before installation for all commercial properties. Mideatek handles this entire process — you do not need to manage any paperwork.</p>
+<p>We check what applies to your office during the survey. If approval is needed, we prepare the drawings and the application for you.</p>
 
 <h2>How Many Cameras Does an Office Need in Dubai?</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
@@ -1439,7 +1469,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Remote Monitoring for Office CCTV</h2>
 <p>Every Mideatek office CCTV system includes remote monitoring setup. The business owner, CEO, or security manager can view live and recorded footage from any device — phone, tablet, or laptop — from anywhere in the world. We set up the app and provide training during commissioning, and our 24/7 support team is available if you need help accessing footage at any time.</p>
 
-<p>Many office projects combine our <a href="/services/cctv-installation-dubai">CCTV installation service</a> with <a href="/services/access-control-systems">access control systems in Dubai</a> under one contract. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free office survey covering all major districts — DIFC, Business Bay, Downtown Dubai, JLT, Dubai Media City, Dubai Internet City, and Sheikh Zayed Road. We handle all SIRA paperwork and can install within 48 hours of approval.</p>
+<p>Many office projects combine our <a href="/services/cctv-installation-dubai">CCTV installation service</a> with <a href="/services/access-control-systems">access control systems in Dubai</a> under one contract. Call <a href="tel:+971545566456">+971 54 556 6456</a> for a free office survey covering all major districts — DIFC, Business Bay, Downtown Dubai, JLT, Dubai Media City, Dubai Internet City, and Sheikh Zayed Road. We handle the SIRA paperwork where approval is needed.</p>
     `,
   },
   {
@@ -1448,12 +1478,13 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'How much does an access control system cost in Dubai? 2026 price breakdown for card, biometric & face recognition door access — by SIRA-approved installer Mideatek.',
     category: 'Access Control',
     date: '2026-07-21',
+    updated: '2026-12-07',
     readTime: '7 min read',
     keywords: ['access control system Dubai', 'access control cost Dubai', 'door access control Dubai', 'biometric access control Dubai', 'face recognition access control Dubai'],
     faqs: [
       {
         q: 'Is access control mandatory in Dubai?',
-        a: 'Access control is not universally mandatory across all Dubai properties, but it is required in certain categories — including server rooms in ISO 27001 facilities, restricted zones in government buildings, some DMCC and JAFZA free zones, and any area where unauthorised access must be demonstrably prevented for compliance purposes. Many commercial landlords and master developers also specify access control in their fit-out guidelines.',
+        a: 'Not for every property. SIRA asks for it in some cases, such as residential buildings with fewer than 50 units. Your landlord, free zone or developer may also ask for it in their fit-out rules. Check with them and with SIRA before you order a system.',
       },
       {
         q: 'Do you install biometric and facial recognition access control?',
@@ -1546,17 +1577,17 @@ export const blogPosts: BlogPost[] = [
 <p>Multi-tenant buildings and residential compounds need centralised access management — individual tenant fobs, common area control, and a management dashboard for the building supervisor. Centralised systems by HID Global or Suprema connect all doors to a single platform. Budget AED 15,000–60,000+ depending on number of doors and readers.</p>
 
 <h2>Installation & SIRA Considerations</h2>
-<p>Access control installation in Dubai does not carry a universal SIRA requirement in the same way CCTV does — however, certain property types (hotels, government buildings, DMCC/JAFZA free zones) must meet the master developer's technical specifications. Always ask your installer to confirm applicable requirements before work begins.</p>
+<p>SIRA does not require access control in every property, but its manual asks for it in some, such as residential buildings with fewer than 50 units. Your landlord, free zone or developer may have technical rules too. Confirm what applies before work begins.</p>
 <p>Cabling for access control typically runs CAT6 or CAT5e from the controller to each reader. For existing buildings with concealed cabling, budget an additional AED 150–300 per cable run. Mideatek's team handles access control cabling to the same standard as our structured cabling projects — neat, labelled, tested, and documented.</p>
 
 <h2>Why Choose a SIRA-Approved Installer for Access Control</h2>
-<p>Choosing a SIRA-approved security contractor for your <a href="/services/access-control-systems">access control system in Dubai</a> provides important assurances even where SIRA approval is not strictly required. A SIRA-approved company is audited annually for technical competence, meets Dubai security authority standards, and carries the appropriate insurance and licensing for work in commercial buildings.</p>
+<p>Choosing a SIRA-approved security contractor for your <a href="/services/access-control-systems">access control system in Dubai</a> means you deal with a company licensed for security work in Dubai. Company licences last one year, so ask to see a current one.</p>
 <p>For projects that combine CCTV and access control — the most common approach for offices and retail — a single SIRA-approved contractor simplifies procurement, eliminates inter-vendor disputes, and typically reduces the overall cost of both systems.</p>
 
 <h2>Frequently Asked Questions — Access Control Dubai</h2>
 
 <h3>Is access control mandatory in Dubai?</h3>
-<p>Not universally, but it is required in specific categories: server rooms in ISO 27001 facilities, restricted zones in government buildings, certain DMCC and JAFZA free-zone properties, and anywhere a master developer's fit-out guide specifies it. Many commercial landlords also specify access control as a condition of fit-out approval for new tenants.</p>
+<p>Not for every property. SIRA asks for it in some cases, such as residential buildings with fewer than 50 units. Your landlord, free zone or developer may also ask for it in their fit-out rules. Check with them and with SIRA before you order a system.</p>
 
 <h3>Do you install biometric and facial recognition access control?</h3>
 <p>Yes. Mideatek installs fingerprint, palm-vein, and facial recognition systems from Suprema, HID Global, and Hikvision. Biometric systems are increasingly popular in UAE offices because the credential cannot be shared or lost — every entry is linked to a named individual.</p>

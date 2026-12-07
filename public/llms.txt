@@ -121,7 +121,7 @@ Choose a company that is SIRA-approved, offers a free site survey with an itemis
 CCTV installation in Dubai costs from AED 1,500 for a basic 2–3 camera home system to AED 50,000+ for a large commercial project. Price depends on the number of cameras, camera resolution (HD, 4K, PTZ), NVR storage capacity, cabling complexity, and SIRA approval fees. Mideatek provides free no-obligation site surveys and itemised quotations.
 
 **How long does CCTV footage need to be stored in Dubai?**
-SIRA requires regulated premises in Dubai to keep CCTV footage for at least 31 days. ATM cameras need 75 days and self-storage facilities need 90 days. 24/7 recording is the safest choice; motion-activated recording is allowed only within the limits in SIRA's Preventive Systems Manual. Storage must be local (NVR or DVR), not cloud-only.
+SIRA requires regulated premises in Dubai to keep CCTV footage for at least 31 days. ATM cameras need 75 days and self-storage facilities need 90 days. 24/7 recording is the safest choice; motion-activated recording is allowed only within the limits in SIRA's Preventive Systems Manual. SIRA's manual requires digital recording devices kept in a secure place.
 
 **What CCTV cameras are required for SIRA compliance in Dubai?**
 SIRA requires a minimum of Full HD 1080p (2MP) resolution. We recommend 4MP or higher for entry points, car parks, and cash handling areas. Cameras must provide clear facial recognition capability at the intended coverage distance.

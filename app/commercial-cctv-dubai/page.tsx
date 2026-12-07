@@ -8,12 +8,12 @@ import {
 
 export const metadata: Metadata = {
   title: 'Commercial CCTV Installation in Dubai',
-  description: 'SIRA-approved commercial CCTV for offices, shops, restaurants and warehouses in Dubai. DMCC and DED-ready systems with certificate support. Free survey.',
+  description: 'SIRA-approved commercial CCTV for offices, shops, restaurants and warehouses in Dubai. We handle the SIRA application for you. Free site survey.',
   keywords: [
     'commercial CCTV installation Dubai',
     'SIRA approved CCTV company Dubai',
-    'DMCC CCTV compliance Dubai',
-    'DED CCTV certificate Dubai',
+    'SIRA CCTV requirements Dubai',
+    'business CCTV Dubai',
     'office CCTV installation Dubai',
     'retail CCTV Dubai',
     'warehouse CCTV Dubai',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     images: [{ url: '/images/projects/cctv/cctv-10.jpg', alt: 'CCTV installation in Dubai by Mideatek' }],
     title: 'Commercial CCTV Installation in Dubai',
     description:
-      'SIRA-approved commercial CCTV for offices, retail, warehouses & restaurants in Dubai. Fast compliance certificates in 48–72 hrs.',
+      'SIRA-approved commercial CCTV for offices, retail, warehouses & restaurants in Dubai. We handle the SIRA application for you.',
     url: 'https://www.cctvdubai.me/commercial-cctv-dubai',
     type: 'website',
   },
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
 }
 
 const complianceBadges = [
-  { icon: Shield,     label: 'SIRA Approved',  desc: 'Dubai Police & SIRA certified installer' },
-  { icon: Award,      label: 'DMCC Ready',     desc: 'Camera placement meets DMCC requirements' },
-  { icon: FileCheck,  label: 'DED Compliant',  desc: 'DED-ready CCTV setup for commercial licences' },
+  { icon: Shield,     label: 'SIRA Approved',  desc: 'Licensed to install security systems in Dubai' },
+  { icon: Award,      label: '31-Day Recording', desc: 'Storage sized for the SIRA minimum, or longer' },
+  { icon: FileCheck,  label: 'Paperwork Handled', desc: 'Drawings and SIRA application prepared for you' },
   { icon: BadgeCheck, label: 'TRA Licensed',   desc: 'TRA-licensed structured cabling team' },
 ]
 
@@ -51,33 +51,33 @@ const services = [
 ]
 
 const whyCompliance = [
-  { icon: FileCheck,   title: 'Trade Licence Renewal',    desc: 'Dubai Municipality and DED verify CCTV compliance during trade licence renewals. A SIRA certificate prevents delays.' },
-  { icon: Building2,   title: 'DMCC Freezone Requirements',desc: 'DMCC requires CCTV in all commercial units. Our installations are designed to pass DMCC inspections on the first visit.' },
-  { icon: Shield,      title: 'Dubai Police Requirements', desc: 'Dubai Police mandates CCTV in retail, F&B, and hospitality businesses with minimum specifications for resolution and coverage.' },
-  { icon: Zap,         title: 'Insurance Claims',          desc: 'Insurance providers require CCTV footage for theft, injury, or dispute claims. A compliant system ensures footage that holds up legally.' },
+  { icon: FileCheck,   title: 'Rules for Your Activity',   desc: 'SIRA sets camera requirements by type of business, including hotels, malls, healthcare, warehouses, pharmacies and jewellery shops. We check which ones apply to you.' },
+  { icon: Building2,   title: 'Free Zones and Landlords',  desc: 'Your free zone, landlord or building manager may have its own rules for permits and cabling. We ask for them before we design the system.' },
+  { icon: Shield,      title: 'Licensed Installer Only',   desc: 'Security systems in Dubai must be installed by a company licensed by SIRA. Hiring an unlicensed installer breaks the rules, whatever your type of business.' },
+  { icon: Zap,         title: 'Evidence When You Need It', desc: 'Clear, time-stamped footage helps when you report a theft, answer a complaint or support an insurance claim.' },
   { icon: Users,       title: 'Staff & Asset Protection',  desc: 'Monitor high-value stock areas, cash desks, and server rooms. Real-time alerts and remote viewing protect your assets 24/7.' },
   { icon: Clock,       title: 'Incident Resolution Speed', desc: 'HD/4K footage with timestamps and indexed search means you can retrieve footage for any incident within minutes.' },
 ]
 
 const process = [
   { step: '01', title: 'Free Site Survey',       desc: 'We visit your premises, assess the layout, and provide a camera-count plan and quote within 24 hours — at no cost.' },
-  { step: '02', title: 'SIRA-Approved Design',   desc: 'Our engineers produce a camera layout plan that meets SIRA, DMCC, or DED requirements for your specific licence type.' },
+  { step: '02', title: 'SIRA-Approved Design',   desc: 'Our engineers produce a camera layout plan that follows the SIRA requirements that apply to your business activity.' },
   { step: '03', title: 'Professional Installation',desc: 'Fully concealed cabling, branded camera housings, NVR/DVR setup, and remote access configured for management.' },
-  { step: '04', title: 'Certificate Issued',     desc: 'SIRA compliance certificate issued within 48–72 hours. Ready for your DMCC or DED audit — no chasing required.' },
+  { step: '04', title: 'SIRA Paperwork',         desc: 'Where your business needs SIRA approval, we prepare the documents, submit the application and follow it through for you.' },
 ]
 
 const faqs = [
   {
     q: 'Is CCTV mandatory for commercial premises in Dubai?',
-    a: 'Yes. Dubai Police and SIRA require CCTV systems in most commercial premises including offices, retail outlets, warehouses, and restaurants. A SIRA-compliant installation is required for trade licence renewal.',
+    a: 'It depends on your business activity. SIRA sets CCTV requirements for certain sectors and buildings, including banks, jewellery shops, hotels, malls, healthcare, warehouses, pharmacies, restaurants and multi-storey commercial buildings. Other businesses often install CCTV by choice. In every case, the company that installs it must be licensed by SIRA. Check your licensed activity with SIRA, or ask us during the free site survey.',
   },
   {
-    q: 'How long does the SIRA certificate take?',
-    a: 'After installation, we submit the compliance documents to SIRA. Certificates are typically issued within 48–72 working hours. We handle the entire submission process on your behalf.',
+    q: 'How long does SIRA approval take?',
+    a: 'For covered sectors, SIRA decides on an application to install and use security equipment within three working days, once the application meets all requirements. Survey, design, installation and any corrections take extra time, so the total depends on your site. We prepare and submit the application for you.',
   },
   {
-    q: 'Do you support DMCC and DED licence requirements?',
-    a: 'Yes. We are experienced with both DMCC (Dubai Multi Commodities Centre) and DED (Dubai Department of Economy and Tourism) CCTV requirements. Our installations are designed to pass their inspections.',
+    q: 'Do you work in free zones such as DMCC?',
+    a: 'Yes. Free zones, landlords and building managers can have their own rules for permits and cabling, on top of any SIRA requirements for your activity. Send us your fit-out guide or permit conditions and we design the system around them.',
   },
   {
     q: 'What camera brands do you install?',
@@ -112,7 +112,7 @@ const serviceSchema = {
     url: 'https://www.cctvdubai.me',
   },
   description:
-    'SIRA-approved commercial CCTV installation for offices, retail, warehouses, and restaurants in Dubai. DMCC and DED compliance certificates issued within 48–72 hours.',
+    'SIRA-approved commercial CCTV installation for offices, retail, warehouses, and restaurants in Dubai. Includes site survey, design, installation and handling of the SIRA application.',
   areaServed: { '@type': 'City', name: 'Dubai' },
   url: 'https://www.cctvdubai.me/commercial-cctv-dubai',
 }
@@ -142,20 +142,20 @@ export default function CommercialCCTVPage() {
             <div>
               <div className="inline-flex items-center gap-2 bg-white/10 text-white text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
                 <Shield size={12} className="text-yellow-400" />
-                SIRA Approved · DMCC Ready · DED Compliant
+                SIRA Approved · Free Site Survey · Paperwork Handled
               </div>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black font-heading text-white leading-tight mb-5">
                 Commercial CCTV Installation Dubai — SIRA Approved & Compliance Ready
               </h1>
               <p className="text-white/80 text-lg mb-8 leading-relaxed">
-                We install CCTV systems that meet Dubai Police, SIRA, DMCC, and DED requirements.
-                Certificate issued within{' '}
-                <strong className="text-yellow-400">48–72 hours</strong>.
+                We design and install CCTV around the SIRA requirements for your type of business,
+                and{' '}
+                <strong className="text-yellow-400">we handle the SIRA application for you</strong>.
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  'SIRA compliance certificate included',
-                  'DMCC & DED inspection-ready setup',
+                  'SIRA drawings and application handled for you',
+                  'At least 31 days of recording for SIRA-covered sites',
                   'Free commercial site survey — same day',
                   'Remote access for management & owners',
                 ].map((item) => (
@@ -214,10 +214,10 @@ export default function CommercialCCTVPage() {
           <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="section-tag">Commercial CCTV Compliance Dubai</span>
             <h2 className="section-title mt-3 mb-4">
-              Why Your Business Needs a SIRA-Compliant CCTV System
+              What Dubai Businesses Should Know About CCTV Rules
             </h2>
             <p className="section-subtitle">
-              Non-compliant CCTV is one of the most common reasons for trade licence renewal issues in Dubai. Our installations eliminate that risk.
+              Some businesses must meet SIRA camera rules and others install CCTV by choice. We tell you which applies to you before you spend anything.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -259,10 +259,10 @@ export default function CommercialCCTVPage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <span className="section-tag">Fast Certificate Issuance</span>
-            <h2 className="section-title mt-3 mb-4">From Survey to SIRA Certificate in 4 Steps</h2>
+            <span className="section-tag">How It Works</span>
+            <h2 className="section-title mt-3 mb-4">From Survey to Finished System in 4 Steps</h2>
             <p className="section-subtitle">
-              Most commercial installations are completed within 1–3 days. Certificate issued within 48–72 hours.
+              Most commercial installations are completed within 1–3 days. SIRA approval, where needed, takes extra time that depends on your site.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -282,8 +282,8 @@ export default function CommercialCCTVPage() {
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           {[
             { val: 'Free',   label: 'Site Survey' },
-            { val: '48–72h', label: 'Certificate Issuance' },
-            { val: '100%',   label: 'SIRA Compliance Rate' },
+            { val: '1–3 days', label: 'Typical Installation' },
+            { val: '31 days', label: 'SIRA Minimum Recording' },
             { val: '10+',    label: 'Years in Dubai' },
           ].map(({ val, label }) => (
             <div key={label}>
