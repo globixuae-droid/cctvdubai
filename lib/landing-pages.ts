@@ -896,14 +896,14 @@ export const LANDING_PAGES: LandingPage[] = [
     badges: ['Recent project in Liwa', 'Hikvision Technology Partner', 'In the UAE since 2014', 'Fixed, itemised quote'],
     title: 'CCTV Installation in Liwa, Abu Dhabi',
     description:
-      'CCTV installation in Liwa and Al Dhafra, including the Liwa International Festival: event stands, farms, villas, shops and camps. Hikvision IP cameras, NVR recording, phone viewing.',
+      'CCTV installation in Liwa and Al Dhafra, including the Liwa International Festival at Tal Moreeb. Event stands, farms, villas and shops. Hikvision IP.',
     keywords: [
       'CCTV installation Liwa', 'CCTV Liwa', 'security camera installation Liwa', 'CCTV company Liwa',
       'CCTV installation Al Dhafra', 'CCTV Madinat Zayed', 'farm CCTV Abu Dhabi', 'event CCTV installation UAE', 'Liwa International Festival CCTV',
     ],
     h1: 'CCTV Installation in Liwa, Abu Dhabi',
     intro:
-      'Our team travels to Liwa and the wider Al Dhafra region to install CCTV. In December 2026 we installed a five-camera Hikvision IP system at the Ford stand at the Liwa International Festival: cabling, cameras, recorder and network cabinet, all done overnight and handed over with live view working on site and on the phone. The same team can cover your farm, villa, shop, camp or event stand.',
+      'Our team travels to Liwa and the wider Al Dhafra region to install CCTV. In December 2026 we installed a five-camera Hikvision IP system at the Ford stand of the Liwa International Festival at Tal Moreeb (Moreeb Dune): cabling, cameras, recorder and network cabinet, all done overnight before the festival opened and handed over with live view working on site and on the phone. The same team can cover your farm, villa, shop, camp or event stand.',
     serviceName: 'CCTV Installation Liwa',
     features: [
       { icon: 'camera', title: '4MP Hikvision IP cameras', desc: 'Dome cameras with night vision and a built-in microphone, positioned to cover entrances, displays and walkways.' },
