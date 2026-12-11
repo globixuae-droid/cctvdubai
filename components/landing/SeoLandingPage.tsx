@@ -108,7 +108,7 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
         <div className="container-custom">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <div className="section-tag">WHAT YOU GET</div>
-            <h2 className="section-title">What you get with your {page.h1.replace(/ in (Dubai|Sharjah).*$/, '')}</h2>
+            <h2 className="section-title">What you get with your {page.h1.replace(/ in (Dubai|Sharjah|Liwa).*$/, '')}</h2>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -131,6 +131,27 @@ export default function SeoLandingPage({ page }: { page: LandingPage }) {
           </div>
         </div>
       </section>
+
+      {/* ── Real job photos (optional) ─────────────────────────── */}
+      {page.gallery && (
+        <section className="section-pad bg-white">
+          <div className="container-custom">
+            <div className="text-center max-w-2xl mx-auto mb-10">
+              <div className="section-tag">RECENT PROJECT</div>
+              <h2 className="section-title mb-3">{page.gallery.heading}</h2>
+              <p className="section-subtitle">{page.gallery.intro}</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {page.gallery.photos.map((ph) => (
+                <figure key={ph.src} className="overflow-hidden rounded-xl border border-gray-200 bg-gray-100">
+                  <img src={ph.src} alt={ph.alt} width={1600} height={720} loading="lazy" decoding="async"
+                    className="w-full h-44 object-cover" />
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ── Price ranges (optional) ───────────────────────────── */}
       {page.priceTable && (

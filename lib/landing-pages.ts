@@ -47,6 +47,8 @@ export interface LandingPage {
   heroTag?: string
   /** Hero trust strip override. */
   badges?: string[]
+  /** Optional photos from a real job, shown as a gallery. Owner-supplied originals only. */
+  gallery?: { heading: string; intro: string; photos: { src: string; alt: string }[] }
   ctaTitle: string
   ctaSubtitle: string
   formTitle: string
@@ -878,6 +880,75 @@ export const LANDING_PAGES: LandingPage[] = [
     ctaTitle: 'Stop a break-in before it happens',
     ctaSubtitle: 'Free site survey, then a fixed quote for sensors, sirens and app alerts.',
     formTitle: 'Get a burglar alarm quote',
+  },
+  // ─────────────────────────────────────────────────────────────── 17
+  // Owner (2026-12-11): CCTV installed on 10 Dec 2026 at a Ford stand in Liwa
+  // (Al Dhafra, Abu Dhabi) and asked for a page saying we install in Liwa.
+  // Scope from the job's quotation/invoice: 5 Hikvision 4MP dome cameras with
+  // built-in mic, 8-channel Hikvision NVR, 4 TB surveillance drive, 600x400
+  // network cabinet with PDU, Cat-6 cabling, termination and patch panel.
+  // Photos are the owner's originals. Client company is not named on purpose.
+  // No Abu Dhabi regulator claims and no prices until the owner confirms them.
+  {
+    slug: 'cctv-installation-liwa',
+    area: 'Liwa, Abu Dhabi',
+    heroTag: 'NOW INSTALLING IN LIWA',
+    badges: ['Recent project in Liwa', 'Hikvision Technology Partner', 'In the UAE since 2014', 'Fixed, itemised quote'],
+    title: 'CCTV Installation in Liwa, Abu Dhabi',
+    description:
+      'CCTV installation in Liwa and the Al Dhafra region: event stands, farms, villas, shops and camps. Hikvision IP cameras, NVR recording, phone viewing.',
+    keywords: [
+      'CCTV installation Liwa', 'CCTV Liwa', 'security camera installation Liwa', 'CCTV company Liwa',
+      'CCTV installation Al Dhafra', 'CCTV Madinat Zayed', 'farm CCTV Abu Dhabi', 'event CCTV installation UAE',
+    ],
+    h1: 'CCTV Installation in Liwa, Abu Dhabi',
+    intro:
+      'Our team travels to Liwa and the wider Al Dhafra region to install CCTV. In December 2026 we installed a five-camera Hikvision IP system at a Ford stand in Liwa: cabling, cameras, recorder and network cabinet, all done overnight and handed over with live view working on site and on the phone. The same team can cover your farm, villa, shop, camp or event stand.',
+    serviceName: 'CCTV Installation Liwa',
+    features: [
+      { icon: 'camera', title: '4MP Hikvision IP cameras', desc: 'Dome cameras with night vision and a built-in microphone, positioned to cover entrances, displays and walkways.' },
+      { icon: 'disk', title: 'NVR recording', desc: 'Hikvision network video recorder with a surveillance-grade hard drive, sized for the number of cameras and days you need.' },
+      { icon: 'settings', title: 'Neat network cabinet', desc: 'Wall-mounted cabinet with PDU, patch panel and terminated Cat-6 runs, so the system is tidy and easy to service.' },
+      { icon: 'phone', title: 'View on your phone', desc: 'Live and recorded footage on your phone from Liwa, Abu Dhabi, Dubai or abroad, set up before we leave.' },
+      { icon: 'moon', title: 'Night work when needed', desc: 'For stands and venues that are busy by day, we install and test after hours so you open on time.' },
+      { icon: 'truck', title: 'Temporary and permanent sites', desc: 'Event stands and camps for the season, or permanent systems for farms, villas and shops.' },
+    ],
+    gallery: {
+      heading: 'Our CCTV installation at a Ford stand in Liwa',
+      intro: 'Photos from the job, December 2026: five 4MP Hikvision dome cameras, an 8-channel NVR with a 4 TB drive, and a wall cabinet with full Cat-6 cabling.',
+      photos: [
+        { src: '/images/projects/liwa/liwa-ford-stand-camera-installation.jpg', alt: 'Technician installing a CCTV dome camera above the Ford display wall in Liwa' },
+        { src: '/images/projects/liwa/liwa-technicians-installing-camera.jpg', alt: 'Two technicians mounting a CCTV camera at the Ford stand in Liwa' },
+        { src: '/images/projects/liwa/liwa-nvr-network-cabinet.jpg', alt: 'Engineer wiring the NVR network cabinet for the Liwa CCTV system' },
+        { src: '/images/projects/liwa/liwa-night-installation.jpg', alt: 'Night-time CCTV camera installation at the Ford stand in Liwa' },
+        { src: '/images/projects/liwa/liwa-ceiling-dome-cameras-night.jpg', alt: 'Ceiling-mounted dome cameras covering the Ford stand in Liwa at night' },
+        { src: '/images/projects/liwa/liwa-ford-stand-cctv-coverage.jpg', alt: 'Finished CCTV coverage across the Ford stand in Liwa' },
+        { src: '/images/projects/liwa/liwa-ford-stand-dome-camera.jpg', alt: 'Dome camera installed above the Ford Premier Motors wall in Liwa' },
+        { src: '/images/projects/liwa/liwa-cctv-monitor-live-view.jpg', alt: 'Monitor showing live view from the Liwa CCTV cameras at handover' },
+      ],
+    },
+    covered: [
+      { title: 'We come to Liwa', desc: 'Survey, installation and handover in Liwa and the Al Dhafra region, with all equipment brought from our Dubai office.' },
+      { title: 'Built for the desert', desc: 'Cameras, housings and cable routes chosen for heat, dust and long distances between buildings.' },
+      { title: 'Event stands and seasonal sites', desc: 'Fast installs for stands, pavilions and camps, with clean cabling that suits a public display area.' },
+      { title: 'Fixed, itemised quote', desc: 'Every camera, cable run, recorder and cabinet listed with its price before work starts.' },
+    ],
+    faqs: [
+      { q: 'Do you install CCTV in Liwa?', a: 'Yes. We installed a five-camera Hikvision IP system at a Ford stand in Liwa in December 2026, and we take CCTV jobs across Liwa and the Al Dhafra region.' },
+      { q: 'Can you install CCTV for an event stand or exhibition?', a: 'Yes. For the Ford stand in Liwa we ran Cat-6 cabling, mounted five dome cameras, set up an 8-channel recorder in a wall cabinet and handed over with live view working, working overnight so the stand was not disturbed.' },
+      { q: 'Can I watch my Liwa cameras from Dubai or abroad?', a: 'Yes. We set up the Hikvision mobile app so you can view live and recorded footage from anywhere with an internet connection.' },
+      { q: 'Do you cover farms and villas in Liwa?', a: 'Yes. We install CCTV for farms, villas, shops and camps in Liwa. Long distances between buildings are planned for with the right cabling or wireless links.' },
+      { q: 'How much does CCTV installation cost in Liwa?', a: 'It depends on the number of cameras, distances and recording days. Tell us about the site and you get a fixed, itemised quote.' },
+    ],
+    related: [
+      { href: '/projects', label: 'More of our projects' },
+      { href: '/hikvision-cctv-dubai', label: 'Hikvision CCTV' },
+      { href: '/cctv-installation-price-dubai', label: 'CCTV installation prices' },
+      { href: '/cctv-maintenance-dubai', label: 'CCTV maintenance & AMC' },
+    ],
+    ctaTitle: 'CCTV for your site in Liwa',
+    ctaSubtitle: 'Tell us about your stand, farm, villa or shop and get a fixed, itemised quote.',
+    formTitle: 'Get a Liwa CCTV quote',
   },
 ]
 
