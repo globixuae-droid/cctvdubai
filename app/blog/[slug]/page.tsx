@@ -41,6 +41,11 @@ const SEO_TITLES: Record<string, string> = {
   'sira-cctv-requirements-gyms-dubai': 'SIRA CCTV Requirements for Gyms in Dubai',
   'sira-cctv-requirements-residential-buildings-dubai': 'SIRA CCTV Rules for Residential Buildings',
   'sira-requirements-holiday-homes-dubai': 'SIRA Rules for Holiday Homes: Locks & Cameras',
+  'liwa-international-festival-cctv-event-stands': 'Liwa Festival CCTV: Our 2026 Stand Install',
+}
+
+const OG_IMAGE_BY_SLUG: Record<string, string> = {
+  'liwa-international-festival-cctv-event-stands': '/images/projects/liwa/liwa-technicians-installing-camera.jpg',
 }
 
 const OG_IMAGE_BY_CATEGORY: Record<string, string> = {
@@ -49,7 +54,8 @@ const OG_IMAGE_BY_CATEGORY: Record<string, string> = {
   'Access Control':     '/images/projects/access-control/access-control-1.jpg',
 }
 
-function ogImageFor(category: string) {
+function ogImageFor(category: string, slug?: string) {
+  if (slug && OG_IMAGE_BY_SLUG[slug]) return OG_IMAGE_BY_SLUG[slug]
   return OG_IMAGE_BY_CATEGORY[category] ?? '/images/projects/cctv/cctv-10.jpg'
 }
 
@@ -67,7 +73,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!post) return {}
   const title = SEO_TITLES[post.slug] ?? post.title
   const description = metaDescription(post.excerpt)
-  const image = ogImageFor(post.category)
+  const image = ogImageFor(post.category, post.slug)
   return {
     title,
     description,
@@ -138,7 +144,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     dateModified: post.updated ?? post.date,
     image: {
       '@type': 'ImageObject',
-      url: `${BASE}${ogImageFor(post.category)}`,
+      url: `${BASE}${ogImageFor(post.category, post.slug)}`,
     },
     // A team is not a Person: use Organization unless a named author is set.
     author: post.author?.name

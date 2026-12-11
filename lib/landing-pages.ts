@@ -940,6 +940,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { q: 'Do you cover farms and villas in Liwa?', a: 'Yes. We install CCTV for farms, villas, shops and camps in Liwa. Long distances between buildings are planned for with the right cabling or wireless links.' },
       { q: 'How much does CCTV installation cost in Liwa?', a: 'It depends on the number of cameras, distances and recording days. Tell us about the site and you get a fixed, itemised quote.' },
     ],
+    relatedBlog: { href: '/blog/liwa-international-festival-cctv-event-stands', label: 'Read about our Liwa festival install and the 2027 checklist' },
     related: [
       { href: '/projects', label: 'More of our projects' },
       { href: '/hikvision-cctv-dubai', label: 'Hikvision CCTV' },

@@ -1,4 +1,5 @@
 import { siraSectorPosts } from './blog-sira-sectors'
+import { eventPosts } from './blog-events'
 
 export interface BlogPost {
   slug: string
@@ -2066,6 +2067,7 @@ export const blogPosts: BlogPost[] = [
     `,
   },
   ...siraSectorPosts,
+  ...eventPosts,
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {
