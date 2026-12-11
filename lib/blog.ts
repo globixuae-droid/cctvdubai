@@ -1248,7 +1248,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>Remote Viewing for Villa CCTV</h2>
-<p>For packages and a quotation, see our <a href="/home-cctv-dubai">home CCTV installation</a> page. Every Mideatek villa CCTV system includes full remote viewing setup. You can watch live and recorded footage from anywhere in the world — whether you are in your Dubai office, travelling abroad, or on holiday. We set up the Hikvision or Dahua mobile app on your phone and tablet during commissioning, and provide training so you know exactly how to use it.</p>
+<p>For packages and a quotation, see our <a href="/home-cctv-dubai">home CCTV installation</a> page or our main <a href="/services/cctv-installation-dubai">CCTV installation Dubai</a> service. Every Mideatek villa CCTV system includes full remote viewing setup. You can watch live and recorded footage from anywhere in the world — whether you are in your Dubai office, travelling abroad, or on holiday. We set up the Hikvision or Dahua mobile app on your phone and tablet during commissioning, and provide training so you know exactly how to use it.</p>
 
 <p>Call <a href="tel:+971545566456">+971 54 556 6456</a> to book a free site survey at your Dubai villa. We cover Emirates Hills, Palm Jumeirah, Arabian Ranches, Jumeirah, JVC, Al Barsha, Mirdif, and all other Dubai villa communities.</p>
     `,
@@ -1895,7 +1895,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Handled well, the updated specification extends Dubai's safeguarding standard into the classroom and demonstrates that a school takes pupil safety seriously. Handled as a last-minute scramble, it becomes expensive remediation. The practical first step is a position-by-position survey against the current 21-point specification — before an inspection, not after.</p>
 
-<p>Mideatek provides free gap surveys for Dubai schools against the current SIRA specification. We are a <a href="/blog/sira-approval-cctv-dubai-guide-2025">SIRA-approved</a> installer with experience across educational, <a href="/commercial-cctv-dubai">commercial</a>, and residential projects. Our survey produces a full documentation package — camera schedules, view-class calculations, and as-built drawings — suitable for SIRA submission. For our full <a href="/services/cctv-installation-dubai">CCTV installation Dubai</a> service, visit our services page.</p>
+<p>Mideatek provides free gap surveys for Dubai schools against the current SIRA specification. We are a <a href="/blog/sira-approval-cctv-dubai-guide-2025">SIRA-approved</a> installer with experience across educational, <a href="/commercial-cctv-dubai">commercial</a>, and residential projects. We also install <a href="/services/access-control-systems">access control and door entry systems</a> for school gates, staff areas and server rooms. Our survey produces a full documentation package — camera schedules, view-class calculations, and as-built drawings — suitable for SIRA submission. For our full <a href="/services/cctv-installation-dubai">CCTV installation Dubai</a> service, visit our services page.</p>
 
 <p>Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">submit an enquiry online</a> — we can typically survey within 48 hours of your request.</p>
 
@@ -2007,7 +2007,7 @@ export const blogPosts: BlogPost[] = [
 <p>CCTV must not be used to record places where people expect privacy, such as toilets, changing rooms and prayer areas, and covert cameras need specific authorisation. At homes, cameras should cover your own property only. Recording neighbours or the public without good reason can breach UAE privacy law.</p>
 
 <h2>How Mideatek helps in Sharjah</h2>
-<p>We are <strong>Sharjah Police certified</strong> and SIRA approved, so businesses with sites in Dubai and Sharjah can use one contractor and one equipment standard. We survey your premises, confirm the current requirements for your activity, size the storage to the retention you need, and handle the installation to inspection standard. See <a href="/cctv-installation-sharjah">CCTV installation in Sharjah</a> or our <a href="/cctv-installation-price-dubai">CCTV installation prices</a>.</p>
+<p>We are <strong>Sharjah Police certified</strong> and SIRA approved, so businesses with sites in Dubai and Sharjah can use one contractor and one equipment standard. In Dubai, see our <a href="/services/cctv-installation-dubai">CCTV installation in Dubai</a> service. We survey your premises, confirm the current requirements for your activity, size the storage to the retention you need, and handle the installation to inspection standard. See <a href="/cctv-installation-sharjah">CCTV installation in Sharjah</a> or our <a href="/cctv-installation-price-dubai">CCTV installation prices</a>.</p>
 <p>Call <a href="tel:+971545566456">+971 54 556 6456</a> or <a href="/contact">request a free Sharjah site survey</a>.</p>
 
 <h2>Frequently Asked Questions: Sharjah Police CCTV</h2>

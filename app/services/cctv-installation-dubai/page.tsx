@@ -133,7 +133,7 @@ const areas: { name: string; slug?: string }[] = [
 ]
 
 const faqs = [
-  { q: 'Do you provide SIRA-approved CCTV systems?', a: 'Yes. All our CCTV installations in Dubai are fully SIRA-compliant. We handle the entire approval process including documentation, technical drawings, and SIRA submissions on your behalf.' },
+  { q: 'Do you provide SIRA-approved CCTV systems?', a: 'Yes. Mideatek is a SIRA-approved company, and we design systems to the SIRA requirements for your type of premises. We prepare the drawings and documents and handle the SIRA submission. SIRA certification has its own cost per project, so it is quoted separately.' },
   { q: 'How many CCTV cameras do I need for my property?', a: 'The number depends on your property size, layout, and security requirements. A typical villa needs 6–12 cameras, while commercial properties may need 20 or more. Our free site survey determines the optimal number and placement.' },
   { q: 'What CCTV brands do you install in Dubai?', a: 'We supply and install Hikvision, Dahua, Bosch, Axis, Uniview, and other leading brands. We recommend the best solution for your budget and requirements, with full warranty support.' },
   { q: 'How long does CCTV installation take in Dubai?', a: 'A typical 8–16 camera system takes 1–2 days. Larger commercial CCTV projects are carefully planned and executed to minimise disruption to your operations.' },
@@ -145,6 +145,30 @@ const faqs = [
   { q: 'Do you install CCTV in apartments and residential buildings?', a: 'Yes. We install CCTV for individual apartments, villas, townhouses, and entire residential buildings. For buildings with multiple units, we design systems with dedicated security rooms, digital recording, and management access for building security staff.' },
   { q: 'What areas in Dubai do you cover for CCTV installation?', a: 'We cover all areas of Dubai including Downtown Dubai, Dubai Marina, Business Bay, DIFC, JBR, Palm Jumeirah, Jumeirah, Al Quoz, Deira, Bur Dubai, Al Barsha, Mirdif, and all other communities. We also work across the UAE.' },
   { q: 'Is CCTV installation mandatory in Dubai?', a: 'It depends on the property. SIRA sets CCTV requirements for certain sectors and buildings, including banks, jewellery shops, hotels, malls, healthcare, restaurants, schools and residential towers. Cameras in your own private home are generally your choice. In every case, the company that installs the system must be licensed by SIRA. Check your licensed activity with SIRA, or ask us during the free site survey.' },
+]
+
+const recentJobs = [
+  {
+    img: '/images/projects/liwa/liwa-ford-stand-dome-camera.jpg',
+    title: 'Ford stand, Liwa International Festival',
+    place: 'Liwa, Abu Dhabi · December 2026',
+    desc: 'Five 4MP Hikvision dome cameras, an 8-channel NVR with 4 TB storage and a network cabinet with Cat-6 cabling, installed overnight before the festival opened.',
+    href: '/cctv-installation-liwa',
+  },
+  {
+    img: '/images/projects/dic/dic-1.jpg',
+    title: 'DIC corporate campus',
+    place: 'Dubai Investment Centre',
+    desc: 'Enterprise CCTV surveillance with SIRA compliance, network infrastructure and access control.',
+    href: '/projects',
+  },
+  {
+    img: '/images/projects/atcon/atcon-1.jpg',
+    title: 'Atcon commercial ELV project',
+    place: 'Dubai',
+    desc: 'Complete ELV infrastructure including structured cabling, CCTV and access control for a large commercial complex.',
+    href: '/projects',
+  },
 ]
 
 const galleryImages = [
@@ -269,7 +293,7 @@ export default function CCTVPage() {
                 CCTV Installation Dubai — SIRA Approved
               </h1>
               <p className="text-gray-500 text-lg mb-8 leading-relaxed">
-                Professional CCTV surveillance systems for homes, offices, villas, warehouses, and commercial properties across Dubai and the UAE. Full SIRA compliance guaranteed.
+                Professional CCTV surveillance systems for homes, offices, villas, warehouses, and commercial properties across Dubai and the UAE. Systems designed to SIRA requirements where your premises need them.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a href="tel:+971545566456" className="btn-primary py-4 px-7 text-base justify-center">
@@ -295,7 +319,7 @@ export default function CCTVPage() {
               <div className="section-tag">WHAT WE OFFER</div>
               <h2 className="section-title mb-6">Complete CCTV Solutions for Dubai & UAE</h2>
               <p className="text-gray-500 mb-8 leading-relaxed">
-                Mideatek delivers end-to-end CCTV surveillance solutions that are fully compliant with SIRA requirements and Dubai Civil Defence regulations. From single cameras to enterprise-wide 500+ camera networks, we design, supply, install, and maintain every system.
+                Mideatek delivers end-to-end CCTV surveillance solutions that are fully compliant with SIRA requirements and Dubai Civil Defence regulations. From a single camera to large multi-building networks, we design, supply, install, and maintain every system.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
                 {features.map((f) => (
@@ -305,7 +329,7 @@ export default function CCTVPage() {
                 ))}
               </div>
               <div className="grid grid-cols-3 gap-3">
-                {[{ value: 'Free', label: 'Site Survey' }, { value: '100%', label: 'SIRA Compliant' }, { value: '24/7', label: 'Support' }].map((s) => (
+                {[{ value: 'Free', label: 'Site Survey' }, { value: '2014', label: 'In the UAE since' }, { value: '24/7', label: 'Support' }].map((s) => (
                   <div key={s.label} className="bg-white rounded-xl p-4 text-center border border-gray-200">
                     <div className="text-2xl font-black font-heading" style={{ color: '#1B3F7C' }}>{s.value}</div>
                     <div className="text-xs text-gray-500 mt-1">{s.label}</div>
@@ -406,6 +430,33 @@ export default function CCTVPage() {
         </div>
       </section>
 
+      {/* Recent jobs */}
+      <section className="section-pad" style={{ background: '#F8FAFC' }}>
+        <div className="container-custom">
+          <div className="text-center mb-10">
+            <div className="section-tag">RECENT JOBS</div>
+            <h2 className="section-title mb-4">Recent CCTV Installations by Mideatek</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {recentJobs.map((j) => (
+              <Link key={j.title} href={j.href} className="bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:border-blue-200 transition-colors flex flex-col">
+                <img src={j.img} alt={`${j.title} CCTV installation`} className="w-full h-48 object-cover" loading="lazy" />
+                <div className="p-6">
+                  <h3 className="font-bold font-heading mb-1" style={{ color: '#0F172A' }}>{j.title}</h3>
+                  <div className="text-xs font-medium mb-3" style={{ color: '#1B3F7C' }}>{j.place}</div>
+                  <p className="text-gray-500 text-sm leading-relaxed">{j.desc}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link href="/projects" className="text-sm font-semibold inline-flex items-center gap-1.5" style={{ color: '#1B3F7C' }}>
+              See all projects <ChevronRight size={15} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Pricing */}
       <section className="section-pad bg-white">
         <div className="container-custom">
@@ -434,7 +485,7 @@ export default function CCTVPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-center text-gray-400 text-sm mt-4">All prices include supply, installation, NVR, cabling, and SIRA submission. VAT may apply.</p>
+          <p className="text-center text-gray-400 text-sm mt-4">Prices include supply, installation, recorder and cabling. Where your premises need SIRA certification, it is quoted separately. VAT may apply. More detail in our <Link href="/cctv-installation-price-dubai" className="text-blue-700 font-semibold hover:underline">CCTV price guide</Link>.</p>
           <div className="text-center mt-6">
             <a href="tel:+971545566456" className="btn-primary py-4 px-8 text-base inline-flex items-center gap-2">
               Get Your Free Quote
@@ -449,7 +500,7 @@ export default function CCTVPage() {
           <div className="text-center mb-10">
             <div className="section-tag">BRANDS WE INSTALL</div>
             <h2 className="section-title mb-4">Hikvision vs Dahua vs Uniview — Which CCTV Brand is Right for Dubai?</h2>
-            <p className="section-subtitle max-w-2xl mx-auto">We are certified installers for all major SIRA-accepted brands. Here is how they compare so you can make an informed choice.</p>
+            <p className="section-subtitle max-w-2xl mx-auto">We are a Hikvision Technology Partner and a Dahua certified installer, and we also supply Uniview, Axis and Bosch. Here is how they compare.</p>
           </div>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full text-sm">
@@ -530,6 +581,9 @@ export default function CCTVPage() {
             <Link href="/areas" className="text-sm font-semibold inline-flex items-center gap-1.5 hover:gap-2 transition-all" style={{ color: '#1B3F7C' }}>
               View all 41 Dubai areas we serve <ChevronRight size={15} />
             </Link>
+            <p className="text-gray-500 text-sm mt-3">
+              Outside Dubai we also install in <Link href="/cctv-installation-sharjah" className="text-blue-700 font-semibold hover:underline">Sharjah</Link>, Ajman, Ras Al Khaimah, Fujairah and <Link href="/cctv-installation-liwa" className="text-blue-700 font-semibold hover:underline">Liwa</Link>.
+            </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-blue-50 rounded-2xl p-6 border border-blue-100">
@@ -571,7 +625,7 @@ export default function CCTVPage() {
 
       <RelatedServices exclude="/services/cctv-installation-dubai" title="Other Security Services We Offer" />
 
-      <CTASection title="Need CCTV Installation in Dubai?" subtitle="Contact Mideatek for SIRA-approved CCTV systems with professional installation and lifetime support." />
+      <CTASection title="Need CCTV Installation in Dubai?" subtitle="Contact Mideatek for SIRA-approved CCTV systems with professional installation and ongoing support." />
     </>
   )
 }
