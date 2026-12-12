@@ -85,6 +85,8 @@ const localBusinessSchema = {
   '@id': `${BASE}/#business`,
   name: 'CCTV Dubai — by Mideatek',
   alternateName: ['Mideatek', 'CCTV Dubai', 'cctvdubai.me'],
+  parentOrganization: { '@id': `${BASE}/#organization` },
+  image: `${BASE}/images/projects/cctv/cctv-10.jpg`,
   description: 'SIRA-approved CCTV installation company in Dubai offering CCTV cameras, gate barrier systems, structured cabling, access control, intercom, and smart home automation across Dubai and UAE.',
   url: BASE,
   telephone: '+971545566456',
@@ -172,7 +174,15 @@ const organizationSchema = {
   ],
   foundingDate: '2014',
   numberOfEmployees: { '@type': 'QuantitativeValue', value: '50' },
-  slogan: 'Dubai\'s Most Trusted CCTV & Security Systems Company',
+  alternateName: ['CCTV Dubai', 'cctvdubai.me'],
+  logo: `${BASE}/apple-icon`,
+  founder: { '@type': 'Person', name: 'Syed Hammad Rehman', jobTitle: 'Founder & CEO' },
+  sameAs: [
+    'https://www.facebook.com/Mideatek2014',
+    'https://www.instagram.com/mideatek.uae',
+    'https://www.linkedin.com/company/mideatekltd/',
+    'https://www.mideatek.com/',
+  ],
 }
 
 const websiteSchema = {
@@ -183,11 +193,6 @@ const websiteSchema = {
   name: 'CCTV Dubai — cctvdubai.me',
   description: 'SIRA-approved CCTV installation, gate barriers, structured cabling, access control and security systems in Dubai UAE.',
   publisher: { '@id': `${BASE}/#organization` },
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: `${BASE}/?q={search_term_string}` },
-    'query-input': 'required name=search_term_string',
-  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -16,7 +16,7 @@ export function generateStaticParams() {
 // The on-page H1 keeps the longer post.title. Year-less where the content is evergreen.
 const SEO_TITLES: Record<string, string> = {
   'cctv-installation-cost-dubai-2025':               'CCTV Installation Cost in Dubai – Price Guide',
-  'sira-approval-cctv-dubai-guide-2025':             'SIRA Approval for CCTV in Dubai – Full Guide',
+  'sira-approval-cctv-dubai-guide-2025':             'SIRA CCTV Requirements & Approval in Dubai (2026)',
   'best-cctv-cameras-dubai-villas-homes-2025':       'Best CCTV Cameras for Dubai Villas & Homes',
   'structured-cabling-cat6-fiber-optic-dubai-guide': 'Cat6 vs Cat6A vs Fiber in Dubai: Cost & Uses',
   'gate-barrier-systems-dubai-guide-2025':           'BFT vs FAAC vs CAME Gate Barriers in Dubai',
@@ -34,13 +34,14 @@ const SEO_TITLES: Record<string, string> = {
   'access-control-system-cost-dubai-2026':           'Access Control System Cost in Dubai (2026)',
   'gate-barrier-system-dubai-cost-guide-2026':       'Gate Barrier Cost in Dubai – Installation Guide',
   'sira-cctv-requirements-schools-dubai':            'SIRA CCTV Requirements for Dubai Schools (2026)',
-  'sharjah-police-cctv-guidelines':                  'Sharjah Police CCTV Guidelines (2026)',
+  'sharjah-police-cctv-guidelines':                  'Sharjah Police CCTV Guidelines & Approval 2026',
   'cctv-without-internet-or-power-dubai':            'Does CCTV Work Without Internet or Power?',
   'sira-cctv-requirements-pharmacies-dubai': 'SIRA CCTV Requirements for Pharmacies in Dubai',
   'sira-cctv-requirements-clinics-dubai': 'SIRA CCTV Requirements for Clinics in Dubai',
   'sira-cctv-requirements-gyms-dubai': 'SIRA CCTV Requirements for Gyms in Dubai',
   'sira-cctv-requirements-residential-buildings-dubai': 'SIRA CCTV Rules for Residential Buildings',
   'sira-requirements-holiday-homes-dubai': 'SIRA Rules for Holiday Homes: Locks & Cameras',
+  'cctv-footage-retention-period-uae': 'How Long Is CCTV Footage Kept in the UAE?',
   'liwa-international-festival-cctv-event-stands': 'Liwa Festival CCTV: Our 2026 Stand Install',
 }
 
@@ -156,9 +157,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       url: BASE,
       logo: {
         '@type': 'ImageObject',
-        url: `${BASE}/images/logo.png`,
-        width: 200,
-        height: 60,
+        url: `${BASE}/apple-icon`,
+        width: 180,
+        height: 180,
       },
     },
     url: `${BASE}/blog/${post.slug}`,

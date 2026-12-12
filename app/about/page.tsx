@@ -32,9 +32,9 @@ const stats = [
 
 const values = [
   { title: 'Quality First',          desc: 'We use only certified, premium-grade components from leading global brands like Hikvision, Dahua, Bosch, Crestron, and more.' },
-  { title: 'Compliance Guaranteed',  desc: 'Every installation meets SIRA, TRA, Dubai Civil Defence, and Etisalat/du regulatory standards without exception.' },
+  { title: 'Built to the Rules',      desc: 'We design systems to the SIRA, TRA, Dubai Civil Defence and Etisalat/du requirements that apply to your premises.' },
   { title: 'Client-Centric',         desc: 'We listen, design, and deliver solutions tailored exactly to your space, budget, and operational needs.' },
-  { title: 'Lifetime Support',       desc: 'Our relationship doesn\'t end at handover. We provide ongoing maintenance, upgrades, and 24/7 emergency support.' },
+  { title: 'Ongoing Support',        desc: 'Our relationship doesn\'t end at handover. We provide ongoing maintenance, upgrades, and 24/7 emergency support.' },
 ]
 
 const certifications = [
@@ -97,7 +97,7 @@ export default function AboutPage() {
                 <Shield size={14} /> SIRA Approved · TRA Licensed · DCD Certified
               </div>
               <h1 className="text-4xl md:text-5xl font-black font-heading leading-tight mb-5" style={{ color: '#0F172A' }}>
-                Dubai's Most Trusted CCTV & ELV Systems Integrator
+                CCTV & ELV Systems Integrator in Dubai Since 2014
               </h1>
               <p className="text-gray-500 text-lg mb-5 leading-relaxed">
                 Mideatek is a SIRA-approved CCTV installation and ELV systems integration company based in Karama, Dubai. With over 10 years of industry experience, we design, supply, install, and maintain complete security and technology infrastructure for residential, commercial, hospitality, and industrial projects across the UAE.

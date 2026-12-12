@@ -1,5 +1,6 @@
 import { siraSectorPosts } from './blog-sira-sectors'
 import { eventPosts } from './blog-events'
+import { uaeRulesPosts, MCC_MANUAL_URL } from './blog-uae-rules'
 
 export interface BlogPost {
   slug: string
@@ -113,11 +114,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'sira-approval-cctv-dubai-guide-2025',
-    title: 'SIRA Approval for CCTV in Dubai: Who Needs It and How It Works',
-    excerpt: 'Which businesses and buildings in Dubai must meet SIRA\'s CCTV rules, what the system needs, how approval works, and what the law says about fines.',
+    title: 'SIRA CCTV Requirements and Approval in Dubai (2026): Who Needs It and How It Works',
+    excerpt: 'SIRA CCTV requirements in Dubai: 1080p cameras, 31 days of recording, 30-minute UPS. Who needs approval, how it works, and the fines.',
     category: 'SIRA Compliance',
     date: '2025-05-05',
-    updated: '2026-12-07',
+    updated: '2026-12-12',
     readTime: '5 min read',
     keywords: ['SIRA approval CCTV Dubai', 'SIRA CCTV requirements', 'SIRA approved CCTV company Dubai', 'CCTV compliance Dubai', 'SIRA certificate Dubai'],
     faqs: [
@@ -127,6 +128,8 @@ export const blogPosts: BlogPost[] = [
       { q: 'How long must CCTV recordings be kept in Dubai?', a: 'At least 31 days under SIRA\'s 2025 manual. Some uses need longer: 75 days for ATM cameras and 90 days for self-storage.' },
     ],
     content: `
+<p><strong>Short answer:</strong> premises covered by SIRA need cameras of at least <strong>1080p</strong>, recordings kept for at least <strong>31 days</strong>, a <strong>30-minute UPS</strong>, approved warning signs and a yearly maintenance contract, all installed by a SIRA-licensed company. The rules cover vital sectors, major compounds and the activities SIRA lists, not every private home.</p>
+
 <h2>What is SIRA?</h2>
 <p>SIRA is the <strong>Security Industry Regulatory Agency</strong>, the Dubai government body that regulates security companies and security systems. It works under <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2016/Law%20No.%20%2812%29%20of%202016.html" target="_blank" rel="noopener">Law No. 12 of 2016</a>, which replaced the older Law No. 24 of 2008. The current <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Resolution%20No.%20%281%29%20of%202026%20Regulating%20the%20Security%20Industry.html" target="_blank" rel="noopener">implementing bylaw</a> was issued in June 2026.</p>
 
@@ -154,13 +157,16 @@ export const blogPosts: BlogPost[] = [
   <li><a href="/blog/sira-cctv-requirements-gyms-dubai">Gyms and sports clubs</a></li>
   <li><a href="/blog/sira-cctv-requirements-residential-buildings-dubai">Residential buildings</a></li>
   <li><a href="/blog/sira-requirements-holiday-homes-dubai">Holiday homes</a></li>
+  <li><a href="/blog/restaurant-cctv-installation-dubai-guide-2026">Restaurants</a></li>
+  <li><a href="/blog/office-cctv-installation-dubai-guide-2026">Offices</a></li>
+  <li><a href="/blog/warehouse-cctv-installation-dubai-guide-2026">Warehouses</a></li>
 </ul>
 
 <h2>What the CCTV system must have</h2>
 <p>These are the main minimums in SIRA's <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20%2813%29%20of%202025%20Approving%20the%20Preventive.html" target="_blank" rel="noopener">Preventive Systems Manual</a> (2025):</p>
 <ul>
   <li>Cameras and recordings of at least 1080p Full HD. We often recommend 4MP at entrances and cash desks.</li>
-  <li>Recordings kept for at least 31 days (75 days for ATM cameras, 90 days for self-storage)</li>
+  <li>Recordings kept for at least 31 days (75 days for ATM cameras, 90 days for self-storage). Other emirates differ: see <a href="/blog/cctv-footage-retention-period-uae">CCTV retention periods across the UAE</a>.</li>
   <li>At least 10 recorded frames per second. Motion-activated recording is allowed only within the manual's limits.</li>
   <li>A UPS (battery backup) that runs the system for at least 30 minutes</li>
   <li>A separate network for security systems, and no wireless links without approval</li>
@@ -1925,13 +1931,14 @@ export const blogPosts: BlogPost[] = [
   {
     // Keyword research Dec 2026: "sharjah police cctv guidelines" was the 3rd most-suggested
     // UAE autocomplete term; also "sharjah cctv regulations", "sharjah cctv approval".
-    // Retention figures are deliberately not stated as a single fixed number: public sources
-    // disagree and the current Sharjah Police technical document is not public.
+    // No single Sharjah retention figure is stated: Sharjah Police set it by activity. The table uses
+    // the MCC manual v2.0 (2023), which we found in a Sharjah university tender, as a reference only.
     slug: 'sharjah-police-cctv-guidelines',
     title: 'Sharjah Police CCTV Guidelines (2026): Approval, Requirements & Process',
-    excerpt: 'Who regulates CCTV in Sharjah, which premises need it, how Sharjah Police approval works, and what an inspection checks. A practical guide from a Sharjah Police certified installer.',
+    excerpt: 'Who needs CCTV in Sharjah, how Sharjah Police approval works, storage days by business type, camera specs and fines. From a certified installer.',
     category: 'CCTV',
     date: '2026-12-04',
+    updated: '2026-12-12',
     readTime: '7 min read',
     keywords: ['Sharjah Police CCTV guidelines', 'Sharjah CCTV regulations', 'Sharjah CCTV approval', 'Sharjah Police CCTV requirements', 'CCTV installation Sharjah', 'Sharjah Police approved CCTV company'],
     faqs: [
@@ -1945,7 +1952,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: 'How long must CCTV footage be kept in Sharjah?',
-        a: 'It depends on the activity type. Typical commercial premises are expected to keep recordings for at least around 30 days, and higher-risk activities for considerably longer. Because the figure varies by activity and is updated in Sharjah Police technical requirements, confirm the current period for your licence before buying storage.',
+        a: 'It depends on your activity. The UAE surveillance manual sets a floor of 30 days in every emirate, and lists 90 days for jewellery shops, exchanges, schools and residential buildings, and 180 days for banks, hotels and malls. Confirm the current period for your licence with Sharjah Police before buying storage.',
+      },
+      {
+        q: 'What is the fine for not having CCTV in Sharjah?',
+        a: 'Gulf News reported in July 2026 that fines range from AED 5,000 to AED 15,000, and that authorities may also close the premises or suspend the licence.',
       },
       {
         q: 'Do I need Sharjah Police approval for CCTV at my villa?',
@@ -1966,7 +1977,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Which premises need CCTV in Sharjah?</h2>
 <p>Requirements are tied to your trade licence activity. As a guide:</p>
 <ul>
-  <li><strong>Higher-risk activities</strong> such as jewellery and gold, money exchange, banks and pharmacies face the strictest coverage and retention requirements.</li>
+  <li><strong>Higher-risk activities</strong> such as jewellery and gold, money exchange and banks face the strictest coverage and retention requirements.</li>
   <li><strong>Hospitality and public buildings</strong> such as hotels, malls, residential towers and large commercial buildings need coverage of entrances, lobbies, car parks and common areas.</li>
   <li><strong>Food establishments</strong>: Sharjah Municipality has required restaurants, cafeterias, cafes, public kitchens, bakeries and food manufacturers to install CCTV, particularly in food preparation areas.</li>
   <li><strong>Shops, offices and warehouses</strong> may be asked for CCTV as part of licensing or by the landlord, depending on activity and location.</li>
@@ -1978,11 +1989,29 @@ export const blogPosts: BlogPost[] = [
 <ul>
   <li><strong>Coverage:</strong> every entrance and exit, cash and high-value areas, corridors, car parks and perimeter, with no blind spots at critical points.</li>
   <li><strong>Image quality:</strong> cameras able to identify faces at entrances and see clear detail at cash points, by day and night.</li>
-  <li><strong>Recording and retention:</strong> continuous recording, with footage kept for the period set for your activity. For typical commercial premises this is at least around 30 days, and higher-risk activities must keep footage longer.</li>
+  <li><strong>Recording and retention:</strong> continuous recording, with footage kept for the period set for your activity (see the table below).</li>
   <li><strong>Equipment:</strong> professional-grade cameras and recorders with correct time stamping, protected against tampering.</li>
   <li><strong>Documentation:</strong> a camera layout drawing showing positions and coverage, submitted for review.</li>
   <li><strong>Maintenance:</strong> the system kept working through a maintenance arrangement, with faults fixed promptly.</li>
 </ul>
+
+<h2>CCTV storage days and camera specs to plan for</h2>
+<p>We have not found a current Sharjah Police technical document published online. The best public reference is the <a href="${MCC_MANUAL_URL}" target="_blank" rel="noopener">Manual of Standards for Surveillance Devices, version 2.0 (2023)</a>, by the Monitoring and Control Centre, which a Sharjah university attached to one of its tenders. It is written for use in every emirate and lets each authority set its own period, with a minimum of 30 days.</p>
+<table>
+  <thead><tr><th>Type of premises</th><th>Storage in the manual</th></tr></thead>
+  <tbody>
+    <tr><td>Banks, hotels, shopping malls</td><td>180 days</td></tr>
+    <tr><td>Money exchanges, gold and jewellery shops</td><td>90 days</td></tr>
+    <tr><td>Schools, nurseries and universities</td><td>90 days</td></tr>
+    <tr><td>Residential and commercial buildings, labour camps, fuel stations</td><td>90 days</td></tr>
+    <tr><td>Clinics, hospitals and pharmacies</td><td>30 days</td></tr>
+    <tr><td>Shops named by the authorities</td><td>30 days</td></tr>
+  </tbody>
+</table>
+<p>It also asks for fixed IP cameras of at least 1080p, 25 frames per second at entrances, outdoor cameras rated IP66, 30 minutes of backup power, and signs in Arabic, English and Urdu. Hidden cameras are prohibited. See the <a href="/blog/cctv-footage-retention-period-uae">full retention table and storage sizes</a>. Always confirm the final figures with Sharjah Police for your activity.</p>
+
+<h2>Fines for not having CCTV in Sharjah</h2>
+<p><a href="https://gulfnews.com/uae/crime/how-172544-cctv-make-sharjah-residents-feel-safer-1.500617038" target="_blank" rel="noopener">Gulf News</a> reported in July 2026 that fines range from <strong>AED 5,000 to AED 15,000</strong>, and that authorities may also close the premises or suspend the licence. The same report says businesses must connect their systems to the police operations room, especially banks, exchanges and jewellery shops, and that about 200 companies are licensed by Sharjah Police to install cameras.</p>
 
 <h2>The approval process, step by step</h2>
 <ol>
@@ -2019,7 +2048,10 @@ export const blogPosts: BlogPost[] = [
 <p>Requirements depend on the activity. Higher-risk activities such as jewellery, exchange and banking, and premises like hotels, malls and large buildings face the strictest rules. Sharjah Municipality has also required food establishments to install CCTV, especially where food is prepared.</p>
 
 <h3>How long must CCTV footage be kept in Sharjah?</h3>
-<p>It depends on the activity type. Typical commercial premises are expected to keep recordings for at least around 30 days, and higher-risk activities considerably longer. Confirm the current period for your licence before buying storage.</p>
+<p>It depends on your activity. The UAE surveillance manual sets a floor of 30 days in every emirate, and lists 90 days for jewellery shops, exchanges, schools and residential buildings, and 180 days for banks, hotels and malls. Confirm the current period for your licence with Sharjah Police before buying storage.</p>
+
+<h3>What is the fine for not having CCTV in Sharjah?</h3>
+<p>Gulf News reported in July 2026 that fines range from AED 5,000 to AED 15,000, and that authorities may also close the premises or suspend the licence.</p>
 
 <h3>Do I need Sharjah Police approval for CCTV at my villa?</h3>
 <p>A private home system for your own use is generally not subject to the commercial approval process. Point cameras at your own property only, not at neighbours, shared areas or the street.</p>
@@ -2068,6 +2100,7 @@ export const blogPosts: BlogPost[] = [
   },
   ...siraSectorPosts,
   ...eventPosts,
+  ...uaeRulesPosts,
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {

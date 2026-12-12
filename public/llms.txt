@@ -11,7 +11,7 @@
 - **Office:** 01- First Floor, Offices Land Building, Block 2, Karama, Dubai, UAE
 - **Phone / WhatsApp:** +971 54 556 6456
 - **Email:** info@mideatek.com
-- **Service area:** across the UAE (Dubai, Sharjah, Ajman, Ras Al Khaimah, Fujairah)
+- **Service area:** across the UAE (Dubai, Sharjah, Ajman, Ras Al Khaimah, Fujairah, and Liwa in Al Dhafra)
 - **Operating hours:** Monday–Saturday, 08:00–18:00 GST (WhatsApp 24/7)
 
 ## Regulatory Approvals & Certifications
@@ -27,7 +27,7 @@
 
 ## Company Statistics
 
-- Founded: 2014 (10+ years in operation as of 2025)
+- Founded: 2014 (more than 10 years in operation)
 - Certified engineers: 50+
 - Google rating: 4.8 / 5 (16 reviews, December 2026)
 - Response time: within 1 hour during business hours
@@ -39,7 +39,7 @@
 ## Services
 
 ### CCTV Installation Dubai
-Mideatek installs HD, 4K, and IP CCTV camera systems across Dubai. All installations are SIRA-compliant. Camera types include dome, bullet, PTZ, ANPR, fisheye/360-degree, and thermal cameras. Brands: Hikvision, Dahua, Bosch, Axis, Uniview. Full SIRA approval process handled on behalf of the client. Systems include NVR/DVR recording, remote mobile access, AI motion detection, and 24/7 technical support.
+Mideatek installs HD, 4K, and IP CCTV camera systems across Dubai. Systems are designed to SIRA requirements where the premises need them. Camera types include dome, bullet, PTZ, ANPR, fisheye/360-degree, and thermal cameras. Brands: Hikvision, Dahua, Bosch, Axis, Uniview. We prepare the SIRA drawings and application where approval is needed. Systems include NVR/DVR recording, remote mobile access, AI motion detection, and 24/7 technical support.
 - Page: https://www.cctvdubai.me/services/cctv-installation-dubai
 - SIRA approval: we prepare the drawings and application where approval is needed
 
@@ -50,7 +50,6 @@ Boom barrier installation for residential compounds, commercial parking, and ind
 ### Structured Cabling Dubai
 Cat6, Cat6A, and fiber optic (single-mode and multi-mode) cabling. Server room design and installation. Network rack and patch panel setup. Fluke DSX certified testing. TIA/EIA 568 and ISO/IEC 11801 compliant. Up to 15-year manufacturer system warranty. Etisalat and du certified contractor.
 - Page: https://www.cctvdubai.me/services/structured-cabling-uae
-- Cabling points installed to date: 10,000+
 
 ### Access Control Systems Dubai
 Biometric fingerprint, facial recognition, RFID card, and mobile app-based door access. Time and attendance integration. Brands: ZKTeco, Suprema, HID, Hikvision.
@@ -68,9 +67,9 @@ Control4, Crestron, Lutron, KNX, and HDL smart home systems. Integration of ligh
 LED and LCD video walls, conference room AV, background music systems, digital signage, home theatre, and outdoor PA systems. Brands: Samsung, LG, Absen, Bose, QSC, Yamaha, Sony.
 - Page: https://www.cctvdubai.me/services/audio-visual-systems
 
-## CCTV Pricing in Dubai (2025 Reference)
+## CCTV Pricing in Dubai (guide prices)
 
-These figures represent typical installed costs inclusive of equipment, cabling, NVR, and SIRA submission. VAT may apply.
+These figures represent typical installed costs inclusive of equipment, cabling and NVR. SIRA certification, where the premises need it, is quoted separately. VAT may apply.
 
 | Property Type | Cameras | Estimated Cost (AED) |
 |---|---|---|
@@ -123,6 +122,9 @@ CCTV installation in Dubai costs from AED 1,500 for a basic 2–3 camera home sy
 **How long does CCTV footage need to be stored in Dubai?**
 SIRA requires regulated premises in Dubai to keep CCTV footage for at least 31 days. ATM cameras need 75 days and self-storage facilities need 90 days. 24/7 recording is the safest choice; motion-activated recording is allowed only within the limits in SIRA's Preventive Systems Manual. SIRA's manual requires digital recording devices kept in a secure place.
 
+**How long must CCTV footage be kept in other emirates?**
+The Monitoring and Control Centre's Manual of Standards for Surveillance Devices v2.0 (2023) lists 30, 90 or 180 days by type of premises: 180 days for banks, hotels and malls; 90 days for jewellery shops, money exchanges, schools and residential buildings; 30 days for clinics and pharmacies. Each emirate's authority can set its own period, with a minimum of 30 days. Full table: https://www.cctvdubai.me/blog/cctv-footage-retention-period-uae
+
 **What CCTV cameras are required for SIRA compliance in Dubai?**
 SIRA requires a minimum of Full HD 1080p (2MP) resolution. We recommend 4MP or higher for entry points, car parks, and cash handling areas. Cameras must provide clear facial recognition capability at the intended coverage distance.
 
@@ -139,7 +141,8 @@ Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Eti
 
 ### Rules by type of property (based on SIRA's 2025 manual)
 
-- [SIRA approval for CCTV in Dubai](https://www.cctvdubai.me/blog/sira-approval-cctv-dubai-guide-2025): Who needs it, how it works, renewal and fines.
+- [SIRA CCTV requirements and approval in Dubai](https://www.cctvdubai.me/blog/sira-approval-cctv-dubai-guide-2025): Who needs it, system minimums, how approval works, renewal and fines.
+- [How long CCTV footage must be kept in the UAE](https://www.cctvdubai.me/blog/cctv-footage-retention-period-uae): Retention by emirate and by type of business (30, 90 or 180 days; 31 days minimum in Dubai), with storage sizes.
 - [SIRA CCTV requirements for schools](https://www.cctvdubai.me/blog/sira-cctv-requirements-schools-dubai): Camera areas and recording rules for Dubai schools.
 - [SIRA CCTV requirements for pharmacies](https://www.cctvdubai.me/blog/sira-cctv-requirements-pharmacies-dubai): Camera areas and system requirements.
 - [SIRA CCTV requirements for clinics](https://www.cctvdubai.me/blog/sira-cctv-requirements-clinics-dubai): Camera areas and system requirements.
@@ -149,7 +152,7 @@ Structured cabling in Dubai follows TIA/EIA 568 and ISO/IEC 11801 standards. Eti
 - [Restaurant CCTV in Dubai](https://www.cctvdubai.me/blog/restaurant-cctv-installation-dubai-guide-2026): Areas SIRA lists, number of cameras and cost.
 - [Warehouse CCTV in Dubai](https://www.cctvdubai.me/blog/warehouse-cctv-installation-dubai-guide-2026): Areas SIRA lists, number of cameras and cost.
 - [Office CCTV in Dubai](https://www.cctvdubai.me/blog/office-cctv-installation-dubai-guide-2026): When SIRA rules apply, a sample camera plan and cost.
-- [Sharjah Police CCTV guidelines](https://www.cctvdubai.me/blog/sharjah-police-cctv-guidelines): Approval and requirements in Sharjah.
+- [Sharjah Police CCTV guidelines](https://www.cctvdubai.me/blog/sharjah-police-cctv-guidelines): Approval, storage days by business type, camera specs and fines in Sharjah.
 
 ### Costs and buying guides
 
