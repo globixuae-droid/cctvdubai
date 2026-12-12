@@ -11,6 +11,8 @@ const services = [
   { name: 'CCTV Maintenance & AMC',   href: '/cctv-maintenance-dubai' },
   { name: 'CCTV Installation Prices', href: '/cctv-installation-price-dubai' },
   { name: 'WiFi Camera Installation', href: '/wifi-camera-installation-dubai' },
+  { name: 'Hikvision CCTV Dubai',     href: '/hikvision-cctv-dubai' },
+  { name: 'Dahua CCTV Dubai',         href: '/dahua-cctv-dubai' },
   { name: 'Gate Barrier Systems',     href: '/services/parking-gate-barrier' },
   { name: 'Structured Cabling UAE',   href: '/services/structured-cabling-uae' },
   { name: 'Access Control Systems',   href: '/services/access-control-systems' },

@@ -304,6 +304,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 
 <h2>Hikvision vs Dahua — Which Brand is Better for Dubai Homes?</h2>
+<p>We install both. See our pages for <a href="/hikvision-cctv-dubai">Hikvision CCTV in Dubai</a> and <a href="/dahua-cctv-dubai">Dahua CCTV in Dubai</a>.</p>
 <p>Both brands are <strong>SIRA-compliant</strong> and widely used across Dubai's residential market. Mideatek is a certified installer for both.</p>
 <ul>
   <li><strong>Hikvision</strong> — Slightly larger product range, excellent support, more popular in premium villa installations</li>

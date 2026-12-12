@@ -500,7 +500,7 @@ export default function CCTVPage() {
           <div className="text-center mb-10">
             <div className="section-tag">BRANDS WE INSTALL</div>
             <h2 className="section-title mb-4">Hikvision vs Dahua vs Uniview — Which CCTV Brand is Right for Dubai?</h2>
-            <p className="section-subtitle max-w-2xl mx-auto">We are a Hikvision Technology Partner and a Dahua certified installer, and we also supply Uniview, Axis and Bosch. Here is how they compare.</p>
+            <p className="section-subtitle max-w-2xl mx-auto">We are a <Link href="/hikvision-cctv-dubai" className="text-blue-700 font-semibold hover:underline">Hikvision Technology Partner</Link> and a <Link href="/dahua-cctv-dubai" className="text-blue-700 font-semibold hover:underline">Dahua certified installer</Link>, and we also supply Uniview, Axis and Bosch. Here is how they compare.</p>
           </div>
           <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
             <table className="w-full text-sm">
