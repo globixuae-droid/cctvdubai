@@ -1,13 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  async redirects() {
-    return [
-      { source: '/wp-content/:path*', destination: '/not-found', permanent: false },
-      { source: '/wp-admin/:path*', destination: '/not-found', permanent: false },
-      { source: '/wp-login.php', destination: '/not-found', permanent: false },
-      { source: '/xmlrpc.php', destination: '/not-found', permanent: false },
-      { source: '/wp-json/:path*', destination: '/not-found', permanent: false },
-    ]
+  async rewrites() {
+    // Browsers and crawlers ask for /favicon.ico directly; serve the generated icon.
+    return [{ source: '/favicon.ico', destination: '/icon' }]
   },
   async headers() {
     return [

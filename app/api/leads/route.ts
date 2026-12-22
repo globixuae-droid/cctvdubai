@@ -84,9 +84,9 @@ export async function POST(req: NextRequest) {
             </div>
 
             <p style="text-align:center;margin:0">
-              <a href="https://www.cctvdubai.me/admin/leads"
+              <a href="tel:${phone}"
                 style="display:inline-block;background:#1B3F7C;color:white;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:14px">
-                View in Admin Panel
+                Call ${name}
               </a>
             </p>
 
@@ -102,14 +102,5 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error('Lead API error:', error)
     return NextResponse.json({ error: 'Failed to process lead' }, { status: 500 })
-  }
-}
-
-export async function GET() {
-  try {
-    const leads = await prisma.lead.findMany({ orderBy: { createdAt: 'desc' } })
-    return NextResponse.json(leads)
-  } catch {
-    return NextResponse.json({ error: 'Failed to fetch leads' }, { status: 500 })
   }
 }
